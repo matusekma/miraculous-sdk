@@ -1,7 +1,8 @@
+import { useMinigames } from '../minigames/store'
 import { create } from 'zustand'
 import type { LineId, Stage } from './factory'
 
-export type AppId = 'factory' | 'terminal' | 'reindeer' | 'about' | 'wishes' | 'games'
+export type AppId = 'delivery' | 'factory' | 'terminal' | 'reindeer' | 'about' | 'wishes' | 'games'
 
 export interface Win {
   id: AppId
@@ -69,7 +70,7 @@ let toastSeq = 0
 
 export const useOS = create<OSState>((set, get) => ({
   phase: 'off',
-  windows: {},
+  windows: { delivery: { id: 'delivery', z: 1, minimized: false, maximized: false } },
   zTop: 10,
   timeOffset: 0,
   spirit: 86,
@@ -93,11 +94,12 @@ export const useOS = create<OSState>((set, get) => ({
     })),
   close: (id) =>
     set((s) => {
+      if (id === 'delivery') return s
       const windows = { ...s.windows }
       delete windows[id]
       return { windows, focus: Object.keys(windows).length ? s.focus : null }
     }),
-  minimize: (id) => set((s) => ({ windows: { ...s.windows, [id]: { ...s.windows[id]!, minimized: true } } })),
+  minimize: (id) => set((s) => id === 'delivery' ? s : ({ windows: { ...s.windows, [id]: { ...s.windows[id]!, minimized: true } } })),
   toggleMax: (id) => set((s) => ({ windows: { ...s.windows, [id]: { ...s.windows[id]!, maximized: !s.windows[id]!.maximized } } })),
   raise: (id) => {
     const w = get().windows[id]
@@ -107,7 +109,7 @@ export const useOS = create<OSState>((set, get) => ({
   showDesktop: () =>
     set((s) => ({
       focus: null,
-      windows: Object.fromEntries(Object.entries(s.windows).map(([k, w]) => [k, { ...w!, minimized: true }])),
+      windows: Object.fromEntries(Object.entries(s.windows).map(([k, w]) => [k, { ...w!, minimized: k !== 'delivery' }])),
     })),
 
   setDaysToLaunch: (days) =>
@@ -115,7 +117,7 @@ export const useOS = create<OSState>((set, get) => ({
 
   setSpirit: (spirit) => set({ spirit }),
   setUrgency: (urgency) => set({ urgency }),
-  setGrinch: (grinch) => set({ grinch, grinchHits: 0 }),
+  setGrinch: (grinch) => { if (grinch && useMinigames.getState().session) return; set({ grinch, grinchHits: 0 }) },
   hitGrinch: () => set((s) => ({ grinchHits: s.grinchHits + 1 })),
   shake: () => set({ shakeAt: performance.now() }),
   launch: () => set((s) => ({ launches: s.launches + 1 })),

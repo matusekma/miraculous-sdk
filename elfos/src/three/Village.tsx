@@ -1,3 +1,4 @@
+import { useMinigames } from '../minigames/store'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { Stars } from '@react-three/drei'
 import { Bloom, EffectComposer, N8AO, TiltShift2, ToneMapping, Vignette } from '@react-three/postprocessing'
@@ -1108,6 +1109,8 @@ function Moonlight() {
 }
 
 export function Village() {
+  const gameActive = useMinigames(s => !!s.session)
+  const reducedMotion = useMinigames(s => s.reducedMotion)
   const launches = useOS((s) => s.launches)
   const [flying, setFlying] = useState<number[]>([])
   const prevLaunches = useRef(launches)
@@ -1131,7 +1134,7 @@ export function Village() {
   }
 
   return (
-    <Canvas shadows camera={{ position: [0, 12.5, 31], fov: 45 }} dpr={[1, 1.75]} gl={{ antialias: false, toneMapping: THREE.NoToneMapping }}>
+    <Canvas frameloop={gameActive ? 'never' : reducedMotion ? 'demand' : 'always'} shadows camera={{ position: [0, 12.5, 31], fov: 45 }} dpr={[1, 1.75]} gl={{ antialias: false, toneMapping: THREE.NoToneMapping }}>
       <color attach="background" args={['#060B1D']} />
       <fog attach="fog" args={['#0A1330', 32, 90]} />
       <SceneFog />

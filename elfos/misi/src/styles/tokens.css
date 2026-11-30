@@ -1,0 +1,22 @@
+:root {
+  color: #ecf7f2;
+  background: #061725;
+  font-family: Inter, Avenir Next, Avenir, Segoe UI, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #e9f7f2;
+  --muted: #9eb9b8;
+  --night: #061725;
+  --panel: rgba(10, 41, 57, .86);
+  --panel-deep: #09283a;
+  --line: rgba(183, 234, 222, .17);
+  --mint: #78ddc6;
+  --ice: #bdeee5;
+  --brass: #d9ae62;
+  --amber: #ffc96c;
+  --cranberry: #ed6f77;
+  --violet: #a79bf3;
+  --snow: #f5fbf6;
+  --shadow: 0 22px 60px rgba(1, 12, 22, .35);
+  --radius: 18px;
+}

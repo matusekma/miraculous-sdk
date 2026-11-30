@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useFactory, workshopHealth } from '../store/factory'
 import { daysToLaunch, urgencyFor, useOS } from '../store/os'
 import { sfx } from './sfx'
+import { useMinigames } from '../minigames/store'
 import { celebrate } from './celebrate'
 
 const KONAMI = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a']
@@ -59,6 +60,7 @@ export function useSimulation() {
   useEffect(() => {
     let buf: string[] = []
     const onKey = (e: KeyboardEvent) => {
+      if (useMinigames.getState().session) return
       const os = useOS.getState()
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault()

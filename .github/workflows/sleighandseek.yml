@@ -1,0 +1,33 @@
+name: Sleigh and Seek
+
+on:
+  pull_request:
+    paths:
+      - "sleighandseek/**"
+      - ".github/workflows/sleighandseek.yml"
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify TypeScript bot
+        working-directory: sleighandseek/typescript
+        run: |
+          npm ci --ignore-scripts
+          npm run generate -- --check
+          npm run validate
+          npm test
+          npm run package -- --out dist/candidate
+      - name: Verify evaluator
+        run: |
+          python3 -m unittest discover -s sleighandseek/evaluation/tests
+          python3 sleighandseek/evaluation/run.py --candidate sleighandseek/typescript/dist/candidate/bot.ts --benchmark sleighandseek/evaluation/benchmarks/v1.json --suite smoke --out sleighandseek/.runs/ci-smoke

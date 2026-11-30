@@ -8,6 +8,7 @@ export interface AppMeta {
   icon: string
   size: [number, number]
   pos: [number, number]
+  persistent?: boolean
 }
 
 export function Window({ id, meta, children }: { id: AppId; meta: AppMeta; children: ReactNode }) {
@@ -45,7 +46,7 @@ export function Window({ id, meta, children }: { id: AppId; meta: AppMeta; child
     >
       <header className="window__bar" onPointerDown={(e) => controls.start(e)} onDoubleClick={() => toggleMax(id)}>
         <div className="window__lights">
-          <button
+          {!meta.persistent && <button
             className="light light--close"
             aria-label="Close"
             onPointerDown={(e) => e.stopPropagation()}
@@ -53,8 +54,8 @@ export function Window({ id, meta, children }: { id: AppId; meta: AppMeta; child
               sfx.close()
               close(id)
             }}
-          />
-          <button className="light light--min" aria-label="Minimize" onPointerDown={(e) => e.stopPropagation()} onClick={() => minimize(id)} />
+          />}
+          {!meta.persistent && <button className="light light--min" aria-label="Minimize" onPointerDown={(e) => e.stopPropagation()} onClick={() => minimize(id)} />}
           <button className="light light--max" aria-label="Maximize" onPointerDown={(e) => e.stopPropagation()} onClick={() => toggleMax(id)} />
         </div>
         <div className="window__title">
