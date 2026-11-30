@@ -1,0 +1,40 @@
+
+> test
+> node --test test/*.test.ts
+
+✔ ALT is admissible and consistent on all weighted fixture edges (3.242458ms)
+✔ A* equals Dijkstra for every pair including snow and removed roads (1.209125ms)
+✔ A* nonnegative snapshot penalties preserve optimality against independent Floyd oracle (2.204791ms)
+✔ ALT prunes dead-end branches without changing weighted shortest path (1.649125ms)
+✔ bounded A* marks truncation and rejects invalid penalties (0.291334ms)
+✔ A* respects first-hop legality and unreachable targets (0.149167ms)
+✔ deterministic rectangular assignment reaches global minimum (1.777458ms)
+✔ detour roadblocks keep connected map and never exceed quota (0.934958ms)
+✔ insertion draft is deterministic and partitions gifts exactly (0.433375ms)
+✔ continuation favors a nearby collection cluster over an isolated gift (0.541541ms)
+✔ continuation cannot collect the first or second gift twice (0.092833ms)
+✔ soft territory is monotonic, bounded, and discounted in time (0.0705ms)
+✔ incremental arrival envelope equals the brute-force exclusion after ties and updates (39.62125ms)
+✔ public crossing evidence covers only the tick that meets or passes (0.152625ms)
+✔ compiled inference policy changes failed-crossing detection without private fields (0.473375ms)
+✔ a hunter two ticks behind cannot catch the departed source (0.285834ms)
+✔ guaranteed first-road loss distinguishes commitments from movable enemies (0.089125ms)
+✔ finite-loss policy redirects away from cargo certainly lost before delivery (0.903125ms)
+✔ safe-region starts maximize reachable weighted goals and exclude every destination (0.446708ms)
+✔ every new policy compiles with strict required parameters and drives the selected implementation (1.904458ms)
+✔ threat masks count every hunter once including bit 31 (1.28975ms)
+✔ weighted ETA includes current transit destruction and simultaneous departure (1.027375ms)
+✔ unthreatened timed routes reproduce shortest travel and obey legal first hops (0.651084ms)
+✔ an opposite-road hunter is priced even beyond the speculative horizon (0.2545ms)
+✔ bounded timed search never presents an unsettled goal as complete (0.121375ms)
+✔ team-scaled heading weight interpolates from solo to full-team pressure (0.096959ms)
+✔ territory pursuit takes guaranteed crossing and respects busy dwell and unit ordering (1.114ms)
+✔ runtime has no opponent seed filesystem clock or random strategy selectors (0.793541ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 133.4045

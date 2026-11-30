@@ -1,0 +1,44 @@
+
+> test
+> node --test test/*.test.ts
+
+✔ ALT is admissible and consistent on all weighted fixture edges (4.188625ms)
+✔ A* equals Dijkstra for every pair including snow and removed roads (2.163375ms)
+✔ A* nonnegative snapshot penalties preserve optimality against independent Floyd oracle (0.828875ms)
+✔ ALT prunes dead-end branches without changing weighted shortest path (3.896125ms)
+✔ bounded A* marks truncation and rejects invalid penalties (0.711292ms)
+✔ A* respects first-hop legality and unreachable targets (0.431833ms)
+✔ deterministic rectangular assignment reaches global minimum (5.992708ms)
+✔ detour roadblocks keep connected map and never exceed quota (1.27275ms)
+✔ insertion draft is deterministic and partitions gifts exactly (0.476791ms)
+✔ traffic is recomputed over the open Elf graph, without mutating hunter distances (3.611875ms)
+✔ adaptive blocks never disconnect, duplicate, or exceed budget (4.276041ms)
+✔ adaptive closure invariants across 40 varied weighted graphs (48.253208ms)
+✔ continuation favors a nearby collection cluster over an isolated gift (1.226375ms)
+✔ continuation cannot collect the first or second gift twice (0.26175ms)
+✔ standalone JSONL protocol: elf (88.008958ms)
+✔ standalone JSONL protocol: goblin (63.110208ms)
+✔ incremental arrival envelope equals the brute-force exclusion after ties and updates (44.859583ms)
+✔ public crossing evidence covers only the tick that meets or passes (0.180292ms)
+✔ compiled inference policy changes failed-crossing detection without private fields (0.685917ms)
+✔ a hunter two ticks behind cannot catch the departed source (0.354541ms)
+✔ guaranteed first-road loss distinguishes commitments from movable enemies (0.102583ms)
+✔ finite-loss policy redirects away from cargo certainly lost before delivery (1.370833ms)
+✔ safe-region starts maximize reachable weighted goals and exclude every destination (0.490125ms)
+✔ every new policy compiles with strict required parameters and drives the selected implementation (2.036542ms)
+✔ threat masks count every hunter once including bit 31 (0.407875ms)
+✔ weighted ETA includes current transit destruction and simultaneous departure (0.39175ms)
+✔ unthreatened timed routes reproduce shortest travel and obey legal first hops (0.289833ms)
+✔ an opposite-road hunter is priced even beyond the speculative horizon (0.137708ms)
+✔ bounded timed search never presents an unsettled goal as complete (0.090375ms)
+✔ team-scaled heading weight interpolates from solo to full-team pressure (0.089ms)
+✔ territory pursuit takes guaranteed crossing and respects busy dwell and unit ordering (1.088958ms)
+✔ runtime has no opponent seed filesystem clock or random strategy selectors (2.069333ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 269.914542

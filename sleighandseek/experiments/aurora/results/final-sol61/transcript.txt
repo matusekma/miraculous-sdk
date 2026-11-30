@@ -1,0 +1,43 @@
+maps (seeds): 120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143   (play them again: --seeds 120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143)
+
+A = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/results/final-sol61/source/bot.ts, B = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/sol61/bot.ts (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       401 nodes, seed 120: A as Elf 33/42 (9 destroyed), B as Elf 18/42 (24 destroyed) -> A wins
+walls, 1 elf     1023 nodes, seed 121: A as Elf 39/59 (20 destroyed), B as Elf 11/59 (48 destroyed) -> A wins
+spatial, 1 elf   1277 nodes, seed 122: A as Elf 70/73 (2 destroyed, 1 left when time ran out), B as Elf 39/73 (34 destroyed) -> A wins
+grid, 2 elves     587 nodes, seed 123: A as Elf 85/117 (32 destroyed), B as Elf 50/117 (67 destroyed) -> A wins
+walls, 2 elves    447 nodes, seed 124: A as Elf 55/81 (26 destroyed), B as Elf 41/81 (40 destroyed) -> A wins
+spatial, 2 elves 1440 nodes, seed 125: A as Elf 162/164 (2 destroyed), B as Elf 83/164 (81 destroyed) -> A wins
+grid, 3 elves     672 nodes, seed 126: A as Elf 112/142 (30 destroyed), B as Elf 72/142 (70 destroyed) -> A wins
+walls, 3 elves    939 nodes, seed 127: A as Elf 113/158 (45 destroyed), B as Elf 64/158 (94 destroyed) -> A wins
+spatial, 3 elves  825 nodes, seed 128: A as Elf 128/150 (22 destroyed), B as Elf 67/150 (83 destroyed) -> A wins
+grid, 4 elves     702 nodes, seed 129: A as Elf 176/242 (66 destroyed), B as Elf 86/242 (156 destroyed) -> A wins
+walls, 4 elves    819 nodes, seed 130: A as Elf 158/259 (101 destroyed), B as Elf 125/259 (134 destroyed) -> A wins
+spatial, 4 elves  589 nodes, seed 131: A as Elf 153/159 (6 destroyed), B as Elf 92/159 (67 destroyed) -> A wins
+grid, 1 elf      1069 nodes, seed 132: A as Elf 55/67 (12 destroyed), B as Elf 15/67 (52 destroyed) -> A wins
+walls, 1 elf     1065 nodes, seed 133: A as Elf 40/56 (16 destroyed), B as Elf 8/56 (48 destroyed) -> A wins
+spatial, 1 elf    484 nodes, seed 134: A as Elf 36/37 (1 destroyed), B as Elf 21/37 (16 destroyed) -> A wins
+grid, 2 elves    1088 nodes, seed 135: A as Elf 127/158 (31 destroyed), B as Elf 54/158 (104 destroyed) -> A wins
+walls, 2 elves    621 nodes, seed 136: A as Elf 69/114 (45 destroyed), B as Elf 28/114 (86 destroyed) -> A wins
+spatial, 2 elves 1422 nodes, seed 137: A as Elf 136/159 (23 destroyed), B as Elf 79/159 (80 destroyed) -> A wins
+grid, 3 elves     787 nodes, seed 138: A as Elf 161/203 (42 destroyed), B as Elf 72/203 (131 destroyed) -> A wins
+walls, 3 elves    964 nodes, seed 139: A as Elf 154/221 (67 destroyed), B as Elf 87/221 (134 destroyed) -> A wins
+spatial, 3 elves  913 nodes, seed 140: A as Elf 175/212 (37 destroyed), B as Elf 131/212 (81 destroyed) -> A wins
+grid, 4 elves     623 nodes, seed 141: A as Elf 159/200 (41 destroyed), B as Elf 108/200 (92 destroyed) -> A wins
+walls, 4 elves    416 nodes, seed 142: A as Elf 138/193 (55 destroyed), B as Elf 95/193 (98 destroyed) -> A wins
+spatial, 4 elves  682 nodes, seed 143: A as Elf 209/221 (12 destroyed), B as Elf 124/221 (97 destroyed) -> A wins
+
+grid, 1 elf     : A 2 wins, 0 draws, B 0 wins
+walls, 1 elf    : A 2 wins, 0 draws, B 0 wins
+spatial, 1 elf  : A 2 wins, 0 draws, B 0 wins
+grid, 2 elves   : A 2 wins, 0 draws, B 0 wins
+walls, 2 elves  : A 2 wins, 0 draws, B 0 wins
+spatial, 2 elves: A 2 wins, 0 draws, B 0 wins
+grid, 3 elves   : A 2 wins, 0 draws, B 0 wins
+walls, 3 elves  : A 2 wins, 0 draws, B 0 wins
+spatial, 3 elves: A 2 wins, 0 draws, B 0 wins
+grid, 4 elves   : A 2 wins, 0 draws, B 0 wins
+walls, 4 elves  : A 2 wins, 0 draws, B 0 wins
+spatial, 4 elves: A 2 wins, 0 draws, B 0 wins
+
+logs in /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/results/final-sol61/replays: open viewer.html and pick one
+protocol audit: /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/results/final-sol61/protocol-audit.json

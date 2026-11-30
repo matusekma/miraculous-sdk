@@ -1,0 +1,57 @@
+{
+  "frozen_before_holdout": true,
+  "games": 312,
+  "wins": 293,
+  "draws": 2,
+  "losses": 17,
+  "margin": 8369,
+  "candidate_delivered": 29717,
+  "opponent_delivered": 21348,
+  "points": 294.0,
+  "point_rate": 0.9423076923076923,
+  "normalized_margin": 0.19794384139961577,
+  "audit": {
+    "candidate": {
+      "observations": 281141,
+      "echoed_action_ticks": 281141,
+      "max_response_ms": {
+        "ready": 494.05579100130126,
+        "loadout": 17.579375009518117,
+        "slow_tiles": 1.8092090031132102,
+        "elf_starts": 444.30729100713506,
+        "action": 87.7022499917075,
+        "goblin_setup": 1213.3006249787286
+      }
+    },
+    "opponent": {
+      "observations": 281141,
+      "echoed_action_ticks": 281141,
+      "max_response_ms": {
+        "ready": 780.7496670284308,
+        "goblin_setup": 769.2004999844357,
+        "action": 61.77612498868257,
+        "loadout": 114.24391699256375,
+        "slow_tiles": 24.292917049024254,
+        "elf_starts": 613.1136670010164
+      }
+    }
+  },
+  "repeats": [
+    {
+      "original": "final-feature-challenger-v6",
+      "repeat": "repeat-v6",
+      "matching_action_streams": 96,
+      "matching_replay_halves": 48,
+      "valid": true
+    },
+    {
+      "original": "final-kit-fox-v2",
+      "repeat": "repeat-fox",
+      "matching_action_streams": 96,
+      "matching_replay_halves": 48,
+      "valid": true
+    }
+  ],
+  "all_valid": true,
+  "limits": "Local Node 24/macOS host, not the Linux one-core tournament sandbox. No universal dominance guarantee."
+}

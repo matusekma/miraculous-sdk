@@ -1,0 +1,54 @@
+
+> test
+> node --test test/*.test.ts
+
+✔ ALT is admissible and consistent on all weighted fixture edges (3.861125ms)
+✔ A* equals Dijkstra for every pair including snow and removed roads (1.413542ms)
+✔ A* nonnegative snapshot penalties preserve optimality against independent Floyd oracle (1.267333ms)
+✔ ALT prunes dead-end branches without changing weighted shortest path (2.182417ms)
+✔ bounded A* marks truncation and rejects invalid penalties (0.450125ms)
+✔ A* respects first-hop legality and unreachable targets (0.330459ms)
+✔ deterministic rectangular assignment reaches global minimum (2.894333ms)
+✔ detour roadblocks keep connected map and never exceed quota (1.108334ms)
+✔ insertion draft is deterministic and partitions gifts exactly (0.469667ms)
+file:///Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/test/planning.test.ts:3
+import {continuationCost, territoryValue, deliveryPotential} from '../src/planning.ts';
+                                          ^^^^^^^^^^^^^^^^^
+SyntaxError: The requested module '../src/planning.ts' does not provide an export named 'deliveryPotential'
+    at #asyncInstantiate (node:internal/modules/esm/module_job:327:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:431:5)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.18.0
+✖ test/planning.test.ts (91.714166ms)
+✔ incremental arrival envelope equals the brute-force exclusion after ties and updates (39.450959ms)
+✔ public crossing evidence covers only the tick that meets or passes (0.154917ms)
+✔ compiled inference policy changes failed-crossing detection without private fields (0.472959ms)
+✔ a hunter two ticks behind cannot catch the departed source (0.297166ms)
+✔ guaranteed first-road loss distinguishes commitments from movable enemies (0.096ms)
+✔ finite-loss policy redirects away from cargo certainly lost before delivery (0.936583ms)
+✔ safe-region starts maximize reachable weighted goals and exclude every destination (0.438125ms)
+✔ every new policy compiles with strict required parameters and drives the selected implementation (2.896417ms)
+✔ threat masks count every hunter once including bit 31 (0.388417ms)
+✔ weighted ETA includes current transit destruction and simultaneous departure (0.436042ms)
+✔ unthreatened timed routes reproduce shortest travel and obey legal first hops (0.295541ms)
+✔ an opposite-road hunter is priced even beyond the speculative horizon (0.305417ms)
+✔ bounded timed search never presents an unsettled goal as complete (0.086042ms)
+✔ team-scaled heading weight interpolates from solo to full-team pressure (0.083042ms)
+✔ territory pursuit takes guaranteed crossing and respects busy dwell and unit ordering (1.712792ms)
+✔ runtime has no opponent seed filesystem clock or random strategy selectors (2.00275ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 25
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 172.3025
+
+✖ failing tests:
+
+test at test/planning.test.ts:1:1
+✖ test/planning.test.ts (91.714166ms)
+  'test failed'

@@ -1,0 +1,43 @@
+maps (seeds): 120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143   (play them again: --seeds 120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143)
+
+A = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/results/final-astra/source/bot.ts, B = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/astra/bot.ts (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       401 nodes, seed 120: A as Elf 31/42 (11 destroyed), B as Elf 12/42 (30 destroyed) -> A wins
+walls, 1 elf     1023 nodes, seed 121: A as Elf 32/59 (27 destroyed), B as Elf 18/59 (41 destroyed) -> A wins
+spatial, 1 elf   1277 nodes, seed 122: A as Elf 59/73 (14 destroyed), B as Elf 36/73 (37 destroyed) -> A wins
+grid, 2 elves     587 nodes, seed 123: A as Elf 78/117 (39 destroyed), B as Elf 54/117 (63 destroyed) -> A wins
+walls, 2 elves    447 nodes, seed 124: A as Elf 46/81 (35 destroyed), B as Elf 35/81 (46 destroyed) -> A wins
+spatial, 2 elves 1440 nodes, seed 125: A as Elf 141/164 (23 destroyed), B as Elf 92/164 (72 destroyed) -> A wins
+grid, 3 elves     672 nodes, seed 126: A as Elf 104/142 (38 destroyed), B as Elf 75/142 (67 destroyed) -> A wins
+walls, 3 elves    939 nodes, seed 127: A as Elf 106/158 (52 destroyed), B as Elf 60/158 (98 destroyed) -> A wins
+spatial, 3 elves  825 nodes, seed 128: A as Elf 113/150 (37 destroyed), B as Elf 53/150 (97 destroyed) -> A wins
+grid, 4 elves     702 nodes, seed 129: A as Elf 153/242 (89 destroyed), B as Elf 97/242 (145 destroyed) -> A wins
+walls, 4 elves    819 nodes, seed 130: A as Elf 152/259 (107 destroyed), B as Elf 130/259 (129 destroyed) -> A wins
+spatial, 4 elves  589 nodes, seed 131: A as Elf 125/159 (34 destroyed), B as Elf 75/159 (84 destroyed) -> A wins
+grid, 1 elf      1069 nodes, seed 132: A as Elf 48/67 (19 destroyed), B as Elf 25/67 (42 destroyed) -> A wins
+walls, 1 elf     1065 nodes, seed 133: A as Elf 31/56 (25 destroyed), B as Elf 23/56 (33 destroyed) -> A wins
+spatial, 1 elf    484 nodes, seed 134: A as Elf 33/37 (4 destroyed), B as Elf 17/37 (20 destroyed) -> A wins
+grid, 2 elves    1088 nodes, seed 135: A as Elf 114/158 (44 destroyed), B as Elf 59/158 (99 destroyed) -> A wins
+walls, 2 elves    621 nodes, seed 136: A as Elf 65/114 (49 destroyed), B as Elf 49/114 (65 destroyed) -> A wins
+spatial, 2 elves 1422 nodes, seed 137: A as Elf 125/159 (34 destroyed), B as Elf 75/159 (84 destroyed) -> A wins
+grid, 3 elves     787 nodes, seed 138: A as Elf 151/203 (52 destroyed), B as Elf 68/203 (135 destroyed) -> A wins
+walls, 3 elves    964 nodes, seed 139: A as Elf 145/221 (76 destroyed), B as Elf 85/221 (136 destroyed) -> A wins
+spatial, 3 elves  913 nodes, seed 140: A as Elf 152/212 (60 destroyed), B as Elf 110/212 (102 destroyed) -> A wins
+grid, 4 elves     623 nodes, seed 141: A as Elf 158/200 (42 destroyed), B as Elf 116/200 (84 destroyed) -> A wins
+walls, 4 elves    416 nodes, seed 142: A as Elf 130/193 (63 destroyed), B as Elf 98/193 (95 destroyed) -> A wins
+spatial, 4 elves  682 nodes, seed 143: A as Elf 192/221 (29 destroyed), B as Elf 120/221 (101 destroyed) -> A wins
+
+grid, 1 elf     : A 2 wins, 0 draws, B 0 wins
+walls, 1 elf    : A 2 wins, 0 draws, B 0 wins
+spatial, 1 elf  : A 2 wins, 0 draws, B 0 wins
+grid, 2 elves   : A 2 wins, 0 draws, B 0 wins
+walls, 2 elves  : A 2 wins, 0 draws, B 0 wins
+spatial, 2 elves: A 2 wins, 0 draws, B 0 wins
+grid, 3 elves   : A 2 wins, 0 draws, B 0 wins
+walls, 3 elves  : A 2 wins, 0 draws, B 0 wins
+spatial, 3 elves: A 2 wins, 0 draws, B 0 wins
+grid, 4 elves   : A 2 wins, 0 draws, B 0 wins
+walls, 4 elves  : A 2 wins, 0 draws, B 0 wins
+spatial, 4 elves: A 2 wins, 0 draws, B 0 wins
+
+logs in /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/results/final-astra/replays: open viewer.html and pick one
+protocol audit: /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/results/final-astra/protocol-audit.json

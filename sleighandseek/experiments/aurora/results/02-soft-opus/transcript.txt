@@ -1,0 +1,43 @@
+maps (seeds): 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23   (play them again: --seeds 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23)
+
+A = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/results/02-soft-opus/source/bot.ts, B = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/opus5.5-v2/bot.ts (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       771 nodes, seed 0: A as Elf 27/46 (19 destroyed), B as Elf 34/46 (12 destroyed) -> B wins
+walls, 1 elf     1469 nodes, seed 1: A as Elf 40/92 (52 destroyed), B as Elf 45/92 (47 destroyed) -> B wins
+spatial, 1 elf   1492 nodes, seed 2: A as Elf 32/64 (32 destroyed), B as Elf 41/64 (23 destroyed) -> B wins
+grid, 2 elves     757 nodes, seed 3: A as Elf 56/89 (33 destroyed), B as Elf 61/89 (28 destroyed) -> B wins
+walls, 2 elves   1163 nodes, seed 4: A as Elf 68/135 (67 destroyed), B as Elf 72/135 (63 destroyed) -> B wins
+spatial, 2 elves  431 nodes, seed 5: A as Elf 55/89 (34 destroyed), B as Elf 58/89 (31 destroyed) -> B wins
+grid, 3 elves     429 nodes, seed 6: A as Elf 82/120 (38 destroyed), B as Elf 89/120 (31 destroyed) -> B wins
+walls, 3 elves   1445 nodes, seed 7: A as Elf 165/272 (107 destroyed), B as Elf 152/272 (120 destroyed) -> A wins
+spatial, 3 elves  825 nodes, seed 8: A as Elf 128/187 (59 destroyed), B as Elf 119/187 (68 destroyed) -> A wins
+grid, 4 elves    1191 nodes, seed 9: A as Elf 155/230 (75 destroyed), B as Elf 173/230 (57 destroyed) -> B wins
+walls, 4 elves    624 nodes, seed 10: A as Elf 155/240 (85 destroyed), B as Elf 153/240 (87 destroyed) -> A wins
+spatial, 4 elves 1161 nodes, seed 11: A as Elf 126/230 (104 destroyed), B as Elf 130/230 (100 destroyed) -> B wins
+grid, 1 elf      1304 nodes, seed 12: A as Elf 44/75 (31 destroyed), B as Elf 53/75 (22 destroyed) -> B wins
+walls, 1 elf     1290 nodes, seed 13: A as Elf 23/73 (50 destroyed), B as Elf 24/73 (49 destroyed) -> B wins
+spatial, 1 elf    542 nodes, seed 14: A as Elf 18/39 (21 destroyed), B as Elf 22/39 (17 destroyed) -> B wins
+grid, 2 elves     853 nodes, seed 15: A as Elf 87/134 (47 destroyed), B as Elf 107/134 (27 destroyed) -> B wins
+walls, 2 elves   1134 nodes, seed 16: A as Elf 56/137 (81 destroyed), B as Elf 56/137 (81 destroyed) -> a draw
+spatial, 2 elves 1011 nodes, seed 17: A as Elf 105/149 (44 destroyed), B as Elf 103/149 (46 destroyed) -> A wins
+grid, 3 elves     925 nodes, seed 18: A as Elf 116/173 (57 destroyed), B as Elf 132/173 (41 destroyed) -> B wins
+walls, 3 elves    481 nodes, seed 19: A as Elf 85/151 (66 destroyed), B as Elf 97/151 (54 destroyed) -> B wins
+spatial, 3 elves 1271 nodes, seed 20: A as Elf 110/167 (57 destroyed), B as Elf 110/167 (57 destroyed) -> a draw
+grid, 4 elves    1090 nodes, seed 21: A as Elf 141/231 (90 destroyed), B as Elf 173/231 (58 destroyed) -> B wins
+walls, 4 elves   1085 nodes, seed 22: A as Elf 185/304 (119 destroyed), B as Elf 219/304 (85 destroyed) -> B wins
+spatial, 4 elves 1107 nodes, seed 23: A as Elf 223/292 (69 destroyed), B as Elf 216/292 (76 destroyed) -> A wins
+
+grid, 1 elf     : A 0 wins, 0 draws, B 2 wins
+walls, 1 elf    : A 0 wins, 0 draws, B 2 wins
+spatial, 1 elf  : A 0 wins, 0 draws, B 2 wins
+grid, 2 elves   : A 0 wins, 0 draws, B 2 wins
+walls, 2 elves  : A 0 wins, 1 draws, B 1 wins
+spatial, 2 elves: A 1 wins, 0 draws, B 1 wins
+grid, 3 elves   : A 0 wins, 0 draws, B 2 wins
+walls, 3 elves  : A 1 wins, 0 draws, B 1 wins
+spatial, 3 elves: A 1 wins, 1 draws, B 0 wins
+grid, 4 elves   : A 0 wins, 0 draws, B 2 wins
+walls, 4 elves  : A 1 wins, 0 draws, B 1 wins
+spatial, 4 elves: A 1 wins, 0 draws, B 1 wins
+
+logs in /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/results/02-soft-opus/replays: open viewer.html and pick one
+protocol audit: /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/results/02-soft-opus/protocol-audit.json

@@ -1,0 +1,55 @@
+✔ traffic is recomputed over the open Elf graph, without mutating hunter distances (1.030125ms)
+✖ adaptive blocks never disconnect, duplicate, or exceed budget (0.905083ms)
+✖ adaptive closure invariants across 40 varied weighted graphs (5.091875ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 1
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 82.024291
+
+✖ failing tests:
+
+test at test/draft.test.ts:14:1
+✖ adaptive blocks never disconnect, duplicate, or exceed budget (0.905083ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  0 !== 1
+
+      at TestContext.<anonymous> (file:///Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/test/draft.test.ts:16:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/draft.test.ts:20:1
+✖ adaptive closure invariants across 40 varied weighted graphs (5.091875ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  23 !== 24
+
+      at TestContext.<anonymous> (file:///Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/aurora/test/draft.test.ts:33:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 23,
+    expected: 24,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

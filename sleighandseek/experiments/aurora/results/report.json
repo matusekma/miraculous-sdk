@@ -1,0 +1,359 @@
+{
+  "seeds": [
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143
+  ],
+  "frozen_before_holdout": true,
+  "games": 312,
+  "wins": 293,
+  "draws": 2,
+  "losses": 17,
+  "margin": 8369,
+  "candidate_delivered": 29717,
+  "opponent_delivered": 21348,
+  "points": 294.0,
+  "point_rate": 0.9423076923076923,
+  "normalized_margin": 0.19794384139961577,
+  "comparisons": [
+    {
+      "opponent": "astra",
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "margin": 902,
+      "candidate_delivered": 2484,
+      "opponent_delivered": 1582,
+      "normalized_margin": 0.2696743698641722,
+      "points": 24.0,
+      "nonwins": []
+    },
+    {
+      "opponent": "feature-challenger",
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "margin": 771,
+      "candidate_delivered": 2376,
+      "opponent_delivered": 1605,
+      "normalized_margin": 0.23798165870404175,
+      "points": 24.0,
+      "nonwins": []
+    },
+    {
+      "opponent": "feature-challenger-v2",
+      "wins": 23,
+      "draws": 0,
+      "losses": 1,
+      "margin": 694,
+      "candidate_delivered": 2360,
+      "opponent_delivered": 1666,
+      "normalized_margin": 0.20465557017914573,
+      "points": 23.0,
+      "nonwins": [
+        {
+          "seed": 124,
+          "candidate": 4,
+          "gifts": 81,
+          "opponent": 38
+        }
+      ]
+    },
+    {
+      "opponent": "feature-challenger-v3",
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "margin": 476,
+      "candidate_delivered": 2095,
+      "opponent_delivered": 1619,
+      "normalized_margin": 0.15242500860917668,
+      "points": 24.0,
+      "nonwins": []
+    },
+    {
+      "opponent": "feature-challenger-v4",
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "margin": 369,
+      "candidate_delivered": 2095,
+      "opponent_delivered": 1726,
+      "normalized_margin": 0.12903547841994903,
+      "points": 24.0,
+      "nonwins": []
+    },
+    {
+      "opponent": "feature-challenger-v5-goblin",
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "margin": 368,
+      "candidate_delivered": 2094,
+      "opponent_delivered": 1726,
+      "normalized_margin": 0.1279583986368668,
+      "points": 24.0,
+      "nonwins": []
+    },
+    {
+      "opponent": "feature-challenger-v6",
+      "wins": 15,
+      "draws": 1,
+      "losses": 8,
+      "margin": 182,
+      "candidate_delivered": 1939,
+      "opponent_delivered": 1757,
+      "normalized_margin": 0.04885112981429946,
+      "points": 15.5,
+      "nonwins": [
+        {
+          "seed": 120,
+          "candidate": 20,
+          "gifts": 42,
+          "opponent": 22
+        },
+        {
+          "seed": 123,
+          "candidate": 67,
+          "gifts": 117,
+          "opponent": 67
+        },
+        {
+          "seed": 124,
+          "candidate": 32,
+          "gifts": 81,
+          "opponent": 37
+        },
+        {
+          "seed": 126,
+          "candidate": 91,
+          "gifts": 142,
+          "opponent": 96
+        },
+        {
+          "seed": 130,
+          "candidate": 139,
+          "gifts": 259,
+          "opponent": 140
+        },
+        {
+          "seed": 131,
+          "candidate": 92,
+          "gifts": 159,
+          "opponent": 93
+        },
+        {
+          "seed": 140,
+          "candidate": 127,
+          "gifts": 212,
+          "opponent": 128
+        },
+        {
+          "seed": 141,
+          "candidate": 125,
+          "gifts": 200,
+          "opponent": 128
+        },
+        {
+          "seed": 142,
+          "candidate": 96,
+          "gifts": 193,
+          "opponent": 100
+        }
+      ]
+    },
+    {
+      "opponent": "kit-fox",
+      "wins": 21,
+      "draws": 0,
+      "losses": 3,
+      "margin": 214,
+      "candidate_delivered": 2039,
+      "opponent_delivered": 1825,
+      "normalized_margin": 0.07802678835992649,
+      "points": 21.0,
+      "nonwins": [
+        {
+          "seed": 129,
+          "candidate": 111,
+          "gifts": 242,
+          "opponent": 133
+        },
+        {
+          "seed": 136,
+          "candidate": 51,
+          "gifts": 114,
+          "opponent": 53
+        },
+        {
+          "seed": 138,
+          "candidate": 90,
+          "gifts": 203,
+          "opponent": 103
+        }
+      ]
+    },
+    {
+      "opponent": "kit-fox-v2",
+      "wins": 18,
+      "draws": 1,
+      "losses": 5,
+      "margin": 223,
+      "candidate_delivered": 2058,
+      "opponent_delivered": 1835,
+      "normalized_margin": 0.07258396845189626,
+      "points": 18.5,
+      "nonwins": [
+        {
+          "seed": 122,
+          "candidate": 37,
+          "gifts": 73,
+          "opponent": 41
+        },
+        {
+          "seed": 123,
+          "candidate": 61,
+          "gifts": 117,
+          "opponent": 64
+        },
+        {
+          "seed": 129,
+          "candidate": 129,
+          "gifts": 242,
+          "opponent": 133
+        },
+        {
+          "seed": 130,
+          "candidate": 137,
+          "gifts": 259,
+          "opponent": 137
+        },
+        {
+          "seed": 136,
+          "candidate": 52,
+          "gifts": 114,
+          "opponent": 54
+        },
+        {
+          "seed": 139,
+          "candidate": 110,
+          "gifts": 221,
+          "opponent": 113
+        }
+      ]
+    },
+    {
+      "opponent": "opus5.5-v1",
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "margin": 1025,
+      "candidate_delivered": 2216,
+      "opponent_delivered": 1191,
+      "normalized_margin": 0.29649925455706905,
+      "points": 24.0,
+      "nonwins": []
+    },
+    {
+      "opponent": "opus5.5-v2",
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "margin": 472,
+      "candidate_delivered": 2198,
+      "opponent_delivered": 1726,
+      "normalized_margin": 0.14449737470619753,
+      "points": 24.0,
+      "nonwins": []
+    },
+    {
+      "opponent": "sol56",
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "margin": 1500,
+      "candidate_delivered": 3020,
+      "opponent_delivered": 1520,
+      "normalized_margin": 0.45036929693855465,
+      "points": 24.0,
+      "nonwins": []
+    },
+    {
+      "opponent": "sol61",
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "margin": 1173,
+      "candidate_delivered": 2743,
+      "opponent_delivered": 1570,
+      "normalized_margin": 0.3607116409537096,
+      "points": 24.0,
+      "nonwins": []
+    }
+  ],
+  "audit": {
+    "candidate": {
+      "observations": 281141,
+      "echoed_action_ticks": 281141,
+      "max_response_ms": {
+        "ready": 494.05579100130126,
+        "loadout": 17.579375009518117,
+        "slow_tiles": 1.8092090031132102,
+        "elf_starts": 444.30729100713506,
+        "action": 87.7022499917075,
+        "goblin_setup": 1213.3006249787286
+      }
+    },
+    "opponent": {
+      "observations": 281141,
+      "echoed_action_ticks": 281141,
+      "max_response_ms": {
+        "ready": 780.7496670284308,
+        "goblin_setup": 769.2004999844357,
+        "action": 61.77612498868257,
+        "loadout": 114.24391699256375,
+        "slow_tiles": 24.292917049024254,
+        "elf_starts": 613.1136670010164
+      }
+    }
+  },
+  "repeats": [
+    {
+      "original": "final-feature-challenger-v6",
+      "repeat": "repeat-v6",
+      "matching_action_streams": 96,
+      "matching_replay_halves": 48,
+      "valid": true
+    },
+    {
+      "original": "final-kit-fox-v2",
+      "repeat": "repeat-fox",
+      "matching_action_streams": 96,
+      "matching_replay_halves": 48,
+      "valid": true
+    }
+  ],
+  "all_valid": true,
+  "limits": "Local Node 24/macOS host, not the Linux one-core tournament sandbox. No universal dominance guarantee."
+}
