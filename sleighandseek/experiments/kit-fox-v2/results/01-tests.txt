@@ -1,0 +1,27 @@
+✔ collision geometry agrees with 1458 actual official-engine one-step outcomes (179.256125ms)
+✔ Dial APSP agrees with independent Floyd after slow tiles and blocks (40.902334ms)
+✔ bridges update after each block and identify a cycle becoming a tree (1.074459ms)
+✔ all-goal search uses nonnegative fixed costs and exposes only settled labels (0.231833ms)
+✔ lazy fallback distances do not need full APSP and disconnected nodes are infinite (0.064625ms)
+✔ JSONL elf: draft, tick echo, transit and clean game_over (119.719459ms)
+✔ JSONL goblin: draft, tick echo, transit and clean game_over (67.673666ms)
+✔ rectangular hunter assignment is globally minimal on small matrices (1.749125ms)
+✔ interception tasks exclude proven-empty Elves and remain bounded (4.497292ms)
+✔ a locked catcher is unavailable to Hungarian assignment; another hunter fills the chase (9.960666ms)
+✔ all hunters reserved is a valid empty assignment, not an empty-matrix failure (1.353834ms)
+✔ draft gives every gift exactly once, legal starts and connected roadblocks (10.883875ms)
+✔ a tree never gets disconnected for roadblock budget; empty loadouts are valid (0.195541ms)
+✔ both sides produce legal action-order moves and synchronize unexpected terrain (4.116667ms)
+✔ catch timing includes departing dwell-limited node, destruction, and busy road arrival (0.829833ms)
+✔ collision reconstruction distinguishes same-direction, pre-crossing and actual road crossing (0.177708ms)
+✔ priority catches exploit departure occupancy and opposite committed road (0.108209ms)
+✔ empty-carrier proof requires actual collision with an unchanged active goblin (1.049709ms)
+✔ posterior stays normalized, excludes own visited nodes, and uses no secret gift fields (0.506042ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 367.510459

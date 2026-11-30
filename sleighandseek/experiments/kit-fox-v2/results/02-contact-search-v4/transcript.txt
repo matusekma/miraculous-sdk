@@ -1,0 +1,43 @@
+maps (seeds): 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23   (play them again: --seeds 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23)
+
+A = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/kit-fox-v2/results/02-contact-search-v4/source/bot.ts, B = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/feature-challenger-v4/bot.ts (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       771 nodes, seed 0: A as Elf 13/46 (33 destroyed), B as Elf 24/46 (22 destroyed) -> B wins
+walls, 1 elf     1469 nodes, seed 1: A as Elf 32/92 (60 destroyed), B as Elf 36/92 (56 destroyed) -> B wins
+spatial, 1 elf   1492 nodes, seed 2: A as Elf 28/64 (36 destroyed), B as Elf 29/64 (35 destroyed) -> B wins
+grid, 2 elves     757 nodes, seed 3: A as Elf 48/89 (41 destroyed), B as Elf 48/89 (41 destroyed) -> a draw
+walls, 2 elves   1163 nodes, seed 4: A as Elf 67/135 (68 destroyed), B as Elf 61/135 (74 destroyed) -> A wins
+spatial, 2 elves  431 nodes, seed 5: A as Elf 47/89 (42 destroyed), B as Elf 56/89 (33 destroyed) -> B wins
+grid, 3 elves     429 nodes, seed 6: A as Elf 64/120 (56 destroyed), B as Elf 68/120 (52 destroyed) -> B wins
+walls, 3 elves   1445 nodes, seed 7: A as Elf 88/272 (184 destroyed), B as Elf 80/272 (192 destroyed) -> A wins
+spatial, 3 elves  825 nodes, seed 8: A as Elf 114/187 (73 destroyed), B as Elf 96/187 (91 destroyed) -> A wins
+grid, 4 elves    1191 nodes, seed 9: A as Elf 120/230 (110 destroyed), B as Elf 144/230 (86 destroyed) -> B wins
+walls, 4 elves    624 nodes, seed 10: A as Elf 123/240 (117 destroyed), B as Elf 135/240 (105 destroyed) -> B wins
+spatial, 4 elves 1161 nodes, seed 11: A as Elf 121/230 (109 destroyed), B as Elf 118/230 (112 destroyed) -> A wins
+grid, 1 elf      1304 nodes, seed 12: A as Elf 23/75 (52 destroyed), B as Elf 40/75 (35 destroyed) -> B wins
+walls, 1 elf     1290 nodes, seed 13: A as Elf 15/73 (58 destroyed), B as Elf 19/73 (54 destroyed) -> B wins
+spatial, 1 elf    542 nodes, seed 14: A as Elf 17/39 (22 destroyed), B as Elf 18/39 (21 destroyed) -> B wins
+grid, 2 elves     853 nodes, seed 15: A as Elf 66/134 (68 destroyed), B as Elf 79/134 (55 destroyed) -> B wins
+walls, 2 elves   1134 nodes, seed 16: A as Elf 47/137 (90 destroyed), B as Elf 70/137 (67 destroyed) -> B wins
+spatial, 2 elves 1011 nodes, seed 17: A as Elf 93/149 (56 destroyed), B as Elf 87/149 (62 destroyed) -> A wins
+grid, 3 elves     925 nodes, seed 18: A as Elf 119/173 (54 destroyed), B as Elf 106/173 (67 destroyed) -> A wins
+walls, 3 elves    481 nodes, seed 19: A as Elf 84/151 (67 destroyed), B as Elf 82/151 (69 destroyed) -> A wins
+spatial, 3 elves 1271 nodes, seed 20: A as Elf 85/167 (82 destroyed), B as Elf 79/167 (88 destroyed) -> A wins
+grid, 4 elves    1090 nodes, seed 21: A as Elf 128/231 (103 destroyed), B as Elf 130/231 (101 destroyed) -> B wins
+walls, 4 elves   1085 nodes, seed 22: A as Elf 125/304 (179 destroyed), B as Elf 141/304 (163 destroyed) -> B wins
+spatial, 4 elves 1107 nodes, seed 23: A as Elf 209/292 (83 destroyed), B as Elf 198/292 (94 destroyed) -> A wins
+
+grid, 1 elf     : A 0 wins, 0 draws, B 2 wins
+walls, 1 elf    : A 0 wins, 0 draws, B 2 wins
+spatial, 1 elf  : A 0 wins, 0 draws, B 2 wins
+grid, 2 elves   : A 0 wins, 1 draws, B 1 wins
+walls, 2 elves  : A 1 wins, 0 draws, B 1 wins
+spatial, 2 elves: A 1 wins, 0 draws, B 1 wins
+grid, 3 elves   : A 1 wins, 0 draws, B 1 wins
+walls, 3 elves  : A 2 wins, 0 draws, B 0 wins
+spatial, 3 elves: A 2 wins, 0 draws, B 0 wins
+grid, 4 elves   : A 0 wins, 0 draws, B 2 wins
+walls, 4 elves  : A 0 wins, 0 draws, B 2 wins
+spatial, 4 elves: A 2 wins, 0 draws, B 0 wins
+
+logs in /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/kit-fox-v2/results/02-contact-search-v4/replays: open viewer.html and pick one
+protocol audit: /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/kit-fox-v2/results/02-contact-search-v4/protocol-audit.json

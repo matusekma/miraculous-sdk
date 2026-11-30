@@ -1,0 +1,33 @@
+✔ 1200 local combat transitions match the official engine: 1–3 Elves, 1–4 Goblins, busy/roads/blocks/order (653.242667ms)
+✔ catch precedes delivery and pins a node catcher at the shared departure node (19.373709ms)
+✔ busy road catch travels inert, then waits full destruction ticks; forced dwell moves (1.9065ms)
+✔ multiple catches consume the arriving gift; catches process all nodes before edges (0.205292ms)
+✔ collision geometry agrees with 1458 actual official-engine one-step outcomes (517.814833ms)
+✔ Dial APSP agrees with independent Floyd after slow tiles and blocks (47.314334ms)
+✔ bridges update after each block and identify a cycle becoming a tree (1.233084ms)
+✔ all-goal search uses nonnegative fixed costs and exposes only settled labels (0.799417ms)
+✔ lazy fallback distances do not need full APSP and disconnected nodes are infinite (0.523333ms)
+✔ JSONL elf: draft, tick echo, transit and clean game_over (378.330708ms)
+✔ JSONL goblin: draft, tick echo, transit and clean game_over (181.254625ms)
+✔ rectangular hunter assignment is globally minimal on small matrices (2.0025ms)
+✔ interception tasks exclude proven-empty Elves and remain bounded (7.802708ms)
+✔ a locked catcher is unavailable to Hungarian assignment; another hunter fills the chase (4.106459ms)
+✔ all hunters reserved is a valid empty assignment, not an empty-matrix failure (1.941542ms)
+✔ draft gives every gift exactly once, legal starts and connected roadblocks (14.712ms)
+✔ a tree never gets disconnected for roadblock budget; empty loadouts are valid (0.786042ms)
+✔ both sides produce legal action-order moves and synchronize unexpected terrain (17.009875ms)
+✔ contact search rejects an immediate last-gift interception in favor of the safe exit (12.731042ms)
+✔ no nearby hunters preserves baseline and inputs are immutable (1.604125ms)
+✔ catch timing includes departing dwell-limited node, destruction, and busy road arrival (2.695208ms)
+✔ collision reconstruction distinguishes same-direction, pre-crossing and actual road crossing (1.071083ms)
+✔ priority catches exploit departure occupancy and opposite committed road (1.326834ms)
+✔ empty-carrier proof requires actual collision with an unchanged active goblin (1.208ms)
+✔ posterior stays normalized, excludes own visited nodes, and uses no secret gift fields (0.342917ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 952.114708

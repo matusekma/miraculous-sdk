@@ -1,0 +1,921 @@
+{
+  "qualified": {
+    "final-v4-retry": {
+      "wins": 19,
+      "draws": 0,
+      "losses": 5,
+      "candidate_delivered": 1953,
+      "opponent_delivered": 1790,
+      "normalized_margin": 0.03982450545633407,
+      "games": [
+        {
+          "seed": 72,
+          "candidate": 29,
+          "gifts": 72,
+          "opponent": 34
+        },
+        {
+          "seed": 73,
+          "candidate": 23,
+          "gifts": 53,
+          "opponent": 17
+        },
+        {
+          "seed": 74,
+          "candidate": 31,
+          "gifts": 59,
+          "opponent": 29
+        },
+        {
+          "seed": 75,
+          "candidate": 55,
+          "gifts": 117,
+          "opponent": 51
+        },
+        {
+          "seed": 76,
+          "candidate": 62,
+          "gifts": 137,
+          "opponent": 64
+        },
+        {
+          "seed": 77,
+          "candidate": 84,
+          "gifts": 148,
+          "opponent": 79
+        },
+        {
+          "seed": 78,
+          "candidate": 130,
+          "gifts": 212,
+          "opponent": 126
+        },
+        {
+          "seed": 79,
+          "candidate": 93,
+          "gifts": 150,
+          "opponent": 82
+        },
+        {
+          "seed": 80,
+          "candidate": 77,
+          "gifts": 148,
+          "opponent": 75
+        },
+        {
+          "seed": 81,
+          "candidate": 80,
+          "gifts": 151,
+          "opponent": 82
+        },
+        {
+          "seed": 82,
+          "candidate": 168,
+          "gifts": 267,
+          "opponent": 152
+        },
+        {
+          "seed": 83,
+          "candidate": 154,
+          "gifts": 284,
+          "opponent": 138
+        },
+        {
+          "seed": 84,
+          "candidate": 23,
+          "gifts": 45,
+          "opponent": 25
+        },
+        {
+          "seed": 85,
+          "candidate": 30,
+          "gifts": 68,
+          "opponent": 26
+        },
+        {
+          "seed": 86,
+          "candidate": 32,
+          "gifts": 74,
+          "opponent": 26
+        },
+        {
+          "seed": 87,
+          "candidate": 66,
+          "gifts": 105,
+          "opponent": 50
+        },
+        {
+          "seed": 88,
+          "candidate": 59,
+          "gifts": 123,
+          "opponent": 49
+        },
+        {
+          "seed": 89,
+          "candidate": 105,
+          "gifts": 168,
+          "opponent": 103
+        },
+        {
+          "seed": 90,
+          "candidate": 73,
+          "gifts": 103,
+          "opponent": 78
+        },
+        {
+          "seed": 91,
+          "candidate": 108,
+          "gifts": 202,
+          "opponent": 96
+        },
+        {
+          "seed": 92,
+          "candidate": 88,
+          "gifts": 175,
+          "opponent": 81
+        },
+        {
+          "seed": 93,
+          "candidate": 120,
+          "gifts": 180,
+          "opponent": 116
+        },
+        {
+          "seed": 94,
+          "candidate": 151,
+          "gifts": 262,
+          "opponent": 101
+        },
+        {
+          "seed": 95,
+          "candidate": 112,
+          "gifts": 181,
+          "opponent": 110
+        }
+      ],
+      "protocol": {
+        "candidate": {
+          "counts": {
+            "observations": 22125,
+            "echoed_action_ticks": 22125
+          },
+          "max_response_ms": {
+            "ready": 416.0600419854745,
+            "loadout": 12.667790986597538,
+            "slow_tiles": 0.4944999818690121,
+            "elf_starts": 298.5444579971954,
+            "action": 29.382666980382055,
+            "goblin_setup": 344.68633303185925
+          },
+          "deadline_overruns": {},
+          "faults": {},
+          "forfeits": 0,
+          "stderr_processes": 0
+        },
+        "opponent": {
+          "counts": {
+            "observations": 22125,
+            "echoed_action_ticks": 22125
+          },
+          "max_response_ms": {
+            "ready": 543.4662500047125,
+            "goblin_setup": 533.2480000215583,
+            "action": 11.962042015511543,
+            "loadout": 17.707417020574212,
+            "slow_tiles": 0.40854199323803186,
+            "elf_starts": 478.3220000099391
+          },
+          "deadline_overruns": {},
+          "faults": {},
+          "forfeits": 0,
+          "stderr_processes": 0
+        }
+      },
+      "margin": 163,
+      "points": 19.0,
+      "runner_valid": true,
+      "valid": true
+    },
+    "final-v5": {
+      "wins": 18,
+      "draws": 0,
+      "losses": 6,
+      "candidate_delivered": 1932,
+      "opponent_delivered": 1790,
+      "normalized_margin": 0.03308327216400588,
+      "games": [
+        {
+          "seed": 72,
+          "candidate": 29,
+          "gifts": 72,
+          "opponent": 34
+        },
+        {
+          "seed": 73,
+          "candidate": 23,
+          "gifts": 53,
+          "opponent": 17
+        },
+        {
+          "seed": 74,
+          "candidate": 31,
+          "gifts": 59,
+          "opponent": 29
+        },
+        {
+          "seed": 75,
+          "candidate": 53,
+          "gifts": 117,
+          "opponent": 51
+        },
+        {
+          "seed": 76,
+          "candidate": 63,
+          "gifts": 137,
+          "opponent": 64
+        },
+        {
+          "seed": 77,
+          "candidate": 83,
+          "gifts": 148,
+          "opponent": 79
+        },
+        {
+          "seed": 78,
+          "candidate": 130,
+          "gifts": 212,
+          "opponent": 126
+        },
+        {
+          "seed": 79,
+          "candidate": 93,
+          "gifts": 150,
+          "opponent": 82
+        },
+        {
+          "seed": 80,
+          "candidate": 77,
+          "gifts": 148,
+          "opponent": 75
+        },
+        {
+          "seed": 81,
+          "candidate": 80,
+          "gifts": 151,
+          "opponent": 82
+        },
+        {
+          "seed": 82,
+          "candidate": 168,
+          "gifts": 267,
+          "opponent": 152
+        },
+        {
+          "seed": 83,
+          "candidate": 154,
+          "gifts": 284,
+          "opponent": 138
+        },
+        {
+          "seed": 84,
+          "candidate": 23,
+          "gifts": 45,
+          "opponent": 25
+        },
+        {
+          "seed": 85,
+          "candidate": 30,
+          "gifts": 68,
+          "opponent": 26
+        },
+        {
+          "seed": 86,
+          "candidate": 32,
+          "gifts": 74,
+          "opponent": 26
+        },
+        {
+          "seed": 87,
+          "candidate": 57,
+          "gifts": 105,
+          "opponent": 50
+        },
+        {
+          "seed": 88,
+          "candidate": 59,
+          "gifts": 123,
+          "opponent": 49
+        },
+        {
+          "seed": 89,
+          "candidate": 95,
+          "gifts": 168,
+          "opponent": 103
+        },
+        {
+          "seed": 90,
+          "candidate": 73,
+          "gifts": 103,
+          "opponent": 78
+        },
+        {
+          "seed": 91,
+          "candidate": 108,
+          "gifts": 202,
+          "opponent": 96
+        },
+        {
+          "seed": 92,
+          "candidate": 88,
+          "gifts": 175,
+          "opponent": 81
+        },
+        {
+          "seed": 93,
+          "candidate": 120,
+          "gifts": 180,
+          "opponent": 116
+        },
+        {
+          "seed": 94,
+          "candidate": 151,
+          "gifts": 262,
+          "opponent": 101
+        },
+        {
+          "seed": 95,
+          "candidate": 112,
+          "gifts": 181,
+          "opponent": 110
+        }
+      ],
+      "protocol": {
+        "candidate": {
+          "counts": {
+            "observations": 21904,
+            "echoed_action_ticks": 21904
+          },
+          "max_response_ms": {
+            "ready": 341.53662499738857,
+            "loadout": 12.375874968711287,
+            "slow_tiles": 0.2517919638194144,
+            "elf_starts": 266.01654198020697,
+            "action": 26.241666986607015,
+            "goblin_setup": 327.67745800083503
+          },
+          "deadline_overruns": {},
+          "faults": {},
+          "forfeits": 0,
+          "stderr_processes": 0
+        },
+        "opponent": {
+          "counts": {
+            "observations": 21904,
+            "echoed_action_ticks": 21904
+          },
+          "max_response_ms": {
+            "ready": 486.7257080040872,
+            "goblin_setup": 547.4434999632649,
+            "action": 47.811917029321194,
+            "loadout": 11.454874998889863,
+            "slow_tiles": 0.40854100370779634,
+            "elf_starts": 435.19587500486523
+          },
+          "deadline_overruns": {},
+          "faults": {},
+          "forfeits": 0,
+          "stderr_processes": 0
+        }
+      },
+      "margin": 142,
+      "points": 18.0,
+      "runner_valid": true,
+      "valid": true
+    }
+  },
+  "repeatability_only": {
+    "final-fox": {
+      "wins": 13,
+      "draws": 2,
+      "losses": 9,
+      "candidate_delivered": 1856,
+      "opponent_delivered": 1856,
+      "normalized_margin": 0.0007706112792849918,
+      "games": [
+        {
+          "seed": 72,
+          "candidate": 34,
+          "gifts": 72,
+          "opponent": 36
+        },
+        {
+          "seed": 73,
+          "candidate": 18,
+          "gifts": 53,
+          "opponent": 17
+        },
+        {
+          "seed": 74,
+          "candidate": 29,
+          "gifts": 59,
+          "opponent": 29
+        },
+        {
+          "seed": 75,
+          "candidate": 50,
+          "gifts": 117,
+          "opponent": 47
+        },
+        {
+          "seed": 76,
+          "candidate": 63,
+          "gifts": 137,
+          "opponent": 60
+        },
+        {
+          "seed": 77,
+          "candidate": 81,
+          "gifts": 148,
+          "opponent": 89
+        },
+        {
+          "seed": 78,
+          "candidate": 131,
+          "gifts": 212,
+          "opponent": 132
+        },
+        {
+          "seed": 79,
+          "candidate": 92,
+          "gifts": 150,
+          "opponent": 88
+        },
+        {
+          "seed": 80,
+          "candidate": 86,
+          "gifts": 148,
+          "opponent": 84
+        },
+        {
+          "seed": 81,
+          "candidate": 81,
+          "gifts": 151,
+          "opponent": 79
+        },
+        {
+          "seed": 82,
+          "candidate": 155,
+          "gifts": 267,
+          "opponent": 162
+        },
+        {
+          "seed": 83,
+          "candidate": 144,
+          "gifts": 284,
+          "opponent": 140
+        },
+        {
+          "seed": 84,
+          "candidate": 22,
+          "gifts": 45,
+          "opponent": 22
+        },
+        {
+          "seed": 85,
+          "candidate": 25,
+          "gifts": 68,
+          "opponent": 26
+        },
+        {
+          "seed": 86,
+          "candidate": 31,
+          "gifts": 74,
+          "opponent": 34
+        },
+        {
+          "seed": 87,
+          "candidate": 55,
+          "gifts": 105,
+          "opponent": 53
+        },
+        {
+          "seed": 88,
+          "candidate": 52,
+          "gifts": 123,
+          "opponent": 47
+        },
+        {
+          "seed": 89,
+          "candidate": 97,
+          "gifts": 168,
+          "opponent": 106
+        },
+        {
+          "seed": 90,
+          "candidate": 71,
+          "gifts": 103,
+          "opponent": 69
+        },
+        {
+          "seed": 91,
+          "candidate": 100,
+          "gifts": 202,
+          "opponent": 95
+        },
+        {
+          "seed": 92,
+          "candidate": 86,
+          "gifts": 175,
+          "opponent": 79
+        },
+        {
+          "seed": 93,
+          "candidate": 110,
+          "gifts": 180,
+          "opponent": 108
+        },
+        {
+          "seed": 94,
+          "candidate": 137,
+          "gifts": 262,
+          "opponent": 144
+        },
+        {
+          "seed": 95,
+          "candidate": 106,
+          "gifts": 181,
+          "opponent": 110
+        }
+      ],
+      "protocol": {
+        "candidate": {
+          "counts": {
+            "observations": 22999,
+            "echoed_action_ticks": 22999
+          },
+          "max_response_ms": {
+            "ready": 562.0161250117235,
+            "loadout": 26.120666007045656,
+            "slow_tiles": 1.3642500271089375,
+            "elf_starts": 386.53854199219495,
+            "action": 162.60504204547033,
+            "goblin_setup": 409.240165958181
+          },
+          "deadline_overruns": {
+            "action": 162.60504204547033
+          },
+          "faults": {},
+          "forfeits": 0,
+          "stderr_processes": 0
+        },
+        "opponent": {
+          "counts": {
+            "observations": 22999,
+            "echoed_action_ticks": 22999
+          },
+          "max_response_ms": {
+            "ready": 499.49700001161546,
+            "goblin_setup": 492.2438749927096,
+            "action": 83.79495801636949,
+            "loadout": 28.34604197414592,
+            "slow_tiles": 0.8732909918762743,
+            "elf_starts": 384.44345898460597
+          },
+          "deadline_overruns": {},
+          "faults": {},
+          "forfeits": 0,
+          "stderr_processes": 0
+        }
+      },
+      "margin": 0,
+      "points": 14.0,
+      "runner_valid": true,
+      "valid": false
+    },
+    "final-fox-repeat": {
+      "wins": 13,
+      "draws": 2,
+      "losses": 9,
+      "candidate_delivered": 1856,
+      "opponent_delivered": 1856,
+      "normalized_margin": 0.0007706112792849918,
+      "games": [
+        {
+          "seed": 72,
+          "candidate": 34,
+          "gifts": 72,
+          "opponent": 36
+        },
+        {
+          "seed": 73,
+          "candidate": 18,
+          "gifts": 53,
+          "opponent": 17
+        },
+        {
+          "seed": 74,
+          "candidate": 29,
+          "gifts": 59,
+          "opponent": 29
+        },
+        {
+          "seed": 75,
+          "candidate": 50,
+          "gifts": 117,
+          "opponent": 47
+        },
+        {
+          "seed": 76,
+          "candidate": 63,
+          "gifts": 137,
+          "opponent": 60
+        },
+        {
+          "seed": 77,
+          "candidate": 81,
+          "gifts": 148,
+          "opponent": 89
+        },
+        {
+          "seed": 78,
+          "candidate": 131,
+          "gifts": 212,
+          "opponent": 132
+        },
+        {
+          "seed": 79,
+          "candidate": 92,
+          "gifts": 150,
+          "opponent": 88
+        },
+        {
+          "seed": 80,
+          "candidate": 86,
+          "gifts": 148,
+          "opponent": 84
+        },
+        {
+          "seed": 81,
+          "candidate": 81,
+          "gifts": 151,
+          "opponent": 79
+        },
+        {
+          "seed": 82,
+          "candidate": 155,
+          "gifts": 267,
+          "opponent": 162
+        },
+        {
+          "seed": 83,
+          "candidate": 144,
+          "gifts": 284,
+          "opponent": 140
+        },
+        {
+          "seed": 84,
+          "candidate": 22,
+          "gifts": 45,
+          "opponent": 22
+        },
+        {
+          "seed": 85,
+          "candidate": 25,
+          "gifts": 68,
+          "opponent": 26
+        },
+        {
+          "seed": 86,
+          "candidate": 31,
+          "gifts": 74,
+          "opponent": 34
+        },
+        {
+          "seed": 87,
+          "candidate": 55,
+          "gifts": 105,
+          "opponent": 53
+        },
+        {
+          "seed": 88,
+          "candidate": 52,
+          "gifts": 123,
+          "opponent": 47
+        },
+        {
+          "seed": 89,
+          "candidate": 97,
+          "gifts": 168,
+          "opponent": 106
+        },
+        {
+          "seed": 90,
+          "candidate": 71,
+          "gifts": 103,
+          "opponent": 69
+        },
+        {
+          "seed": 91,
+          "candidate": 100,
+          "gifts": 202,
+          "opponent": 95
+        },
+        {
+          "seed": 92,
+          "candidate": 86,
+          "gifts": 175,
+          "opponent": 79
+        },
+        {
+          "seed": 93,
+          "candidate": 110,
+          "gifts": 180,
+          "opponent": 108
+        },
+        {
+          "seed": 94,
+          "candidate": 137,
+          "gifts": 262,
+          "opponent": 144
+        },
+        {
+          "seed": 95,
+          "candidate": 106,
+          "gifts": 181,
+          "opponent": 110
+        }
+      ],
+      "protocol": {
+        "candidate": {
+          "counts": {
+            "observations": 22999,
+            "echoed_action_ticks": 22999
+          },
+          "max_response_ms": {
+            "ready": 563.3168750209734,
+            "loadout": 28.177333995699883,
+            "slow_tiles": 1.5551670221611857,
+            "elf_starts": 287.7557919709943,
+            "action": 90.87299997918308,
+            "goblin_setup": 344.48016597889364
+          },
+          "deadline_overruns": {},
+          "faults": {},
+          "forfeits": 0,
+          "stderr_processes": 0
+        },
+        "opponent": {
+          "counts": {
+            "observations": 22999,
+            "echoed_action_ticks": 22999
+          },
+          "max_response_ms": {
+            "ready": 588.5659999912605,
+            "goblin_setup": 333.79387500463054,
+            "action": 116.8750409851782,
+            "loadout": 31.197750009596348,
+            "slow_tiles": 1.267499988898635,
+            "elf_starts": 307.70470801508054
+          },
+          "deadline_overruns": {
+            "action": 116.8750409851782
+          },
+          "faults": {},
+          "forfeits": 0,
+          "stderr_processes": 0
+        }
+      },
+      "margin": 0,
+      "points": 14.0,
+      "runner_valid": true,
+      "valid": false
+    }
+  },
+  "other_runs": {
+    "00-control": {
+      "wins": 0,
+      "draws": 12,
+      "losses": 0,
+      "margin": 0,
+      "normalized_margin": 0.0,
+      "valid": true
+    },
+    "01-reservations": {
+      "wins": 14,
+      "draws": 4,
+      "losses": 6,
+      "margin": 21,
+      "normalized_margin": 0.006961105146118708,
+      "valid": true
+    },
+    "01-reservations-v4": {
+      "wins": 18,
+      "draws": 1,
+      "losses": 5,
+      "margin": 189,
+      "normalized_margin": 0.048026014449739966,
+      "valid": true
+    },
+    "02-contact-search": {
+      "wins": 5,
+      "draws": 0,
+      "losses": 19,
+      "margin": -218,
+      "normalized_margin": -0.05386371183956689,
+      "valid": false
+    },
+    "02-contact-search-v4": {
+      "wins": 9,
+      "draws": 1,
+      "losses": 14,
+      "margin": -68,
+      "normalized_margin": -0.03478811005998577,
+      "valid": false
+    },
+    "03-endgame-search": {
+      "wins": 14,
+      "draws": 4,
+      "losses": 6,
+      "margin": 21,
+      "normalized_margin": 0.00493704381089952,
+      "valid": true
+    },
+    "03-endgame-search-v4": {
+      "wins": 18,
+      "draws": 0,
+      "losses": 6,
+      "margin": 177,
+      "normalized_margin": 0.043456056212437165,
+      "valid": true
+    },
+    "04-time-forecast": {
+      "wins": 9,
+      "draws": 1,
+      "losses": 14,
+      "margin": -52,
+      "normalized_margin": -0.019035673114503167,
+      "valid": true
+    },
+    "04-time-forecast-v4": {
+      "wins": 14,
+      "draws": 1,
+      "losses": 9,
+      "margin": 112,
+      "normalized_margin": 0.02781267689918647,
+      "valid": true
+    },
+    "05-bottlenecks": {
+      "wins": 14,
+      "draws": 2,
+      "losses": 8,
+      "margin": -11,
+      "normalized_margin": 0.0014655148252963992,
+      "valid": true
+    },
+    "05-bottlenecks-v4": {
+      "wins": 18,
+      "draws": 1,
+      "losses": 5,
+      "margin": 237,
+      "normalized_margin": 0.05467738243804743,
+      "valid": true
+    },
+    "06-selected": {
+      "wins": 14,
+      "draws": 4,
+      "losses": 6,
+      "margin": 21,
+      "normalized_margin": 0.006961105146118708,
+      "valid": true
+    },
+    "06-selected-v4-retry": {
+      "wins": 18,
+      "draws": 1,
+      "losses": 5,
+      "margin": 215,
+      "normalized_margin": 0.05180890918658206,
+      "valid": false
+    },
+    "final-fox-repeat2": {
+      "wins": 11,
+      "draws": 3,
+      "losses": 10,
+      "margin": -4,
+      "normalized_margin": 0.0011823889600464559,
+      "valid": false
+    },
+    "final-v4": {
+      "wins": 19,
+      "draws": 0,
+      "losses": 5,
+      "margin": 163,
+      "normalized_margin": 0.03982450545633407,
+      "valid": false
+    }
+  },
+  "incomplete": [
+    "06-selected-v4"
+  ],
+  "matching_repeat_streams": 96,
+  "original_fox_unchanged": true
+}

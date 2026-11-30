@@ -1,0 +1,6 @@
+final-v4-retry {'wins': 19, 'draws': 0, 'losses': 5, 'margin': 163, 'valid': True}
+final-v5 {'wins': 18, 'draws': 0, 'losses': 6, 'margin': 142, 'valid': True}
+Matching player action streams: 96
+Incomplete, excluded: ['06-selected-v4']
+Runner faults or measured overruns, excluded: ['02-contact-search', '02-contact-search-v4', '06-selected-v4-retry', 'final-fox-repeat2', 'final-v4']
+Repeatability only (wall-clock overruns prevent timing qualification): ['final-fox', 'final-fox-repeat']

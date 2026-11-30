@@ -1,0 +1,38 @@
+✔ 1200 local combat transitions match the official engine: 1–3 Elves, 1–4 Goblins, busy/roads/blocks/order (936.374084ms)
+✔ catch precedes delivery and pins a node catcher at the shared departure node (1.909959ms)
+✔ busy road catch travels inert, then waits full destruction ticks; forced dwell moves (1.911209ms)
+✔ multiple catches consume the arriving gift; catches process all nodes before edges (0.11575ms)
+✔ collision geometry agrees with 1458 actual official-engine one-step outcomes (948.364917ms)
+✔ time horizon looks beyond three cheap edges but never expands past its tick budget (10.072ms)
+✔ weighted forecast stops after one 8-tick road, but includes a committed transit endpoint (1.231ms)
+✔ Dial APSP agrees with independent Floyd after slow tiles and blocks (19.870166ms)
+✔ bridges update after each block and identify a cycle becoming a tree (4.204167ms)
+✔ all-goal search uses nonnegative fixed costs and exposes only settled labels (0.49225ms)
+✔ lazy fallback distances do not need full APSP and disconnected nodes are infinite (0.081833ms)
+✔ JSONL elf: draft, tick echo, transit and clean game_over (629.2955ms)
+✔ JSONL goblin: draft, tick echo, transit and clean game_over (103.925167ms)
+✔ rectangular hunter assignment is globally minimal on small matrices (0.739125ms)
+✔ interception tasks exclude proven-empty Elves and remain bounded (10.157542ms)
+✔ a locked catcher is unavailable to Hungarian assignment; another hunter fills the chase (10.518916ms)
+✔ all hunters reserved is a valid empty assignment, not an empty-matrix failure (0.281917ms)
+✔ draft gives every gift exactly once, legal starts and connected roadblocks (9.928792ms)
+✔ a tree never gets disconnected for roadblock budget; empty loadouts are valid (0.311458ms)
+✔ both sides produce legal action-order moves and synchronize unexpected terrain (7.8315ms)
+✔ contact search rejects an immediate last-gift interception in favor of the safe exit (5.889625ms)
+✔ no nearby hunters preserves baseline and inputs are immutable (1.592708ms)
+✔ catch timing includes departing dwell-limited node, destruction, and busy road arrival (1.79275ms)
+✔ collision reconstruction distinguishes same-direction, pre-crossing and actual road crossing (0.568167ms)
+✔ priority catches exploit departure occupancy and opposite committed road (1.197167ms)
+✔ empty-carrier proof requires actual collision with an unchanged active goblin (0.889334ms)
+✔ posterior stays normalized, excludes own visited nodes, and uses no secret gift fields (0.17275ms)
+✔ articulation pockets include attached cycles, not just bridge/dead-end branches (3.04ms)
+✔ pocket entry risk allows collecting all remaining cargo and never taxes exits (0.761625ms)
+✔ a biconnected cycle has no small one-exit pocket; removing a road changes topology (0.128208ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1221.444666

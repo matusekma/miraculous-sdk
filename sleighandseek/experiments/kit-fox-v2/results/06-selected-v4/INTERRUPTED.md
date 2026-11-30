@@ -1,0 +1,1 @@
+This run was interrupted by the parent tool's 240-second command timeout after 23 of 24 maps. It has no complete protocol audit or summary and is NOT a completed benchmark. The host load average was 20 at inspection; no benchmark child processes remained running. Retain the partial transcript and replays for diagnosis. A fresh run under a new label is required.

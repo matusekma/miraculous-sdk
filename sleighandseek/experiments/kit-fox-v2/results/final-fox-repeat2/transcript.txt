@@ -1,0 +1,43 @@
+maps (seeds): 72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95   (play them again: --seeds 72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95)
+
+A = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/kit-fox-v2/results/final-fox-repeat2/source/bot.ts, B = /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/kit-fox/bot.ts (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       944 nodes, seed 72: A as Elf 34/72 (38 destroyed), B as Elf 35/72 (37 destroyed) -> B wins
+walls, 1 elf      477 nodes, seed 73: A as Elf 18/53 (35 destroyed), B as Elf 19/53 (34 destroyed) -> B wins
+spatial, 1 elf    555 nodes, seed 74: A as Elf 29/59 (30 destroyed), B as Elf 29/59 (30 destroyed) -> a draw
+grid, 2 elves    1122 nodes, seed 75: A as Elf 50/117 (67 destroyed), B as Elf 47/117 (70 destroyed) -> A wins
+walls, 2 elves   1335 nodes, seed 76: A as Elf 63/137 (74 destroyed), B as Elf 60/137 (77 destroyed) -> A wins
+spatial, 2 elves 1418 nodes, seed 77: A as Elf 84/148 (64 destroyed), B as Elf 89/148 (59 destroyed) -> B wins
+grid, 3 elves    1347 nodes, seed 78: A as Elf 131/212 (81 destroyed), B as Elf 132/212 (80 destroyed) -> B wins
+walls, 3 elves    961 nodes, seed 79: A as Elf 92/150 (58 destroyed), B as Elf 88/150 (62 destroyed) -> A wins
+spatial, 3 elves  448 nodes, seed 80: A as Elf 86/148 (62 destroyed), B as Elf 84/148 (64 destroyed) -> A wins
+grid, 4 elves     421 nodes, seed 81: A as Elf 81/151 (70 destroyed), B as Elf 79/151 (72 destroyed) -> A wins
+walls, 4 elves    853 nodes, seed 82: A as Elf 155/267 (112 destroyed), B as Elf 162/267 (105 destroyed) -> B wins
+spatial, 4 elves 1077 nodes, seed 83: A as Elf 136/284 (148 destroyed), B as Elf 142/284 (142 destroyed) -> B wins
+grid, 1 elf       437 nodes, seed 84: A as Elf 22/45 (23 destroyed), B as Elf 22/45 (23 destroyed) -> a draw
+walls, 1 elf      766 nodes, seed 85: A as Elf 25/68 (43 destroyed), B as Elf 26/68 (42 destroyed) -> B wins
+spatial, 1 elf   1079 nodes, seed 86: A as Elf 34/74 (40 destroyed), B as Elf 34/74 (40 destroyed) -> a draw
+grid, 2 elves     717 nodes, seed 87: A as Elf 55/105 (50 destroyed), B as Elf 53/105 (52 destroyed) -> A wins
+walls, 2 elves   1320 nodes, seed 88: A as Elf 53/123 (70 destroyed), B as Elf 47/123 (76 destroyed) -> A wins
+spatial, 2 elves 1375 nodes, seed 89: A as Elf 97/168 (71 destroyed), B as Elf 106/168 (62 destroyed) -> B wins
+grid, 3 elves     404 nodes, seed 90: A as Elf 71/103 (32 destroyed), B as Elf 69/103 (34 destroyed) -> A wins
+walls, 3 elves   1443 nodes, seed 91: A as Elf 100/202 (102 destroyed), B as Elf 95/202 (107 destroyed) -> A wins
+spatial, 3 elves 1336 nodes, seed 92: A as Elf 86/175 (89 destroyed), B as Elf 79/175 (96 destroyed) -> A wins
+grid, 4 elves     661 nodes, seed 93: A as Elf 110/180 (70 destroyed), B as Elf 108/180 (72 destroyed) -> A wins
+walls, 4 elves   1431 nodes, seed 94: A as Elf 137/262 (125 destroyed), B as Elf 144/262 (118 destroyed) -> B wins
+spatial, 4 elves  712 nodes, seed 95: A as Elf 106/181 (75 destroyed), B as Elf 110/181 (71 destroyed) -> B wins
+
+grid, 1 elf     : A 0 wins, 1 draws, B 1 wins
+walls, 1 elf    : A 0 wins, 0 draws, B 2 wins
+spatial, 1 elf  : A 0 wins, 2 draws, B 0 wins
+grid, 2 elves   : A 2 wins, 0 draws, B 0 wins
+walls, 2 elves  : A 2 wins, 0 draws, B 0 wins
+spatial, 2 elves: A 0 wins, 0 draws, B 2 wins
+grid, 3 elves   : A 1 wins, 0 draws, B 1 wins
+walls, 3 elves  : A 2 wins, 0 draws, B 0 wins
+spatial, 3 elves: A 2 wins, 0 draws, B 0 wins
+grid, 4 elves   : A 2 wins, 0 draws, B 0 wins
+walls, 4 elves  : A 0 wins, 0 draws, B 2 wins
+spatial, 4 elves: A 0 wins, 0 draws, B 2 wins
+
+logs in /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/kit-fox-v2/results/final-fox-repeat2/replays: open viewer.html and pick one
+protocol audit: /Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/kit-fox-v2/results/final-fox-repeat2/protocol-audit.json
