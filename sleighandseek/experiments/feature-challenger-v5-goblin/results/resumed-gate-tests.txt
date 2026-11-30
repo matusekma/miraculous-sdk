@@ -1,0 +1,11 @@
+test_aggregate_gain_cannot_hide_one_seed_regression (__main__.GateTests.test_aggregate_gain_cannot_hide_one_seed_regression) ... ok
+test_elf_delivery_parity_is_not_enough_when_actions_change (__main__.GateTests.test_elf_delivery_parity_is_not_enough_when_actions_change) ... ok
+test_equivalent_halves_pass_comparison (__main__.GateTests.test_equivalent_halves_pass_comparison) ... ok
+test_incomplete_and_duplicate_audits_fail (__main__.GateTests.test_incomplete_and_duplicate_audits_fail) ... ok
+test_source_drift_fails (__main__.GateTests.test_source_drift_fails) ... ok
+test_tick_timeout_stderr_and_dwell_faults_fail (__main__.GateTests.test_tick_timeout_stderr_and_dwell_faults_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

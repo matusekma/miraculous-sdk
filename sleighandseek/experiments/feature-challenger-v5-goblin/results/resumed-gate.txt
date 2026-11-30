@@ -1,0 +1,31 @@
+{
+  "accepted": true,
+  "gate": "per seed, not merely aggregate",
+  "improved_core_opponents": [
+    "astra"
+  ],
+  "matching_elf_halves": 108,
+  "candidate_halves": 216,
+  "counts": {
+    "observations": 129281,
+    "echoed_action_ticks": 129281
+  },
+  "max_response_ms": {
+    "ready": 766.3560000000871,
+    "loadout": 29.70179200201528,
+    "slow_tiles": 8.143582999764476,
+    "elf_starts": 553.8282089983113,
+    "action": 48.96616599580739,
+    "goblin_setup": 1046.0377089984831
+  },
+  "responses_at_least_90_ms": []
+}
+baseline 1746 31 31 0
+typescript 1746 31 31 0
+sol56 1300 815 807 8
+sol61 1202 856 855 1
+astra 1099 953 939 14
+v1 1099 951 951 0
+v2 1065 964 964 0
+v3 971 880 880 0
+heldout 1113 1034 1023 11

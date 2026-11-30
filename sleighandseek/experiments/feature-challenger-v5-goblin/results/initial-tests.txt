@@ -1,0 +1,69 @@
+
+> test
+> node --test test/*.test.ts
+
+✔ ALT is admissible and consistent on all weighted fixture edges (2.518084ms)
+✔ A* equals Dijkstra for every pair including snow and removed roads (2.743542ms)
+✔ A* nonnegative snapshot penalties preserve optimality against independent Floyd oracle (1.961042ms)
+✔ ALT prunes dead-end branches without changing weighted shortest path (2.216167ms)
+✔ bounded A* marks truncation and rejects invalid penalties (0.683459ms)
+✔ A* respects first-hop legality and unreachable targets (0.879834ms)
+✔ deterministic rectangular assignment reaches global minimum (5.765458ms)
+✔ detour roadblocks keep connected map and never exceed quota (2.32775ms)
+✔ insertion draft is deterministic and partitions gifts exactly (1.533542ms)
+✔ complete features compile exactly to checked-in imported TypeScript (4.877708ms)
+✔ compiler rejects header (0.198ms)
+✔ compiler rejects side (0.069ms)
+✔ compiler rejects phase (0.271041ms)
+✔ compiler rejects prototype phase (0.322167ms)
+✔ compiler rejects policy (0.070084ms)
+✔ compiler rejects parameter (0.0705ms)
+✔ compiler rejects missing parameter (0.076ms)
+✔ compiler rejects duplicate parameter (0.079083ms)
+✔ compiler rejects negative (0.096375ms)
+✔ compiler rejects infinite (0.065958ms)
+✔ compiler rejects NaN (0.052417ms)
+✔ compiler rejects exponent (0.260125ms)
+✔ compiler rejects leading zero (0.317542ms)
+✔ compiler rejects out of range (0.165625ms)
+✔ compiler rejects fractional integer (0.322458ms)
+✔ compiler rejects missing scenario (0.213375ms)
+✔ compiler rejects duplicate scenario (1.025083ms)
+✔ compiler rejects duplicate phase (0.134959ms)
+✔ compiler rejects reordered steps (0.045958ms)
+✔ compiler rejects comment (0.058625ms)
+✔ compiler rejects tag (0.054875ms)
+✔ compiler rejects code (0.090333ms)
+✔ compiler rejects outline (0.106875ms)
+✔ compiler rejects missing Then (0.048916ms)
+✔ bad Goblin input prevents complete compilation (0.565709ms)
+✔ elf JSONL smoke echoes every tick and exits cleanly (244.326625ms)
+✔ goblin JSONL smoke echoes every tick and exits cleanly (183.674333ms)
+✔ move ordering follows obs.my, transit is inert, dwell limit is respected (6.359458ms)
+✔ Goblin never accesses private cargo destinations ownership or gift fields (0.370708ms)
+✔ Elf switches for cargo, threats, heavy cargo, slow roads, detours, clock, loops and learned pursuit (0.089666ms)
+✔ Goblin switches only on public clock trajectory repetition commitment and shortcuts (0.056708ms)
+✔ opposite-road crossing uses compiled finite loss and ignores busy Goblins (0.2755ms)
+✔ compiled numeric feature changes alter live mode decisions (0.076375ms)
+✔ Goblin construction ignores even injected destination getters (0.163042ms)
+✔ per-tick route expansions stay within configured deterministic limit (0.23475ms)
+✔ runtime imports are contained and never parse feature files or use fs (6.240375ms)
+{"timing":{"init":298.004416,"goblinInit":239.415709,"elfDraft":39.431625000000054,"goblinDraft":292.1300410000001,"maxima":{"elf":14.153583000000026,"goblin":4.263875000000098},"warnings":[],"rss":171926720}}
+✔ 1500-node, 4-Elf, 32-Goblin workload stays below action and setup deadlines (1270.475875ms)
+✔ all-goal search equals separate complete A* for every nonnegative cost pair (9.426291ms)
+✔ all-goal search marks unsettled goals unreachable instead of claiming optimality (1.433791ms)
+✔ all-goal search rejects negative and nonfinite penalty functions (0.70775ms)
+✔ cargo isolation sacrifices the hard outlier ahead of a delivery cluster (2.259083ms)
+✔ compiled loss alters live road crossing economics without treating catches as forbidden (4.145417ms)
+✔ feature-selected search policies dispatch distinct search algorithms (0.859375ms)
+✔ elf compiler validates every numeric boundary and required parameter (12.944584ms)
+✔ goblin compiler validates every numeric boundary and required parameter (1.823208ms)
+✔ strict compiler rejects unimplemented policies rather than selecting a fallback (1.674166ms)
+ℹ tests 56
+ℹ suites 0
+ℹ pass 56
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1743.98475

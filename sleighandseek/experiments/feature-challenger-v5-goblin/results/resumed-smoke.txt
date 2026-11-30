@@ -1,0 +1,24 @@
+✔ empty inference requires consecutive observations and an active failed catch (1.4705ms)
+✔ arrival-departure overlap and one-tick swap are failed catch witnesses (0.205708ms)
+✔ unrelated occupied nodes and mid-road endpoints are not catch witnesses (0.103916ms)
+✔ proven empty elves stay excluded from forecasts and immediate pursuit (0.655583ms)
+✔ compiled public-assignment selection retains the baseline inference behavior (0.144458ms)
+✔ elf JSONL smoke echoes every tick and exits cleanly (160.604791ms)
+✔ goblin JSONL smoke echoes every tick and exits cleanly (152.665959ms)
+✔ move ordering follows obs.my, transit is inert, dwell limit is respected (2.179ms)
+✔ Goblin never accesses private cargo destinations ownership or gift fields (0.269708ms)
+✔ Elf switches for cargo, threats, heavy cargo, slow roads, detours, clock, loops and learned pursuit (0.073583ms)
+✔ Goblin switches only on public clock trajectory repetition commitment and shortcuts (0.051875ms)
+✔ opposite-road crossing uses compiled finite loss and ignores busy Goblins (0.119ms)
+✔ compiled numeric feature changes alter live mode decisions (0.050209ms)
+✔ Goblin construction ignores even injected destination getters (0.121334ms)
+✔ per-tick route expansions stay within configured deterministic limit (0.202709ms)
+✔ runtime imports are contained and never parse feature files or use fs (2.629834ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 536.459292

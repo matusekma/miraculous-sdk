@@ -1,0 +1,987 @@
+{
+  "accepted": true,
+  "gate": "per seed, not merely aggregate",
+  "improved_core_opponents": [
+    "astra"
+  ],
+  "matching_elf_halves": 108,
+  "candidate_halves": 216,
+  "counts": {
+    "observations": 129281,
+    "echoed_action_ticks": 129281
+  },
+  "max_response_ms": {
+    "ready": 766.3560000000871,
+    "loadout": 29.70179200201528,
+    "slow_tiles": 8.143582999764476,
+    "elf_starts": 553.8282089983113,
+    "action": 48.96616599580739,
+    "goblin_setup": 1046.0377089984831
+  },
+  "responses_at_least_90_ms": [],
+  "experiments": [
+    {
+      "opponent": "baseline",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "games": [
+        {
+          "seed": 0,
+          "elf_delivered": 46,
+          "v4_conceded": 4,
+          "v5_conceded": 4,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 1,
+          "elf_delivered": 90,
+          "v4_conceded": 0,
+          "v5_conceded": 0,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 2,
+          "elf_delivered": 64,
+          "v4_conceded": 0,
+          "v5_conceded": 0,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 3,
+          "elf_delivered": 89,
+          "v4_conceded": 5,
+          "v5_conceded": 5,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 4,
+          "elf_delivered": 135,
+          "v4_conceded": 3,
+          "v5_conceded": 3,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 5,
+          "elf_delivered": 89,
+          "v4_conceded": 1,
+          "v5_conceded": 1,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 6,
+          "elf_delivered": 119,
+          "v4_conceded": 1,
+          "v5_conceded": 1,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 7,
+          "elf_delivered": 247,
+          "v4_conceded": 6,
+          "v5_conceded": 6,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 8,
+          "elf_delivered": 185,
+          "v4_conceded": 0,
+          "v5_conceded": 0,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 9,
+          "elf_delivered": 230,
+          "v4_conceded": 8,
+          "v5_conceded": 8,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 10,
+          "elf_delivered": 226,
+          "v4_conceded": 3,
+          "v5_conceded": 3,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 11,
+          "elf_delivered": 226,
+          "v4_conceded": 0,
+          "v5_conceded": 0,
+          "goblin_gain": 0
+        }
+      ],
+      "elf_delivered": 1746,
+      "v4_conceded": 31,
+      "v5_conceded": 31,
+      "goblin_gain": 0
+    },
+    {
+      "opponent": "typescript",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "games": [
+        {
+          "seed": 0,
+          "elf_delivered": 46,
+          "v4_conceded": 4,
+          "v5_conceded": 4,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 1,
+          "elf_delivered": 90,
+          "v4_conceded": 0,
+          "v5_conceded": 0,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 2,
+          "elf_delivered": 64,
+          "v4_conceded": 0,
+          "v5_conceded": 0,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 3,
+          "elf_delivered": 89,
+          "v4_conceded": 5,
+          "v5_conceded": 5,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 4,
+          "elf_delivered": 135,
+          "v4_conceded": 3,
+          "v5_conceded": 3,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 5,
+          "elf_delivered": 89,
+          "v4_conceded": 1,
+          "v5_conceded": 1,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 6,
+          "elf_delivered": 119,
+          "v4_conceded": 1,
+          "v5_conceded": 1,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 7,
+          "elf_delivered": 247,
+          "v4_conceded": 6,
+          "v5_conceded": 6,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 8,
+          "elf_delivered": 185,
+          "v4_conceded": 0,
+          "v5_conceded": 0,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 9,
+          "elf_delivered": 230,
+          "v4_conceded": 8,
+          "v5_conceded": 8,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 10,
+          "elf_delivered": 226,
+          "v4_conceded": 3,
+          "v5_conceded": 3,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 11,
+          "elf_delivered": 226,
+          "v4_conceded": 0,
+          "v5_conceded": 0,
+          "goblin_gain": 0
+        }
+      ],
+      "elf_delivered": 1746,
+      "v4_conceded": 31,
+      "v5_conceded": 31,
+      "goblin_gain": 0
+    },
+    {
+      "opponent": "sol56",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "games": [
+        {
+          "seed": 0,
+          "elf_delivered": 30,
+          "v4_conceded": 21,
+          "v5_conceded": 21,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 1,
+          "elf_delivered": 51,
+          "v4_conceded": 28,
+          "v5_conceded": 28,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 2,
+          "elf_delivered": 51,
+          "v4_conceded": 33,
+          "v5_conceded": 33,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 3,
+          "elf_delivered": 65,
+          "v4_conceded": 38,
+          "v5_conceded": 34,
+          "goblin_gain": 4
+        },
+        {
+          "seed": 4,
+          "elf_delivered": 75,
+          "v4_conceded": 62,
+          "v5_conceded": 58,
+          "goblin_gain": 4
+        },
+        {
+          "seed": 5,
+          "elf_delivered": 73,
+          "v4_conceded": 45,
+          "v5_conceded": 45,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 6,
+          "elf_delivered": 100,
+          "v4_conceded": 62,
+          "v5_conceded": 62,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 7,
+          "elf_delivered": 179,
+          "v4_conceded": 102,
+          "v5_conceded": 102,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 8,
+          "elf_delivered": 156,
+          "v4_conceded": 91,
+          "v5_conceded": 91,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 9,
+          "elf_delivered": 176,
+          "v4_conceded": 123,
+          "v5_conceded": 123,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 10,
+          "elf_delivered": 163,
+          "v4_conceded": 112,
+          "v5_conceded": 112,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 11,
+          "elf_delivered": 181,
+          "v4_conceded": 98,
+          "v5_conceded": 98,
+          "goblin_gain": 0
+        }
+      ],
+      "elf_delivered": 1300,
+      "v4_conceded": 815,
+      "v5_conceded": 807,
+      "goblin_gain": 8
+    },
+    {
+      "opponent": "sol61",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "games": [
+        {
+          "seed": 0,
+          "elf_delivered": 23,
+          "v4_conceded": 14,
+          "v5_conceded": 14,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 1,
+          "elf_delivered": 44,
+          "v4_conceded": 12,
+          "v5_conceded": 12,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 2,
+          "elf_delivered": 39,
+          "v4_conceded": 33,
+          "v5_conceded": 33,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 3,
+          "elf_delivered": 59,
+          "v4_conceded": 40,
+          "v5_conceded": 40,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 4,
+          "elf_delivered": 74,
+          "v4_conceded": 60,
+          "v5_conceded": 59,
+          "goblin_gain": 1
+        },
+        {
+          "seed": 5,
+          "elf_delivered": 62,
+          "v4_conceded": 49,
+          "v5_conceded": 49,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 6,
+          "elf_delivered": 93,
+          "v4_conceded": 68,
+          "v5_conceded": 68,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 7,
+          "elf_delivered": 168,
+          "v4_conceded": 79,
+          "v5_conceded": 79,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 8,
+          "elf_delivered": 129,
+          "v4_conceded": 101,
+          "v5_conceded": 101,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 9,
+          "elf_delivered": 180,
+          "v4_conceded": 128,
+          "v5_conceded": 128,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 10,
+          "elf_delivered": 172,
+          "v4_conceded": 136,
+          "v5_conceded": 136,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 11,
+          "elf_delivered": 159,
+          "v4_conceded": 136,
+          "v5_conceded": 136,
+          "goblin_gain": 0
+        }
+      ],
+      "elf_delivered": 1202,
+      "v4_conceded": 856,
+      "v5_conceded": 855,
+      "goblin_gain": 1
+    },
+    {
+      "opponent": "astra",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "games": [
+        {
+          "seed": 0,
+          "elf_delivered": 19,
+          "v4_conceded": 21,
+          "v5_conceded": 21,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 1,
+          "elf_delivered": 45,
+          "v4_conceded": 44,
+          "v5_conceded": 44,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 2,
+          "elf_delivered": 45,
+          "v4_conceded": 30,
+          "v5_conceded": 30,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 3,
+          "elf_delivered": 59,
+          "v4_conceded": 53,
+          "v5_conceded": 53,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 4,
+          "elf_delivered": 69,
+          "v4_conceded": 77,
+          "v5_conceded": 63,
+          "goblin_gain": 14
+        },
+        {
+          "seed": 5,
+          "elf_delivered": 62,
+          "v4_conceded": 50,
+          "v5_conceded": 50,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 6,
+          "elf_delivered": 86,
+          "v4_conceded": 80,
+          "v5_conceded": 80,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 7,
+          "elf_delivered": 138,
+          "v4_conceded": 104,
+          "v5_conceded": 104,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 8,
+          "elf_delivered": 128,
+          "v4_conceded": 101,
+          "v5_conceded": 101,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 9,
+          "elf_delivered": 170,
+          "v4_conceded": 142,
+          "v5_conceded": 142,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 10,
+          "elf_delivered": 154,
+          "v4_conceded": 141,
+          "v5_conceded": 141,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 11,
+          "elf_delivered": 124,
+          "v4_conceded": 110,
+          "v5_conceded": 110,
+          "goblin_gain": 0
+        }
+      ],
+      "elf_delivered": 1099,
+      "v4_conceded": 953,
+      "v5_conceded": 939,
+      "goblin_gain": 14
+    },
+    {
+      "opponent": "v1",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "games": [
+        {
+          "seed": 0,
+          "elf_delivered": 26,
+          "v4_conceded": 23,
+          "v5_conceded": 23,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 1,
+          "elf_delivered": 47,
+          "v4_conceded": 33,
+          "v5_conceded": 33,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 2,
+          "elf_delivered": 44,
+          "v4_conceded": 35,
+          "v5_conceded": 35,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 3,
+          "elf_delivered": 61,
+          "v4_conceded": 46,
+          "v5_conceded": 46,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 4,
+          "elf_delivered": 73,
+          "v4_conceded": 71,
+          "v5_conceded": 71,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 5,
+          "elf_delivered": 61,
+          "v4_conceded": 52,
+          "v5_conceded": 52,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 6,
+          "elf_delivered": 80,
+          "v4_conceded": 75,
+          "v5_conceded": 75,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 7,
+          "elf_delivered": 138,
+          "v4_conceded": 106,
+          "v5_conceded": 106,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 8,
+          "elf_delivered": 126,
+          "v4_conceded": 101,
+          "v5_conceded": 101,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 9,
+          "elf_delivered": 168,
+          "v4_conceded": 150,
+          "v5_conceded": 150,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 10,
+          "elf_delivered": 147,
+          "v4_conceded": 137,
+          "v5_conceded": 137,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 11,
+          "elf_delivered": 128,
+          "v4_conceded": 122,
+          "v5_conceded": 122,
+          "goblin_gain": 0
+        }
+      ],
+      "elf_delivered": 1099,
+      "v4_conceded": 951,
+      "v5_conceded": 951,
+      "goblin_gain": 0
+    },
+    {
+      "opponent": "v2",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "games": [
+        {
+          "seed": 0,
+          "elf_delivered": 30,
+          "v4_conceded": 22,
+          "v5_conceded": 22,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 1,
+          "elf_delivered": 43,
+          "v4_conceded": 33,
+          "v5_conceded": 33,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 2,
+          "elf_delivered": 37,
+          "v4_conceded": 33,
+          "v5_conceded": 33,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 3,
+          "elf_delivered": 53,
+          "v4_conceded": 47,
+          "v5_conceded": 47,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 4,
+          "elf_delivered": 50,
+          "v4_conceded": 67,
+          "v5_conceded": 67,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 5,
+          "elf_delivered": 69,
+          "v4_conceded": 50,
+          "v5_conceded": 50,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 6,
+          "elf_delivered": 86,
+          "v4_conceded": 67,
+          "v5_conceded": 67,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 7,
+          "elf_delivered": 105,
+          "v4_conceded": 113,
+          "v5_conceded": 113,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 8,
+          "elf_delivered": 145,
+          "v4_conceded": 99,
+          "v5_conceded": 99,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 9,
+          "elf_delivered": 157,
+          "v4_conceded": 155,
+          "v5_conceded": 155,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 10,
+          "elf_delivered": 147,
+          "v4_conceded": 153,
+          "v5_conceded": 153,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 11,
+          "elf_delivered": 143,
+          "v4_conceded": 125,
+          "v5_conceded": 125,
+          "goblin_gain": 0
+        }
+      ],
+      "elf_delivered": 1065,
+      "v4_conceded": 964,
+      "v5_conceded": 964,
+      "goblin_gain": 0
+    },
+    {
+      "opponent": "v3",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "games": [
+        {
+          "seed": 0,
+          "elf_delivered": 27,
+          "v4_conceded": 24,
+          "v5_conceded": 24,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 1,
+          "elf_delivered": 38,
+          "v4_conceded": 30,
+          "v5_conceded": 30,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 2,
+          "elf_delivered": 24,
+          "v4_conceded": 27,
+          "v5_conceded": 27,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 3,
+          "elf_delivered": 52,
+          "v4_conceded": 49,
+          "v5_conceded": 49,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 4,
+          "elf_delivered": 77,
+          "v4_conceded": 74,
+          "v5_conceded": 74,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 5,
+          "elf_delivered": 40,
+          "v4_conceded": 50,
+          "v5_conceded": 50,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 6,
+          "elf_delivered": 79,
+          "v4_conceded": 76,
+          "v5_conceded": 76,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 7,
+          "elf_delivered": 98,
+          "v4_conceded": 80,
+          "v5_conceded": 80,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 8,
+          "elf_delivered": 108,
+          "v4_conceded": 100,
+          "v5_conceded": 100,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 9,
+          "elf_delivered": 157,
+          "v4_conceded": 137,
+          "v5_conceded": 137,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 10,
+          "elf_delivered": 141,
+          "v4_conceded": 124,
+          "v5_conceded": 124,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 11,
+          "elf_delivered": 130,
+          "v4_conceded": 109,
+          "v5_conceded": 109,
+          "goblin_gain": 0
+        }
+      ],
+      "elf_delivered": 971,
+      "v4_conceded": 880,
+      "v5_conceded": 880,
+      "goblin_gain": 0
+    },
+    {
+      "opponent": "heldout",
+      "seeds": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "games": [
+        {
+          "seed": 12,
+          "elf_delivered": 41,
+          "v4_conceded": 35,
+          "v5_conceded": 35,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 13,
+          "elf_delivered": 18,
+          "v4_conceded": 19,
+          "v5_conceded": 19,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 14,
+          "elf_delivered": 19,
+          "v4_conceded": 18,
+          "v5_conceded": 18,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 15,
+          "elf_delivered": 88,
+          "v4_conceded": 83,
+          "v5_conceded": 82,
+          "goblin_gain": 1
+        },
+        {
+          "seed": 16,
+          "elf_delivered": 76,
+          "v4_conceded": 64,
+          "v5_conceded": 57,
+          "goblin_gain": 7
+        },
+        {
+          "seed": 17,
+          "elf_delivered": 93,
+          "v4_conceded": 99,
+          "v5_conceded": 96,
+          "goblin_gain": 3
+        },
+        {
+          "seed": 18,
+          "elf_delivered": 117,
+          "v4_conceded": 93,
+          "v5_conceded": 93,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 19,
+          "elf_delivered": 91,
+          "v4_conceded": 75,
+          "v5_conceded": 75,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 20,
+          "elf_delivered": 87,
+          "v4_conceded": 89,
+          "v5_conceded": 89,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 21,
+          "elf_delivered": 137,
+          "v4_conceded": 130,
+          "v5_conceded": 130,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 22,
+          "elf_delivered": 150,
+          "v4_conceded": 131,
+          "v5_conceded": 131,
+          "goblin_gain": 0
+        },
+        {
+          "seed": 23,
+          "elf_delivered": 196,
+          "v4_conceded": 198,
+          "v5_conceded": 198,
+          "goblin_gain": 0
+        }
+      ],
+      "elf_delivered": 1113,
+      "v4_conceded": 1034,
+      "v5_conceded": 1023,
+      "goblin_gain": 11
+    }
+  ]
+}

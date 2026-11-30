@@ -1,0 +1,10 @@
+maps (seeds): 0,1   (play them again: --seeds 0,1)
+
+A = bot.ts, B = random (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       771 nodes, seed 0: A as Elf 44/46 (2 destroyed), B as Elf 0/46 (46 destroyed) -> A wins
+walls, 1 elf     1469 nodes, seed 1: A as Elf 92/92, B as Elf 1/92 (91 destroyed) -> A wins
+
+grid, 1 elf     : A 1 wins, 0 draws, B 0 wins
+walls, 1 elf    : A 1 wins, 0 draws, B 0 wins
+
+logs in results/player-kit-smoke: open viewer.html and pick one
