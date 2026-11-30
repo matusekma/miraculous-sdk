@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 import type { LineId, Stage } from './factory'
 
-export type AppId = 'factory' | 'terminal' | 'reindeer' | 'about' | 'wishes'
+export type AppId = 'factory' | 'terminal' | 'reindeer' | 'about' | 'wishes' | 'games'
 
 export interface Win {
   id: AppId

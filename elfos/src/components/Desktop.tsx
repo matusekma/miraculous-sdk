@@ -13,6 +13,7 @@ import { WishesApp } from '../apps/Wishes'
 import { ReindeerApp } from '../apps/Reindeer'
 import { TerminalApp } from '../apps/Terminal'
 import { AboutApp } from '../apps/About'
+import { GamesApp } from '../apps/Games'
 
 const APPS: Record<AppId, AppMeta & { render: () => ReactNode }> = {
   factory: { title: 'Toy Factory Control', icon: '🏭', size: [1260, 720], pos: [-14, 56], render: () => <FactoryApp /> },
@@ -20,6 +21,7 @@ const APPS: Record<AppId, AppMeta & { render: () => ReactNode }> = {
   reindeer: { title: 'Reindeer Stables', icon: '🦌', size: [760, 600], pos: [-60, 80], render: () => <ReindeerApp /> },
   terminal: { title: 'elfsh — tinsel@northpole', icon: '⌨️', size: [700, 440], pos: [360, 120], render: () => <TerminalApp /> },
   about: { title: 'About ElfOS', icon: '🎩', size: [880, 640], pos: [340, 60], render: () => <AboutApp /> },
+  games: { title: 'Elf Arcade', icon: '🎮', size: [960, 600], pos: [140, 90], render: () => <GamesApp /> },
 }
 
 export function Desktop() {

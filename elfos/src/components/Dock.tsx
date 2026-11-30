@@ -19,6 +19,7 @@ const ITEMS: DockItem[] = [
   { key: 'reindeer', label: 'Reindeer Stables', icon: '🦌', hue: '#C8875A', app: 'reindeer' },
   { key: 'jingle', label: 'Jingle AI', icon: '✦', hue: '#8B6CFF', action: () => useOS.getState().setJingle(true) },
   { key: 'terminal', label: 'elfsh', icon: '⌨️', hue: '#2E9E6A', app: 'terminal' },
+  { key: 'games', label: 'Elf Arcade', icon: '🎮', hue: '#FF4D6D', app: 'games' },
   {
     key: 'shake',
     label: 'Shake the Snow Globe',

@@ -100,4 +100,23 @@ export const sfx = {
     noise(0.15, 5000, 800, 0.1)
     bell(N.C6, 0.05, 0.4, 0.07)
   }),
+  // A soft "fwip" — the candy-cane blaster lobbing a snowball.
+  snowball: guard(() => {
+    noise(0.22, 2600, 400, 0.09)
+    bell(N.G5, 0.02, 0.22, 0.05)
+  }),
+  // A dull low thud — the player taking a hit.
+  thud: guard(() => {
+    const c = ac()
+    const o = c.createOscillator()
+    const g = c.createGain()
+    o.type = 'sine'
+    o.frequency.setValueAtTime(160, c.currentTime)
+    o.frequency.exponentialRampToValueAtTime(60, c.currentTime + 0.18)
+    g.gain.setValueAtTime(0.14, c.currentTime)
+    g.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + 0.22)
+    o.connect(g).connect(c.destination)
+    o.start()
+    o.stop(c.currentTime + 0.24)
+  }),
 }
