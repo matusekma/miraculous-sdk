@@ -40,7 +40,9 @@ export function TerminalApp() {
   const [hist, setHist] = useState<string[]>([])
   const [hi, setHi] = useState(-1)
   const end = useRef<HTMLDivElement>(null)
-  useEffect(() => end.current?.scrollIntoView(), [lines])
+  useEffect(() => {
+    end.current?.scrollIntoView()
+  }, [lines])
 
   const out = (text: string, kind: Line['kind'] = 'out') => setLines((l) => [...l, { kind, text }])
 

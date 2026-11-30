@@ -8,7 +8,9 @@ import { celebrate } from '../lib/celebrate'
 function Counter({ value }: { value: number }) {
   const spring = useSpring(value, { stiffness: 60, damping: 20 })
   const text = useTransform(spring, (v) => Math.round(v).toLocaleString())
-  useEffect(() => spring.set(value), [spring, value])
+  useEffect(() => {
+    spring.set(value)
+  }, [spring, value])
   return <motion.span>{text}</motion.span>
 }
 
