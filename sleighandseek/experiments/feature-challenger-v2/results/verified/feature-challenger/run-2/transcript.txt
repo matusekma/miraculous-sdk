@@ -1,0 +1,31 @@
+maps (seeds): 0,1,2,3,4,5,6,7,8,9,10,11   (play them again: --seeds 0,1,2,3,4,5,6,7,8,9,10,11)
+
+A = bot.ts, B = /Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger/bot.ts (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       771 nodes, seed 0: A as Elf 29/46 (17 destroyed), B as Elf 26/46 (20 destroyed) -> A wins
+walls, 1 elf     1469 nodes, seed 1: A as Elf 40/92 (52 destroyed), B as Elf 40/92 (52 destroyed) -> a draw
+spatial, 1 elf   1492 nodes, seed 2: A as Elf 43/64 (21 destroyed), B as Elf 43/64 (21 destroyed) -> a draw
+grid, 2 elves     757 nodes, seed 3: A as Elf 57/89 (32 destroyed), B as Elf 50/89 (39 destroyed) -> A wins
+walls, 2 elves   1163 nodes, seed 4: A as Elf 79/135 (56 destroyed), B as Elf 64/135 (31 destroyed, 40 left when time ran out) -> A wins
+spatial, 2 elves  431 nodes, seed 5: A as Elf 59/89 (30 destroyed), B as Elf 66/89 (23 destroyed) -> B wins
+grid, 3 elves     429 nodes, seed 6: A as Elf 77/120 (43 destroyed), B as Elf 75/120 (45 destroyed) -> A wins
+walls, 3 elves   1445 nodes, seed 7: A as Elf 139/272 (133 destroyed), B as Elf 113/272 (159 destroyed) -> A wins
+spatial, 3 elves  825 nodes, seed 8: A as Elf 122/187 (65 destroyed), B as Elf 140/187 (47 destroyed) -> B wins
+grid, 4 elves    1191 nodes, seed 9: A as Elf 154/230 (76 destroyed), B as Elf 149/230 (81 destroyed) -> A wins
+walls, 4 elves    624 nodes, seed 10: A as Elf 171/240 (69 destroyed), B as Elf 147/240 (93 destroyed) -> A wins
+spatial, 4 elves 1161 nodes, seed 11: A as Elf 127/230 (103 destroyed), B as Elf 133/230 (97 destroyed) -> B wins
+
+grid, 1 elf     : A 1 wins, 0 draws, B 0 wins
+walls, 1 elf    : A 0 wins, 1 draws, B 0 wins
+spatial, 1 elf  : A 0 wins, 1 draws, B 0 wins
+grid, 2 elves   : A 1 wins, 0 draws, B 0 wins
+walls, 2 elves  : A 1 wins, 0 draws, B 0 wins
+spatial, 2 elves: A 0 wins, 0 draws, B 1 wins
+grid, 3 elves   : A 1 wins, 0 draws, B 0 wins
+walls, 3 elves  : A 1 wins, 0 draws, B 0 wins
+spatial, 3 elves: A 0 wins, 0 draws, B 1 wins
+grid, 4 elves   : A 1 wins, 0 draws, B 0 wins
+walls, 4 elves  : A 1 wins, 0 draws, B 0 wins
+spatial, 4 elves: A 0 wins, 0 draws, B 1 wins
+
+logs in /Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/results/verified/feature-challenger/run-2/replays: open viewer.html and pick one
+protocol audit: /Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/results/verified/feature-challenger/run-2/protocol-audit.json

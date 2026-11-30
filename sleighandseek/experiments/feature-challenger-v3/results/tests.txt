@@ -1,0 +1,58 @@
+
+> test
+> node --test test/*.test.ts
+
+✔ ALT is admissible and consistent on all weighted fixture edges (4.739417ms)
+✔ A* equals Dijkstra for every pair including snow and removed roads (3.835709ms)
+✔ A* nonnegative snapshot penalties preserve optimality against independent Floyd oracle (2.51325ms)
+✔ ALT prunes dead-end branches without changing weighted shortest path (4.410875ms)
+✔ bounded A* marks truncation and rejects invalid penalties (0.818708ms)
+✔ A* respects first-hop legality and unreachable targets (0.174625ms)
+✔ deterministic rectangular assignment reaches global minimum (3.177416ms)
+✔ detour roadblocks keep connected map and never exceed quota (11.994167ms)
+✔ insertion draft is deterministic and partitions gifts exactly (0.693042ms)
+✔ complete features compile exactly to checked-in imported TypeScript (3.151042ms)
+✔ compiler rejects header (0.169208ms)
+✔ compiler rejects side (0.069917ms)
+✔ compiler rejects phase (0.065583ms)
+✔ compiler rejects prototype phase (0.152334ms)
+✔ compiler rejects policy (0.055958ms)
+✔ compiler rejects parameter (0.218834ms)
+✔ compiler rejects missing parameter (0.075209ms)
+✔ compiler rejects duplicate parameter (0.0895ms)
+✔ compiler rejects negative (0.119708ms)
+✔ compiler rejects infinite (0.486042ms)
+✔ compiler rejects NaN (0.67475ms)
+✔ compiler rejects exponent (0.281209ms)
+✔ compiler rejects leading zero (7.366375ms)
+✔ compiler rejects out of range (0.202292ms)
+✔ compiler rejects fractional integer (0.070208ms)
+✔ compiler rejects missing scenario (0.087875ms)
+✔ compiler rejects duplicate scenario (0.060417ms)
+✔ compiler rejects duplicate phase (0.113291ms)
+✔ compiler rejects reordered steps (0.195375ms)
+✔ compiler rejects comment (0.252709ms)
+✔ compiler rejects tag (0.204625ms)
+✔ compiler rejects code (0.550334ms)
+✔ compiler rejects outline (0.367458ms)
+✔ compiler rejects missing Then (0.148167ms)
+✔ bad Goblin input prevents complete compilation (0.698625ms)
+✔ elf JSONL smoke echoes every tick and exits cleanly (193.925125ms)
+✔ goblin JSONL smoke echoes every tick and exits cleanly (197.378583ms)
+✔ move ordering follows obs.my, transit is inert, dwell limit is respected (2.40075ms)
+✔ Goblin never accesses private cargo destinations ownership or gift fields (0.403208ms)
+✔ Elf switches for cargo, threats, heavy cargo, slow roads, detours, clock, loops and learned pursuit (0.113541ms)
+✔ Goblin switches only on public clock trajectory repetition commitment and shortcuts (0.064125ms)
+✔ opposite-road crossing penalty dominates ordinary threat and ignores busy Goblins (0.148708ms)
+✔ compiled numeric feature changes alter live mode decisions (0.056709ms)
+✔ Goblin construction ignores even injected destination getters (0.190375ms)
+✔ per-tick route expansions stay within configured deterministic limit (0.284041ms)
+✔ runtime imports are contained and never parse feature files or use fs (8.471167ms)
+ℹ tests 46
+ℹ suites 0
+ℹ pass 46
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 771.882792

@@ -1,0 +1,13 @@
+maps (seeds): 0,1,2   (play them again: --seeds 0,1,2)
+
+../astra/bot.ts as Elf vs bot.ts as Goblin
+grid, 1 elf       771 nodes, seed 0: delivered 19/46 (27 destroyed)
+walls, 1 elf     1469 nodes, seed 1: delivered 47/92 (45 destroyed)
+spatial, 1 elf   1492 nodes, seed 2: delivered 40/64 (24 destroyed)
+
+grid, 1 elf     : delivered 19 of 46 (41%)
+walls, 1 elf    : delivered 47 of 92 (51%)
+spatial, 1 elf  : delivered 40 of 64 (62%)
+
+logs in results/revision5-astra/replays: open viewer.html and pick one
+protocol audit: results/revision5-astra/protocol-audit.json

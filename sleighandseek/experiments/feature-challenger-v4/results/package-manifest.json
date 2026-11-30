@@ -1,0 +1,33 @@
+{
+  "archive": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v4/candidate-upload.zip",
+  "bytes": 35267,
+  "sha256": "c0c5a972928204655bc59ad8269b176997f407065a23152db1253c44faefef8a",
+  "archive_smoke": {
+    "elf": "pass",
+    "goblin": "pass"
+  },
+  "files": {
+    "README.md": "24a3f6414fea4adf3c69cd116c00395e55bfd73d86cb7f7f7cf40dbf089f07a3",
+    "bot.ts": "148796ea06bd7637c6ea21f18cf82af13d7291d12298cbb91e2b3c4a9fbaecbb",
+    "features/elf.feature": "a429dfbc5317eecbbcb770664a2be1e9b3c1b7867e291d715ec7eb6d25f93eaa",
+    "features/goblin.feature": "250ca187cebe8ef1b72d558a8b57496021e91eb3c4fd9751508eb44048c8bc40",
+    "package.json": "1593e5916a8e9e1ee0d6f41f26d673a548d85fd1ee857ee530bb90c7028c144a",
+    "src/assignment.ts": "64e8ee23030f8c10a81fa4191418a69b61443f3d24f57547220ab5e3adba6a78",
+    "src/draft.ts": "9c88beff2047713d0f462a5e2bd664aead67a38aaf34962f07495372bed60b8a",
+    "src/elf.ts": "8f78aa463f639f029932915bb9efcf2cd21ab3d38f6710442bc0c56720140739",
+    "src/generated/feature-config.ts": "cf8ac3be8187417c9bbb7435b902bd837f03fb1072d3618cc33e25b44285c892",
+    "src/goblin.ts": "75975b23497e60f3c316c471a5af59b1190ec09873dfc0cb252bc68620acbb42",
+    "src/graph.ts": "4475fa1f34b8137e7aca9c15a2ac26886af38947637f54a2773cc1abbef4f539",
+    "src/policy.ts": "6d39b3aa14d172b1a663d38957558baa39039f431dd24a95a233c4cbaa58858b",
+    "src/strategy.ts": "ff37053c389a29e608f4cce24f0462b1538dcd22b88aef3b83eac511aa288061",
+    "src/types.ts": "659ce7e3e4e3708a268c5827ee582c38cbd89882eff17084f146c08f24407f6d",
+    "test/algorithms.test.ts": "3818b7e04b3e33c6b5ddf68c040e96be18d285ba0dafdcecb9915a4d1d2cacad",
+    "test/compiler.test.ts": "efd967a56f23f2e5cf8c611ffb9715146811cb068511526e18b3fbf68ddb67da",
+    "test/protocol.test.ts": "c9a627aadeb5f00a074643cf347c3b22d269754c67c9de575e728e62442aa93e",
+    "test/timing.test.ts": "45b2ae90e5a3b12062f9a57a6c1885070dbd42976d1e254f58a4f313635c81a1",
+    "test/v4.test.ts": "94261958ee6c2aedc28285a8591ccee422b4129ae19d3fb4769eb5efa077215e",
+    "tools/compiler.ts": "b0e0bbb36142a4240ac1ad0aa7943ee1d8aeb53ef31173fd166112f07e1af1ec",
+    "tools/generate.ts": "96a9f4bbfd51268a6dbe7db36fb3afd99671a86895dd012feb7bb62f7079342d",
+    "tsconfig.json": "87bfb52293218f99a4a894157d11a4016baf927d539aff193cb26783e070fe28"
+  }
+}

@@ -1,0 +1,10 @@
+test_archive_omits_replays_opponents_and_evaluator (__main__.PackageTests.test_archive_omits_replays_opponents_and_evaluator) ... ok
+test_every_archive_byte_matches_current_source_manifest (__main__.PackageTests.test_every_archive_byte_matches_current_source_manifest) ... ok
+test_extracted_feature_compilation_is_fresh (__main__.PackageTests.test_extracted_feature_compilation_is_fresh) ... ok
+test_root_entry_and_site_limits (__main__.PackageTests.test_root_entry_and_site_limits) ... ok
+test_runtime_imports_are_contained_and_standard_library_only (__main__.PackageTests.test_runtime_imports_are_contained_and_standard_library_only) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.175s
+
+OK

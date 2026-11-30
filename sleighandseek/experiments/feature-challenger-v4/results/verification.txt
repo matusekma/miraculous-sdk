@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "tested_variants": 2,
+  "stop_reason": "Fixed-corpus target met, then repeated identically twice on the final source.",
+  "matching_action_streams": 48,
+  "matching_replay_halves": 24,
+  "candidate_counts_all_runs": {
+    "observations": 94476,
+    "echoed_action_ticks": 94476
+  },
+  "responses_at_least_90_ms": []
+}
+01-all-goal-isolation 5 1 6 879 880 -1
+02-finite-loss 10 0 2 971 880 91
+verified-v3-1 10 0 2 971 880 91
+verified-v3-2 10 0 2 971 880 91
+verified-v2 9 0 3 1065 964 101
+verified-astra 10 0 2 1099 953 146
+unseen-v3 8 0 4 1113 1034 79

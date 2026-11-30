@@ -1,0 +1,23 @@
+{
+  "archive": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/feature-challenger-v2-upload.zip",
+  "bytes": 13907,
+  "sha256": "45ddd2afd86cfae72779c5b397d6b64ddaf41b72219d784351caa6dc9dba837b",
+  "files": [
+    "bot.ts",
+    "features/elf.feature",
+    "features/goblin.feature",
+    "package.json",
+    "src/draft.ts",
+    "src/generated/policies.ts",
+    "src/graph.ts",
+    "src/movement.ts",
+    "src/policy.ts",
+    "src/strategy.ts",
+    "src/types.ts",
+    "tools/compiler.ts",
+    "tools/generate.ts"
+  ],
+  "generated_check": "PASS",
+  "elf_smoke": "PASS",
+  "goblin_smoke": "PASS"
+}

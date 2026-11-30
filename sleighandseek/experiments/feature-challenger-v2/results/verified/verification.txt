@@ -1,0 +1,5 @@
+astra 1 {'W': 9, 'D': 1, 'L': 2, 'candidate_delivered': 1094, 'opponent_delivered': 957}
+astra 2 {'W': 9, 'D': 1, 'L': 2, 'candidate_delivered': 1094, 'opponent_delivered': 957}
+feature-challenger 1 {'W': 7, 'D': 2, 'L': 3, 'candidate_delivered': 1097, 'opponent_delivered': 1046}
+feature-challenger 2 {'W': 7, 'D': 2, 'L': 3, 'candidate_delivered': 1097, 'opponent_delivered': 1046}
+PASS: 48 distinct halves replay identically, zero protocol faults, candidate beats both opponents

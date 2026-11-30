@@ -1,0 +1,35 @@
+{
+  "archive": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v3/candidate-upload.zip",
+  "bytes": 35127,
+  "sha256": "14d25107510e519b06bf98f12178ddd88b7d087323dfef6ef3c6fe42309ba0d6",
+  "archive_smoke": {
+    "elf": "pass",
+    "goblin": "pass"
+  },
+  "files": {
+    "README.md": "3adbd1b4c8e6798d2273adc3876ce8b71a2a039f8db37e292ec25751544367a7",
+    "bot.ts": "59774ca0584c5ba1c7bf2daa7609a61088ad352f5b771bcdc2ac8e930a1d4d2d",
+    "features/elf.feature": "ae3f09f541747be90d090fdbb3b8951121096299342f45ee1525da15f84b36f7",
+    "features/goblin.feature": "250ca187cebe8ef1b72d558a8b57496021e91eb3c4fd9751508eb44048c8bc40",
+    "package.json": "4e5732a52d0908686133012c7010f4fc46a45f22b592bbe131b0ce3f92821d17",
+    "src/assignment.ts": "64e8ee23030f8c10a81fa4191418a69b61443f3d24f57547220ab5e3adba6a78",
+    "src/draft.ts": "9c88beff2047713d0f462a5e2bd664aead67a38aaf34962f07495372bed60b8a",
+    "src/elf.ts": "c87dcc35e7177409b6bf726c4b2aea5c4b6b31c5461e039852ca262732ceb740",
+    "src/generated/feature-config.ts": "e37111ecba08137b2711818d7e2da8344e05e8ccb4267c9591e1af3eae2b881c",
+    "src/goblin.ts": "75975b23497e60f3c316c471a5af59b1190ec09873dfc0cb252bc68620acbb42",
+    "src/graph.ts": "93f920171248e6d215dda4defb0a2dbe378f50e7b9122296cec3b68d24fbacff",
+    "src/policy.ts": "fd2269834961696c29a8590bf7d55e522509b45a1a9020b2a51d30a8db3a0fea",
+    "src/strategy.ts": "c4356dcf01ce095446bcaaaef5ecb1b24f295fc6459bd09027a8bc016d1efbff",
+    "src/types.ts": "659ce7e3e4e3708a268c5827ee582c38cbd89882eff17084f146c08f24407f6d",
+    "test/algorithms.test.ts": "3818b7e04b3e33c6b5ddf68c040e96be18d285ba0dafdcecb9915a4d1d2cacad",
+    "test/compiler.test.ts": "cb9a368648a29ee972cf4b4dc52e43a0a39ecc38026ddc279aa661c6281e0968",
+    "test/protocol.test.ts": "139aba41b0eaaa0b0750e9ce054649c532034bd4a60f80c7025412d4d39df2df",
+    "tools/compare-replays.py": "4736025779f66cc1dfb3e889b862cd6e2cb53cdf96127ce2907b212e9fb006f8",
+    "tools/compiler.ts": "7e1b580cbb35ffb7c09b5a6fcf00c6912c611c339631ddbb43a2268409a36cc2",
+    "tools/generate.ts": "96a9f4bbfd51268a6dbe7db36fb3afd99671a86895dd012feb7bb62f7079342d",
+    "tools/package.py": "0d2f960f5a05ef294e74885094877ed4c8ceadbf29d245acdb731a4d2f14bc26",
+    "tools/run-match.py": "b7eae116110430d04946acd62b03bdff7acea2f946735c06f11196db6d12c7cc",
+    "tools/summarize.py": "8825eef0044f1acc85d2b8932153c240294f7895e9281faef0df98a0833fb541",
+    "tsconfig.json": "87bfb52293218f99a4a894157d11a4016baf927d539aff193cb26783e070fe28"
+  }
+}

@@ -1,0 +1,59 @@
+
+> sleigh-seek-feature-challenger-v2@2.0.0 test
+> node tools/generate.ts --check && node --test test/*.test.ts
+
+✔ elf JSONL handshake draft tick and exit smoke (240.677708ms)
+✔ goblin JSONL handshake draft tick and exit smoke (164.750792ms)
+✔ snow changes both directions and roads remain Goblin-only shortcuts (0.498375ms)
+✔ draft assigns each gift once, starts legally, and keeps cuts connected (0.962667ms)
+✔ Goblin depends only on public information (0.529084ms)
+✔ busy Goblins and transiting units remain inert with arbitrary my order (0.131334ms)
+✔ movement is legal and deterministic over repeated fresh state (1.797083ms)
+✔ generated runtime closure cannot import compiler or read features (32.030417ms)
+✔ compiler rejects wrong feature header (1.332959ms)
+✔ compiler rejects wrong side (0.145666ms)
+✔ compiler rejects wrong case (0.083625ms)
+✔ compiler rejects unknown phase (0.062916ms)
+✔ compiler rejects wrong phase policy (0.076708ms)
+✔ compiler rejects unknown policy (0.05525ms)
+✔ compiler rejects unknown parameter (0.079334ms)
+✔ compiler rejects missing parameter (0.050791ms)
+✔ compiler rejects duplicate parameter (0.082083ms)
+✔ compiler rejects duplicate scenario (0.271375ms)
+✔ compiler rejects duplicate phase (0.087625ms)
+✔ compiler rejects missing phase (0.064125ms)
+✔ compiler rejects negative value (0.041ms)
+✔ compiler rejects positive sign (0.031667ms)
+✔ compiler rejects exponent (0.038041ms)
+✔ compiler rejects hex (0.043209ms)
+✔ compiler rejects leading zero (0.029166ms)
+✔ compiler rejects missing leading digit (0.02325ms)
+✔ compiler rejects trailing decimal (0.022792ms)
+✔ compiler rejects NaN (0.095167ms)
+✔ compiler rejects Infinity (0.1405ms)
+✔ compiler rejects overflow (0.186916ms)
+✔ compiler rejects above bound (0.149875ms)
+✔ compiler rejects below bound (0.169708ms)
+✔ compiler rejects fractional integer (0.078084ms)
+✔ compiler rejects comment (0.080125ms)
+✔ compiler rejects tag (0.055667ms)
+✔ compiler rejects outline (0.107584ms)
+✔ compiler rejects table (0.071916ms)
+✔ compiler rejects executable tail (0.039916ms)
+✔ compiler rejects prototype phase (0.025375ms)
+✔ compiler rejects prototype parameter (0.025542ms)
+✔ compiler rejects ordered steps (0.030792ms)
+✔ both complete inputs emit deterministic imported function bindings (0.464292ms)
+✔ all parameter bounds validate and reject values outside the whitelist (3.144584ms)
+✔ compiled loss budget changes behavior and avoids a committed opposite-road catch (1.796417ms)
+✔ empty inference requires consecutive observations and a nonbusy contact with no catch (0.306084ms)
+✔ empty inference does not confuse sequential visits on different ticks (0.197875ms)
+✔ territory bisection assigns every gift and puts remote cargo first (0.464959ms)
+ℹ tests 47
+ℹ suites 0
+ℹ pass 47
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 654.778375
