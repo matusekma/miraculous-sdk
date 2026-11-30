@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react'
+import { Line } from '@react-three/drei'
 import type { GameProps } from '../contracts'
 import { clamp, fireCenters, stepFire } from '../model'
 import { point, scenePosition, useClock } from '../input'
 import { Slider } from './Controls'
-import { Block, HolidayModel, Ring, Scene, SceneLabel } from './Scene'
+import { Block, HolidayModel, Ring, Scene, StoveModel } from './Scene'
 
 export default function Fireplace({ active, complete }: GameProps) {
   const [fire, setFire] = useState({ heat: [100, 100, 100], water: 100 })
@@ -18,7 +19,7 @@ export default function Fireplace({ active, complete }: GameProps) {
   }, [fire, complete])
   return <div className="mg-game">
     <p><strong>Aim at an ember and hold to spray. Release to save water.</strong></p>
-    <Scene active={active} annotations={fireCenters.map((p, i) => <SceneLabel key={i} x={p.x} y={p.y + 65}>{fire.heat[i] === 0 ? 'Cool' : `Ember ${i + 1}`}</SceneLabel>)} onReady={() => setReady(true)} aria-label="Fireplace aiming area. Arrows aim; Space toggles water."
+    <Scene active={active} onReady={() => setReady(true)} aria-label="Fireplace aiming area. Arrows aim; Space toggles water."
       onKeyDown={e => {
         const delta = e.shiftKey ? 2 : 10
         if (e.key === ' ') { e.preventDefault(); setWater(w => !w) }
@@ -28,29 +29,34 @@ export default function Fireplace({ active, complete }: GameProps) {
       onPointerMove={e => { if (e.currentTarget.hasPointerCapture(e.pointerId)) setAim(point(e)) }}
       onPointerUp={e => { setWater(false); e.currentTarget.releasePointerCapture(e.pointerId) }}
       onPointerCancel={() => setWater(false)} onLostPointerCapture={() => setWater(false)}>
-      <HolidayModel name="cabin-wall" position={scenePosition(40, 345, -85)} scale={[260, 310, 90]} />
-      <HolidayModel name="cabin-wall" position={scenePosition(300, 345, -85)} scale={[260, 310, 90]} />
-      <HolidayModel name="sock-red-cane" position={scenePosition(480, 135, 60)} scale={80} />
-      <Block x={300} y={180} z={-25} size={[470, 270, 50]} color="#292b31" />
-      {[110, 490].map(x => <Block key={x} x={x} y={180} z={5} size={[60, 270, 100]} color="#92999c" />)}
-      <Block x={300} y={50} z={15} size={[470, 45, 120]} color="#b6bdbe" />
-      <Block x={300} y={310} z={25} size={[500, 35, 140]} color="#c5cdcc" />
-      <HolidayModel name="lantern" position={scenePosition(100, 27, 30)} scale={22} />
+      {[40, 300, 560].map(x => <HolidayModel key={x} name="cabin-wall" position={scenePosition(x, 340, -170)} scale={[260, 360, 100]} />)}
+      <HolidayModel name="floor-wood" position={scenePosition(300, 365, -40)} scale={[620, 100, 250]} rotation={[.85, 0, 0]} />
+      <HolidayModel name="floor-stone" position={scenePosition(300, 330, 5)} scale={[490, 80, 160]} rotation={[.8, 0, 0]} />
+      <StoveModel name="kitchenStove" position={scenePosition(85, 320, -10)} scale={[1000, 600, 280]} />
+      <StoveModel name="hoodLarge" position={scenePosition(85, 66, -50)} scale={[1000, 260, 280]} />
+      <Block x={300} y={197} z={5} size={[367, 154, 8]} color="#111e23" />
       {fireCenters.map((p, i) => <group key={i}>
-        <Block x={p.x} y={p.y + 35} z={35} size={[95, 17, 25]} color="#795442" rotation={[0.2, 0.25, 0.2]} />
-        <Block x={p.x} y={p.y + 35} z={50} size={[95, 17, 25]} color="#684332" rotation={[-0.2, -0.25, -0.2]} />
-        {fire.heat[i] > 0 && <group position={scenePosition(p.x, p.y, 40)} scale={0.2 + fire.heat[i] / 125}>
-          <mesh position={[0, 20, 0]} rotation={[0, 0, -0.15]}><coneGeometry args={[32, 100, 5]} /><meshStandardMaterial color="#ff8545" emissive="#ff632e" emissiveIntensity={0.7} /></mesh>
-          <mesh position={[10, 4, 26]} rotation={[0, 0, 0.15]}><coneGeometry args={[19, 65, 5]} /><meshStandardMaterial color="#ffc857" emissive="#ffc857" emissiveIntensity={0.6} /></mesh>
+        {[-1, 1].map(side => <mesh key={side} position={scenePosition(p.x, p.y + 30 + side * 5, 52)} rotation={[0, 0, Math.PI / 2 + side * .16]}>
+          <cylinderGeometry args={[11, 13, 102, 7]} /><meshStandardMaterial color={fire.heat[i] ? '#50372b' : '#26363b'} roughness={1} />
+        </mesh>)}
+        <mesh position={scenePosition(p.x, p.y + 16, 70)} scale={[35, 12, 12]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color={fire.heat[i] ? '#e77737' : '#56717b'} emissive="#ff5425" emissiveIntensity={fire.heat[i] / 55} /></mesh>
+        {fire.heat[i] > 0 && <group position={scenePosition(p.x, p.y, 65)} scale={fire.heat[i] / 100}>
+          {[-1, 0, 1].map((side, index) => <group key={side} position={[side * 22, 13, side * 4]} rotation={[0, 0, side * -.2]}>
+            <mesh position={[0, 15 + index * 4, 0]} scale={[17, 43 - index * 5, 11]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color="#f37526" emissive="#ff6825" emissiveIntensity={.4} /></mesh>
+            <mesh position={[2, 3, 13]} scale={[10, 23, 7]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color="#ffca62" emissive="#ffc35f" emissiveIntensity={.5} /></mesh>
+          </group>)}
         </group>}
-        {fire.heat[i] === 0 && <Ring x={p.x} y={p.y + 20} radius={16} color="#3fe0c5" z={70} />}
+        {[0, 1, 2].map(n => <mesh key={n} position={scenePosition(p.x + (n - 1) * 14, p.y - 65 - n * 23, 35)} scale={[18 + n * 8, 10 + n * 4, 8]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color="#8ca1a7" transparent opacity={fire.heat[i] / 100 * (.18 - n * .04)} depthWrite={false} /></mesh>)}
+        <pointLight position={scenePosition(p.x, p.y - 15, 125)} color="#ff933f" intensity={fire.heat[i] * 110} distance={240} />
+        {fire.heat[i] === 0 && <Ring x={p.x} y={p.y + 16} radius={13} color="#81c9c5" z={85} />}
       </group>)}
       {water && active && fire.water > 0 && <>
-        <Block x={aim.x} y={(345 + aim.y) / 2} z={100} size={[6, Math.max(1, Math.abs(345 - aim.y)), 6]} color="#8ddfff" />
-        <mesh position={scenePosition(aim.x, aim.y, 100)}><icosahedronGeometry args={[28, 0]} /><meshStandardMaterial color="#79d5ee" transparent opacity={0.35} /></mesh>
+        {Array.from({ length: 7 }, (_, i) => <Line key={i} points={[scenePosition(aim.x, 338, 120), scenePosition(aim.x + (i - 3) * 3, (338 + aim.y) / 2, 120), scenePosition(aim.x + (i - 3) * 6, aim.y + Math.abs(i - 3) * 3, 100)]} color="#a6e9f4" lineWidth={1.5} transparent opacity={.55} />)}
+        {Array.from({ length: 9 }, (_, i) => <mesh key={i} position={scenePosition(aim.x + Math.cos(i * 2.4) * 24, aim.y + Math.sin(i * 2.4) * 18, 115)} scale={[3, 6, 3]}><icosahedronGeometry args={[1, 0]} /><meshStandardMaterial color="#c6f3fa" transparent opacity={.7} /></mesh>)}
+        <mesh position={scenePosition(aim.x, aim.y - 12, 100)} scale={[34, 20, 12]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color="#d3eced" transparent opacity={.28} depthWrite={false} /></mesh>
       </>}
       <Ring x={aim.x} y={aim.y} radius={18} color="#f4f7ff" z={130} />
-      <Block x={aim.x} y={340} z={100} size={[30, 22, 30]} color="#3fe0c5" rotation={[0.2, 0.2, 0]} />
+      <Block x={aim.x} y={340} z={100} size={[30, 22, 30]} color="#c79852" rotation={[0.2, 0.2, 0]} />
     </Scene>
     <div className="mg-controls"><Slider label="Aim across" min={0} max={600} value={aim.x} onChange={x => setAim(p => ({ ...p, x }))} /><Slider label="Aim height" min={0} max={360} value={aim.y} onChange={y => setAim(p => ({ ...p, y }))} /><button aria-pressed={water} onClick={() => setWater(w => !w)}>{water ? 'Stop water' : 'Start water'}</button></div>
     <p role="status">Water: {Math.ceil(fire.water)}% · {fire.heat.map((h, i) => `Ember ${i + 1}: ${h === 0 ? 'cool' : Math.ceil(h) + '% heat'}`).join(' · ')}</p>

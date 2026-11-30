@@ -3,7 +3,7 @@ import type { GameProps } from '../contracts'
 import { advanceKeyTurn, createKeyTurn, keyHoldTicks, keyIsAligned, keySuccessWindow, setKeyAngle, unlockKey } from '../model'
 import { point, scenePosition, useClock } from '../input'
 import { Slider } from './Controls'
-import { Block, HolidayModel, Ring, Scene, SceneLabel } from './Scene'
+import { Block, CabinEntry, Ring, Scene } from './Scene'
 
 const lockCenter = { x: 360, y: 185 }
 const keyHandle = (angle: number) => {
@@ -43,7 +43,7 @@ export default function Lockpick({ active, complete, reducedMotion }: GameProps)
   const status = key.phase === 'cylinder' ? 'The cylinder is turning.' : key.phase === 'bolt' ? 'The bolt is retracting.' : key.phase === 'door' ? 'The door is opening.' : key.phase === 'open' ? 'The door is open.' : aligned ? `Hold still in the glowing window (${Math.min(key.heldTicks, keyHoldTicks)}/${keyHoldTicks}).` : 'Drag the key head around the lock until it enters the glowing window.'
   return <div className="mg-game">
     <p><strong>Drag the large gold key around the lock, then hold it inside the glowing green turn window.</strong></p>
-    <Scene active={active} annotations={<><SceneLabel x={lockCenter.x} y={72}>Turn window</SceneLabel><SceneLabel x={handle.x} y={handle.y - 38}>Key</SceneLabel></>} aria-label="A front door with a large gold key in its lock. Drag the key head around the lock, hold in the glowing turn window, or use the labelled key rotation control."
+    <Scene active={active} aria-label="A front door with a large gold key in its lock. Drag the key head around the lock, hold in the glowing turn window, or use the labelled key rotation control."
       onPointerDown={event => {
         if (!active || key.phase !== 'turning') return
         const p = point(event)
@@ -63,19 +63,17 @@ export default function Lockpick({ active, complete, reducedMotion }: GameProps)
       }}
       onPointerCancel={() => setHolding(false)}
       onLostPointerCapture={() => setHolding(false)}>
-      <HolidayModel name="cabin-wall" position={scenePosition(38, 345, -80)} scale={[260, 310, 90]} />
-      <HolidayModel name="wreath-decorated" position={scenePosition(108, 96, 30)} scale={90} />
-      <Block x={300 + doorOpening * 85} y={185} z={5} size={[330 * (1 - doorOpening * .78), 332, 30]} color="#805c45" />
-      {[150, 225, 300, 375, 450].map(x => <Block key={x} x={x + doorOpening * 85} y={185} z={28} size={[7, 326, 8]} color="#573f32" />)}
-      <Block x={300 + doorOpening * 85} y={42} z={34} size={[325 * (1 - doorOpening * .78), 12, 12]} color="#e3eff2" />
+      <CabinEntry doorOpening={doorOpening} />
+      <Block x={lockCenter.x} y={185} z={46} size={[104, 220, 16]} color="#4a514b" />
+      {[100, 270].map(y => <mesh key={y} position={scenePosition(lockCenter.x, y, 57)}><sphereGeometry args={[4, 8, 6]} /><meshStandardMaterial color="#c8ad70" metalness={.7} roughness={.4} /></mesh>)}
       <TurnWindow />
       <group position={scenePosition(lockCenter.x, lockCenter.y, 62)} rotation={[0, 0, cylinderTurn * Math.PI / 2]}>
-        <mesh rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[72, 72, 30, 32]} /><meshStandardMaterial color="#cfb77d" metalness={.7} roughness={.35} /></mesh>
-        <mesh position={[0, 0, 19]}><circleGeometry args={[58, 32]} /><meshStandardMaterial color="#253643" metalness={.4} roughness={.4} /></mesh>
+        <mesh rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[54, 54, 30, 16]} /><meshStandardMaterial color="#cfb77d" metalness={.7} roughness={.35} /></mesh>
+        <mesh position={[0, 0, 19]}><circleGeometry args={[44, 16]} /><meshStandardMaterial color="#5e685e" metalness={.4} roughness={.4} /></mesh>
         <mesh position={[0, 0, 23]}><circleGeometry args={[15, 16]} /><meshStandardMaterial color="#090f19" /></mesh>
         <mesh position={[0, -21, 23]}><boxGeometry args={[14, 25, 4]} /><meshStandardMaterial color="#090f19" /></mesh>
       </group>
-      <Ring x={lockCenter.x} y={lockCenter.y} radius={83} color={aligned ? '#3fe0c5' : '#788599'} z={91} />
+      <Ring x={lockCenter.x} y={lockCenter.y} radius={83} color={aligned ? '#3fe0c5' : '#ac996d'} z={91} />
       <Block x={452 - boltRetraction * 62} y={185} z={74} size={[112, 22, 20]} color="#bec8d2" />
       <Block x={502 - boltRetraction * 62} y={185} z={74} size={[24, 46, 24]} color="#7a8794" />
       <group position={scenePosition(lockCenter.x, lockCenter.y, 116)} rotation={[0, 0, key.angle * Math.PI / 180]}>

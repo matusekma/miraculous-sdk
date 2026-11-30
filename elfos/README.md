@@ -67,6 +67,13 @@ React 19 · Vite · TypeScript · Three.js / react-three-fiber / drei · @react-
 
 3D models: [Holiday Kit](https://kenney.nl/assets/holiday-kit) by Kenney — CC0 (see `public/models/holiday/LICENSE-Kenney-CC0.txt`).
 
+The minigame stove and hood are Kenney **Furniture Kit 2.0**, also CC0.
+Only `kitchenStove.glb`, `hoodLarge.glb`, and the original license were copied
+from the verified local `kenney_furniture-kit.zip` into `public/models/kenney-furniture/`.
+License proof: `public/models/kenney-furniture/LICENSE-Kenney-CC0.txt`.
+The stove is art-directed as a charcoal wood burner with an open hinged door;
+the source meshes are retained and recolored at runtime.
+
 ## Night delivery games
 
 The live **Frostpine minimap** sits under Weather in the right desktop widget column.
@@ -81,10 +88,15 @@ Each obstacle is a responsive React Three Fiber scene with demand rendering, cap
 pixel density, direct pointer input, native drag-free controls, and Canvas teardown
 on pause/close. The key-turn game uses a large key and glowing turn window. The
 separate door-cleaning game uses the CC0 Kenney `cabin-door-rotate` GLB with
-spatial sponge hits over visible snow, soot, and mud. Environment pieces use only
-existing Kenney Holiday Kit GLBs; their CC0 source/license is above. No new external
-assets, dependencies, storage, or telemetry are added. Reduced motion preserves
-outcomes while removing staged scene motion.
+spatial sponge hits over visible snow, soot, and mud. The Aurora Night art pass adds
+a log-cabin interior, a prominent Furniture Kit stove and hood, heat-dependent
+flame clusters, coal glow, smoke, and water mist.
+Ember visuals stay centered on the unchanged model hit zones. Both door games
+share a dimensional Holiday Kit cabin entry, and fetch uses a layered snowy
+garden with fence, trees, bench, footprints, and a clearly bounded play area.
+Environment pieces use the existing Holiday Kit GLBs; both CC0 licenses are above.
+No external downloads, dependencies, storage, or telemetry are added. Reduced
+motion preserves outcomes while removing staged scene motion.
 
 Stars and the current night live only in this page's memory. A failed or abandoned
 attempt keeps its incident and seed, and a successful attempt settles only once.
