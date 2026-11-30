@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-u",
+    "sleigh-and-seek-player-kit/play.py",
+    "experiments/opus5.5-v1/bot.ts",
+    "experiments/feature-challenger-v4/bot.ts",
+    "--seeds",
+    "0-11",
+    "--log",
+    "/Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/opus5.5-v1/results/official-vs-feature-challenger-v4-20261130-135245/replays"
+  ],
+  "cwd": "/Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek",
+  "node": "/Users/I564133/.nvm/versions/node/v24.18.0/bin/node",
+  "node_version": "v24.18.0",
+  "runner": "unmodified official play.py"
+}

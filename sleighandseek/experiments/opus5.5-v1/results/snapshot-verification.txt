@@ -1,0 +1,12 @@
+Runtime hashes and import closure: PASS
+$ tsc -p tools/tsconfig.json
+PASS
+$ python3 -u sleigh-and-seek-player-kit/play.py experiments/opus5.5-v1/bot.ts experiments/feature-challenger-v4/bot.ts --seeds 0
+maps (seeds): 0   (play them again: --seeds 0)
+
+A = experiments/opus5.5-v1/bot.ts, B = experiments/feature-challenger-v4/bot.ts (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       771 nodes, seed 0: A as Elf 20/46 (26 destroyed), B as Elf 20/46 (26 destroyed) -> a draw
+
+grid, 1 elf     : A 0 wins, 1 draws, B 0 wins
+Relocated bot reproduces the recorded seed-0 score: 20/46 vs 20/46.
+v24.18.0

@@ -1,0 +1,115 @@
+{
+  "runner": "unmodified sleigh-and-seek-player-kit/play.py",
+  "node_version": "v24.18.0",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "games": [
+    {
+      "seed": 0,
+      "opus_delivered": 20,
+      "v4_delivered": 20,
+      "gifts": 46,
+      "winner": "draw"
+    },
+    {
+      "seed": 1,
+      "opus_delivered": 32,
+      "v4_delivered": 39,
+      "gifts": 92,
+      "winner": "v4"
+    },
+    {
+      "seed": 2,
+      "opus_delivered": 18,
+      "v4_delivered": 33,
+      "gifts": 64,
+      "winner": "v4"
+    },
+    {
+      "seed": 3,
+      "opus_delivered": 55,
+      "v4_delivered": 46,
+      "gifts": 89,
+      "winner": "opus"
+    },
+    {
+      "seed": 4,
+      "opus_delivered": 72,
+      "v4_delivered": 68,
+      "gifts": 135,
+      "winner": "opus"
+    },
+    {
+      "seed": 5,
+      "opus_delivered": 37,
+      "v4_delivered": 52,
+      "gifts": 89,
+      "winner": "v4"
+    },
+    {
+      "seed": 6,
+      "opus_delivered": 71,
+      "v4_delivered": 79,
+      "gifts": 120,
+      "winner": "v4"
+    },
+    {
+      "seed": 7,
+      "opus_delivered": 112,
+      "v4_delivered": 147,
+      "gifts": 272,
+      "winner": "v4"
+    },
+    {
+      "seed": 8,
+      "opus_delivered": 116,
+      "v4_delivered": 114,
+      "gifts": 187,
+      "winner": "opus"
+    },
+    {
+      "seed": 9,
+      "opus_delivered": 114,
+      "v4_delivered": 150,
+      "gifts": 230,
+      "winner": "v4"
+    },
+    {
+      "seed": 10,
+      "opus_delivered": 128,
+      "v4_delivered": 152,
+      "gifts": 240,
+      "winner": "v4"
+    },
+    {
+      "seed": 11,
+      "opus_delivered": 122,
+      "v4_delivered": 127,
+      "gifts": 230,
+      "winner": "v4"
+    }
+  ],
+  "opus_wins": 3,
+  "draws": 1,
+  "v4_wins": 8,
+  "opus_delivered": 897,
+  "v4_delivered": 1027,
+  "forfeits": 0,
+  "opus_unexpected_catches": 0,
+  "opus_max_internal_tick_ms": 12.9,
+  "note": "Direct official runner; no independent per-response protocol audit was collected.",
+  "v4_margin": 130,
+  "scores_match_previous_audited_run": true
+}

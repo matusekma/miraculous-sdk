@@ -1,0 +1,165 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "games": [
+    {
+      "seed": 0,
+      "opus_delivered": 20,
+      "v4_delivered": 20,
+      "gifts": 46,
+      "margin": 0,
+      "winner": "draw"
+    },
+    {
+      "seed": 1,
+      "opus_delivered": 32,
+      "v4_delivered": 39,
+      "gifts": 92,
+      "margin": -7,
+      "winner": "v4"
+    },
+    {
+      "seed": 2,
+      "opus_delivered": 18,
+      "v4_delivered": 33,
+      "gifts": 64,
+      "margin": -15,
+      "winner": "v4"
+    },
+    {
+      "seed": 3,
+      "opus_delivered": 55,
+      "v4_delivered": 46,
+      "gifts": 89,
+      "margin": 9,
+      "winner": "opus"
+    },
+    {
+      "seed": 4,
+      "opus_delivered": 72,
+      "v4_delivered": 68,
+      "gifts": 135,
+      "margin": 4,
+      "winner": "opus"
+    },
+    {
+      "seed": 5,
+      "opus_delivered": 37,
+      "v4_delivered": 52,
+      "gifts": 89,
+      "margin": -15,
+      "winner": "v4"
+    },
+    {
+      "seed": 6,
+      "opus_delivered": 71,
+      "v4_delivered": 79,
+      "gifts": 120,
+      "margin": -8,
+      "winner": "v4"
+    },
+    {
+      "seed": 7,
+      "opus_delivered": 112,
+      "v4_delivered": 147,
+      "gifts": 272,
+      "margin": -35,
+      "winner": "v4"
+    },
+    {
+      "seed": 8,
+      "opus_delivered": 116,
+      "v4_delivered": 114,
+      "gifts": 187,
+      "margin": 2,
+      "winner": "opus"
+    },
+    {
+      "seed": 9,
+      "opus_delivered": 114,
+      "v4_delivered": 150,
+      "gifts": 230,
+      "margin": -36,
+      "winner": "v4"
+    },
+    {
+      "seed": 10,
+      "opus_delivered": 128,
+      "v4_delivered": 152,
+      "gifts": 240,
+      "margin": -24,
+      "winner": "v4"
+    },
+    {
+      "seed": 11,
+      "opus_delivered": 122,
+      "v4_delivered": 127,
+      "gifts": 230,
+      "margin": -5,
+      "winner": "v4"
+    }
+  ],
+  "wins": 3,
+  "draws": 1,
+  "losses": 8,
+  "opus_delivered": 897,
+  "v4_delivered": 1027,
+  "gifts_per_bot": 1794,
+  "protocol": {
+    "opus": {
+      "counts": {
+        "observations": 17916,
+        "echoed_action_ticks": 17916
+      },
+      "faults": {},
+      "max_response_ms": {
+        "ready": 169.66629202943295,
+        "loadout": 93.5277920216322,
+        "slow_tiles": 0.24562497856095433,
+        "elf_starts": 104.3576670344919,
+        "action": 17.478374997153878,
+        "goblin_setup": 613.1531659630127
+      },
+      "forfeits": 0,
+      "stderr_processes": 0,
+      "responses_at_least_90_ms": []
+    },
+    "feature-challenger-v4": {
+      "counts": {
+        "observations": 17916,
+        "echoed_action_ticks": 17916
+      },
+      "faults": {},
+      "max_response_ms": {
+        "ready": 409.83225003583357,
+        "goblin_setup": 384.6206659800373,
+        "action": 7.141583017073572,
+        "loadout": 11.89670799067244,
+        "slow_tiles": 0.23929099552333355,
+        "elf_starts": 355.8036250178702
+      },
+      "forfeits": 0,
+      "stderr_processes": 0,
+      "responses_at_least_90_ms": []
+    }
+  },
+  "margin": -130,
+  "opus_stats": {
+    "halves_with_stats": 24,
+    "unexpected_catches": 0,
+    "max_internal_tick_ms": 13.1
+  },
+  "valid": true
+}
