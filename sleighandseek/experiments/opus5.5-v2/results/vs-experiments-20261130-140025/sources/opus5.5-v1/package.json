@@ -1,0 +1,10 @@
+{
+  "name": "sleigh-and-seek-opus5.5-v1",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node bot.ts",
+    "typecheck": "tsc -p tools/tsconfig.json"
+  }
+}
