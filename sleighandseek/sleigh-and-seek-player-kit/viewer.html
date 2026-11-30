@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Replay viewer · Sleigh &amp; Seek player kit</title>
+  <link rel="stylesheet" href="viewer/style.css">
+</head>
+<body>
+  <!-- Offline: open this file in a browser and pick a log that `python play.py ... --log logs` wrote
+       (or a log downloaded from the site). Nothing is sent anywhere. -->
+  <main class="replay">
+    <div class="stage">
+      <svg id="board" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet"></svg>
+    </div>
+    <aside>
+      <section>
+        <h2 id="title">Pick a game log</h2>
+        <p><input id="file" type="file" accept=".json,application/json"></p>
+        <p id="meta" class="muted">From <code>python play.py A B --log logs</code>, or downloaded from the site.
+          You can also drop a file on the page.</p>
+        <p id="result"></p>
+        <pre id="stderr" class="detail" hidden></pre>
+        <p><a id="download" hidden></a></p>
+      </section>
+      <section class="player">
+        <div class="buttons">
+          <button id="back" title="previous tick (←)">⏮</button>
+          <button id="play" title="play / pause (space)">▶ Play</button>
+          <button id="step" title="next tick (→)">⏭</button>
+          <label>speed <select id="speed"><option value="1000">0.5×</option><option value="500" selected>1×</option>
+            <option value="250">2×</option><option value="100">5×</option></select></label>
+        </div>
+        <input id="scrub" type="range" min="0" max="0" value="0">
+        <p id="status"></p>
+        <p id="moves" class="muted"></p>
+        <p id="legend" class="muted">
+          <img data-sprite="elf" alt=""> elf (+ gifts carried) · <img data-sprite="goblin" alt=""> goblin
+          (+ gift it is destroying, ticks left) · <img data-sprite="kid" alt=""> kid waiting ·
+          <img data-sprite="gift" alt=""> delivered · <img data-sprite="broken" alt=""> destroyed ·
+          <span style="color:#c0392b">red dashed = roadblock (elf-blocked)</span> ·
+          <span style="color:#3d8cc4">blue = snow: its roads are slow</span></p>
+      </section>
+    </aside>
+  </main>
+  <script src="viewer/sprites.js"></script>
+  <script src="viewer/replay.js"></script>
+</body>
+</html>
