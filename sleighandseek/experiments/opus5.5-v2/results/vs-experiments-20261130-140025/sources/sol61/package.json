@@ -1,0 +1,7 @@
+{
+  "name": "sleigh-and-seek-sol61",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node bot.ts", "test": "node --test tests/smoke.test.ts" }
+}

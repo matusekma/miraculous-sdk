@@ -1,0 +1,1131 @@
+{
+  "candidate": "opus5.5-v2",
+  "node_version": "v24.18.0",
+  "runner": "unmodified official sleigh-and-seek-player-kit/play.py",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "source_policy": "Frozen copies of all runtime sources; live bot sources not modified.",
+  "comparisons": [
+    {
+      "opponent": "astra",
+      "wins": 12,
+      "draws": 0,
+      "losses": 0,
+      "opus_v2_delivered": 1130,
+      "opponent_delivered": 927,
+      "forfeits": 0,
+      "games": [
+        {
+          "seed": 0,
+          "opus_v2_delivered": 30,
+          "opponent_delivered": 25,
+          "gifts": 46,
+          "margin": 5,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 1,
+          "opus_v2_delivered": 43,
+          "opponent_delivered": 32,
+          "gifts": 92,
+          "margin": 11,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 2,
+          "opus_v2_delivered": 42,
+          "opponent_delivered": 29,
+          "gifts": 64,
+          "margin": 13,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 3,
+          "opus_v2_delivered": 68,
+          "opponent_delivered": 50,
+          "gifts": 89,
+          "margin": 18,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 4,
+          "opus_v2_delivered": 77,
+          "opponent_delivered": 57,
+          "gifts": 135,
+          "margin": 20,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 5,
+          "opus_v2_delivered": 67,
+          "opponent_delivered": 46,
+          "gifts": 89,
+          "margin": 21,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 6,
+          "opus_v2_delivered": 83,
+          "opponent_delivered": 68,
+          "gifts": 120,
+          "margin": 15,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 7,
+          "opus_v2_delivered": 148,
+          "opponent_delivered": 133,
+          "gifts": 272,
+          "margin": 15,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 8,
+          "opus_v2_delivered": 143,
+          "opponent_delivered": 110,
+          "gifts": 187,
+          "margin": 33,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 9,
+          "opus_v2_delivered": 161,
+          "opponent_delivered": 150,
+          "gifts": 230,
+          "margin": 11,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 10,
+          "opus_v2_delivered": 152,
+          "opponent_delivered": 131,
+          "gifts": 240,
+          "margin": 21,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 11,
+          "opus_v2_delivered": 116,
+          "opponent_delivered": 96,
+          "gifts": 230,
+          "margin": 20,
+          "winner": "opus_v2",
+          "forfeits": []
+        }
+      ],
+      "elapsed_seconds": 49.01316545903683,
+      "margin": 203,
+      "mean_margin_pp": 13.305304338823769
+    },
+    {
+      "opponent": "feature-challenger",
+      "wins": 12,
+      "draws": 0,
+      "losses": 0,
+      "opus_v2_delivered": 1140,
+      "opponent_delivered": 998,
+      "forfeits": 0,
+      "games": [
+        {
+          "seed": 0,
+          "opus_v2_delivered": 32,
+          "opponent_delivered": 22,
+          "gifts": 46,
+          "margin": 10,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 1,
+          "opus_v2_delivered": 55,
+          "opponent_delivered": 39,
+          "gifts": 92,
+          "margin": 16,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 2,
+          "opus_v2_delivered": 48,
+          "opponent_delivered": 31,
+          "gifts": 64,
+          "margin": 17,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 3,
+          "opus_v2_delivered": 65,
+          "opponent_delivered": 52,
+          "gifts": 89,
+          "margin": 13,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 4,
+          "opus_v2_delivered": 81,
+          "opponent_delivered": 70,
+          "gifts": 135,
+          "margin": 11,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 5,
+          "opus_v2_delivered": 61,
+          "opponent_delivered": 54,
+          "gifts": 89,
+          "margin": 7,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 6,
+          "opus_v2_delivered": 84,
+          "opponent_delivered": 73,
+          "gifts": 120,
+          "margin": 11,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 7,
+          "opus_v2_delivered": 146,
+          "opponent_delivered": 127,
+          "gifts": 272,
+          "margin": 19,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 8,
+          "opus_v2_delivered": 128,
+          "opponent_delivered": 117,
+          "gifts": 187,
+          "margin": 11,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 9,
+          "opus_v2_delivered": 154,
+          "opponent_delivered": 151,
+          "gifts": 230,
+          "margin": 3,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 10,
+          "opus_v2_delivered": 155,
+          "opponent_delivered": 144,
+          "gifts": 240,
+          "margin": 11,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 11,
+          "opus_v2_delivered": 131,
+          "opponent_delivered": 118,
+          "gifts": 230,
+          "margin": 13,
+          "winner": "opus_v2",
+          "forfeits": []
+        }
+      ],
+      "elapsed_seconds": 58.53133849997539,
+      "margin": 142,
+      "mean_margin_pp": 10.82393015342253
+    },
+    {
+      "opponent": "feature-challenger-v2",
+      "wins": 12,
+      "draws": 0,
+      "losses": 0,
+      "opus_v2_delivered": 1164,
+      "opponent_delivered": 995,
+      "forfeits": 0,
+      "games": [
+        {
+          "seed": 0,
+          "opus_v2_delivered": 35,
+          "opponent_delivered": 24,
+          "gifts": 46,
+          "margin": 11,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 1,
+          "opus_v2_delivered": 50,
+          "opponent_delivered": 39,
+          "gifts": 92,
+          "margin": 11,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 2,
+          "opus_v2_delivered": 40,
+          "opponent_delivered": 36,
+          "gifts": 64,
+          "margin": 4,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 3,
+          "opus_v2_delivered": 67,
+          "opponent_delivered": 50,
+          "gifts": 89,
+          "margin": 17,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 4,
+          "opus_v2_delivered": 71,
+          "opponent_delivered": 70,
+          "gifts": 135,
+          "margin": 1,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 5,
+          "opus_v2_delivered": 69,
+          "opponent_delivered": 51,
+          "gifts": 89,
+          "margin": 18,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 6,
+          "opus_v2_delivered": 75,
+          "opponent_delivered": 71,
+          "gifts": 120,
+          "margin": 4,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 7,
+          "opus_v2_delivered": 133,
+          "opponent_delivered": 128,
+          "gifts": 272,
+          "margin": 5,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 8,
+          "opus_v2_delivered": 149,
+          "opponent_delivered": 119,
+          "gifts": 187,
+          "margin": 30,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 9,
+          "opus_v2_delivered": 170,
+          "opponent_delivered": 161,
+          "gifts": 230,
+          "margin": 9,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 10,
+          "opus_v2_delivered": 158,
+          "opponent_delivered": 144,
+          "gifts": 240,
+          "margin": 14,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 11,
+          "opus_v2_delivered": 147,
+          "opponent_delivered": 102,
+          "gifts": 230,
+          "margin": 45,
+          "winner": "opus_v2",
+          "forfeits": []
+        }
+      ],
+      "elapsed_seconds": 49.15108866698574,
+      "margin": 169,
+      "mean_margin_pp": 11.059341019481158
+    },
+    {
+      "opponent": "feature-challenger-v3",
+      "wins": 7,
+      "draws": 1,
+      "losses": 4,
+      "opus_v2_delivered": 1045,
+      "opponent_delivered": 1021,
+      "forfeits": 0,
+      "games": [
+        {
+          "seed": 0,
+          "opus_v2_delivered": 31,
+          "opponent_delivered": 23,
+          "gifts": 46,
+          "margin": 8,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 1,
+          "opus_v2_delivered": 46,
+          "opponent_delivered": 42,
+          "gifts": 92,
+          "margin": 4,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 2,
+          "opus_v2_delivered": 41,
+          "opponent_delivered": 32,
+          "gifts": 64,
+          "margin": 9,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 3,
+          "opus_v2_delivered": 58,
+          "opponent_delivered": 53,
+          "gifts": 89,
+          "margin": 5,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 4,
+          "opus_v2_delivered": 85,
+          "opponent_delivered": 80,
+          "gifts": 135,
+          "margin": 5,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 5,
+          "opus_v2_delivered": 47,
+          "opponent_delivered": 54,
+          "gifts": 89,
+          "margin": -7,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 6,
+          "opus_v2_delivered": 81,
+          "opponent_delivered": 69,
+          "gifts": 120,
+          "margin": 12,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 7,
+          "opus_v2_delivered": 137,
+          "opponent_delivered": 129,
+          "gifts": 272,
+          "margin": 8,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 8,
+          "opus_v2_delivered": 107,
+          "opponent_delivered": 113,
+          "gifts": 187,
+          "margin": -6,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 9,
+          "opus_v2_delivered": 151,
+          "opponent_delivered": 153,
+          "gifts": 230,
+          "margin": -2,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 10,
+          "opus_v2_delivered": 137,
+          "opponent_delivered": 149,
+          "gifts": 240,
+          "margin": -12,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 11,
+          "opus_v2_delivered": 124,
+          "opponent_delivered": 124,
+          "gifts": 230,
+          "margin": 0,
+          "winner": "draw",
+          "forfeits": []
+        }
+      ],
+      "elapsed_seconds": 45.003758874954656,
+      "margin": 24,
+      "mean_margin_pp": 3.426766519226222
+    },
+    {
+      "opponent": "feature-challenger-v4",
+      "wins": 7,
+      "draws": 0,
+      "losses": 5,
+      "opus_v2_delivered": 1045,
+      "opponent_delivered": 1024,
+      "forfeits": 0,
+      "games": [
+        {
+          "seed": 0,
+          "opus_v2_delivered": 31,
+          "opponent_delivered": 20,
+          "gifts": 46,
+          "margin": 11,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 1,
+          "opus_v2_delivered": 46,
+          "opponent_delivered": 40,
+          "gifts": 92,
+          "margin": 6,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 2,
+          "opus_v2_delivered": 41,
+          "opponent_delivered": 36,
+          "gifts": 64,
+          "margin": 5,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 3,
+          "opus_v2_delivered": 58,
+          "opponent_delivered": 50,
+          "gifts": 89,
+          "margin": 8,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 4,
+          "opus_v2_delivered": 85,
+          "opponent_delivered": 68,
+          "gifts": 135,
+          "margin": 17,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 5,
+          "opus_v2_delivered": 47,
+          "opponent_delivered": 50,
+          "gifts": 89,
+          "margin": -3,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 6,
+          "opus_v2_delivered": 81,
+          "opponent_delivered": 72,
+          "gifts": 120,
+          "margin": 9,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 7,
+          "opus_v2_delivered": 137,
+          "opponent_delivered": 148,
+          "gifts": 272,
+          "margin": -11,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 8,
+          "opus_v2_delivered": 107,
+          "opponent_delivered": 111,
+          "gifts": 187,
+          "margin": -4,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 9,
+          "opus_v2_delivered": 151,
+          "opponent_delivered": 156,
+          "gifts": 230,
+          "margin": -5,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 10,
+          "opus_v2_delivered": 137,
+          "opponent_delivered": 151,
+          "gifts": 240,
+          "margin": -14,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 11,
+          "opus_v2_delivered": 124,
+          "opponent_delivered": 122,
+          "gifts": 230,
+          "margin": 2,
+          "winner": "opus_v2",
+          "forfeits": []
+        }
+      ],
+      "elapsed_seconds": 40.923418375023175,
+      "margin": 21,
+      "mean_margin_pp": 4.219751374145328
+    },
+    {
+      "opponent": "kit-fox",
+      "wins": 11,
+      "draws": 0,
+      "losses": 1,
+      "opus_v2_delivered": 1257,
+      "opponent_delivered": 1059,
+      "forfeits": 0,
+      "games": [
+        {
+          "seed": 0,
+          "opus_v2_delivered": 36,
+          "opponent_delivered": 21,
+          "gifts": 46,
+          "margin": 15,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 1,
+          "opus_v2_delivered": 53,
+          "opponent_delivered": 38,
+          "gifts": 92,
+          "margin": 15,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 2,
+          "opus_v2_delivered": 54,
+          "opponent_delivered": 34,
+          "gifts": 64,
+          "margin": 20,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 3,
+          "opus_v2_delivered": 63,
+          "opponent_delivered": 57,
+          "gifts": 89,
+          "margin": 6,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 4,
+          "opus_v2_delivered": 89,
+          "opponent_delivered": 64,
+          "gifts": 135,
+          "margin": 25,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 5,
+          "opus_v2_delivered": 72,
+          "opponent_delivered": 54,
+          "gifts": 89,
+          "margin": 18,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 6,
+          "opus_v2_delivered": 100,
+          "opponent_delivered": 76,
+          "gifts": 120,
+          "margin": 24,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 7,
+          "opus_v2_delivered": 175,
+          "opponent_delivered": 138,
+          "gifts": 272,
+          "margin": 37,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 8,
+          "opus_v2_delivered": 156,
+          "opponent_delivered": 121,
+          "gifts": 187,
+          "margin": 35,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 9,
+          "opus_v2_delivered": 180,
+          "opponent_delivered": 167,
+          "gifts": 230,
+          "margin": 13,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 10,
+          "opus_v2_delivered": 144,
+          "opponent_delivered": 160,
+          "gifts": 240,
+          "margin": -16,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 11,
+          "opus_v2_delivered": 135,
+          "opponent_delivered": 129,
+          "gifts": 230,
+          "margin": 6,
+          "winner": "opus_v2",
+          "forfeits": []
+        }
+      ],
+      "elapsed_seconds": 33.10063829203136,
+      "margin": 198,
+      "mean_margin_pp": 14.963464645561594
+    },
+    {
+      "opponent": "opus5.5-v1",
+      "wins": 7,
+      "draws": 0,
+      "losses": 5,
+      "opus_v2_delivered": 1061,
+      "opponent_delivered": 993,
+      "forfeits": 0,
+      "games": [
+        {
+          "seed": 0,
+          "opus_v2_delivered": 24,
+          "opponent_delivered": 31,
+          "gifts": 46,
+          "margin": -7,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 1,
+          "opus_v2_delivered": 37,
+          "opponent_delivered": 39,
+          "gifts": 92,
+          "margin": -2,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 2,
+          "opus_v2_delivered": 34,
+          "opponent_delivered": 37,
+          "gifts": 64,
+          "margin": -3,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 3,
+          "opus_v2_delivered": 50,
+          "opponent_delivered": 53,
+          "gifts": 89,
+          "margin": -3,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 4,
+          "opus_v2_delivered": 66,
+          "opponent_delivered": 51,
+          "gifts": 135,
+          "margin": 15,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 5,
+          "opus_v2_delivered": 53,
+          "opponent_delivered": 57,
+          "gifts": 89,
+          "margin": -4,
+          "winner": "opponent",
+          "forfeits": []
+        },
+        {
+          "seed": 6,
+          "opus_v2_delivered": 83,
+          "opponent_delivered": 80,
+          "gifts": 120,
+          "margin": 3,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 7,
+          "opus_v2_delivered": 161,
+          "opponent_delivered": 149,
+          "gifts": 272,
+          "margin": 12,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 8,
+          "opus_v2_delivered": 127,
+          "opponent_delivered": 117,
+          "gifts": 187,
+          "margin": 10,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 9,
+          "opus_v2_delivered": 155,
+          "opponent_delivered": 149,
+          "gifts": 230,
+          "margin": 6,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 10,
+          "opus_v2_delivered": 139,
+          "opponent_delivered": 112,
+          "gifts": 240,
+          "margin": 27,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 11,
+          "opus_v2_delivered": 132,
+          "opponent_delivered": 118,
+          "gifts": 230,
+          "margin": 14,
+          "winner": "opus_v2",
+          "forfeits": []
+        }
+      ],
+      "elapsed_seconds": 33.71081699995557,
+      "margin": 68,
+      "mean_margin_pp": 1.1143457238868564
+    },
+    {
+      "opponent": "sol56",
+      "wins": 12,
+      "draws": 0,
+      "losses": 0,
+      "opus_v2_delivered": 1438,
+      "opponent_delivered": 826,
+      "forfeits": 0,
+      "games": [
+        {
+          "seed": 0,
+          "opus_v2_delivered": 44,
+          "opponent_delivered": 20,
+          "gifts": 46,
+          "margin": 24,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 1,
+          "opus_v2_delivered": 59,
+          "opponent_delivered": 31,
+          "gifts": 92,
+          "margin": 28,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 2,
+          "opus_v2_delivered": 60,
+          "opponent_delivered": 35,
+          "gifts": 64,
+          "margin": 25,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 3,
+          "opus_v2_delivered": 88,
+          "opponent_delivered": 40,
+          "gifts": 89,
+          "margin": 48,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 4,
+          "opus_v2_delivered": 93,
+          "opponent_delivered": 56,
+          "gifts": 135,
+          "margin": 37,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 5,
+          "opus_v2_delivered": 87,
+          "opponent_delivered": 55,
+          "gifts": 89,
+          "margin": 32,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 6,
+          "opus_v2_delivered": 102,
+          "opponent_delivered": 57,
+          "gifts": 120,
+          "margin": 45,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 7,
+          "opus_v2_delivered": 215,
+          "opponent_delivered": 107,
+          "gifts": 272,
+          "margin": 108,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 8,
+          "opus_v2_delivered": 181,
+          "opponent_delivered": 98,
+          "gifts": 187,
+          "margin": 83,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 9,
+          "opus_v2_delivered": 178,
+          "opponent_delivered": 113,
+          "gifts": 230,
+          "margin": 65,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 10,
+          "opus_v2_delivered": 168,
+          "opponent_delivered": 124,
+          "gifts": 240,
+          "margin": 44,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 11,
+          "opus_v2_delivered": 163,
+          "opponent_delivered": 90,
+          "gifts": 230,
+          "margin": 73,
+          "winner": "opus_v2",
+          "forfeits": []
+        }
+      ],
+      "elapsed_seconds": 28.282936832983978,
+      "margin": 612,
+      "mean_margin_pp": 36.574207161105164
+    },
+    {
+      "opponent": "sol61",
+      "wins": 12,
+      "draws": 0,
+      "losses": 0,
+      "opus_v2_delivered": 1303,
+      "opponent_delivered": 919,
+      "forfeits": 0,
+      "games": [
+        {
+          "seed": 0,
+          "opus_v2_delivered": 38,
+          "opponent_delivered": 22,
+          "gifts": 46,
+          "margin": 16,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 1,
+          "opus_v2_delivered": 57,
+          "opponent_delivered": 31,
+          "gifts": 92,
+          "margin": 26,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 2,
+          "opus_v2_delivered": 49,
+          "opponent_delivered": 36,
+          "gifts": 64,
+          "margin": 13,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 3,
+          "opus_v2_delivered": 71,
+          "opponent_delivered": 40,
+          "gifts": 89,
+          "margin": 31,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 4,
+          "opus_v2_delivered": 75,
+          "opponent_delivered": 53,
+          "gifts": 135,
+          "margin": 22,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 5,
+          "opus_v2_delivered": 82,
+          "opponent_delivered": 53,
+          "gifts": 89,
+          "margin": 29,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 6,
+          "opus_v2_delivered": 87,
+          "opponent_delivered": 68,
+          "gifts": 120,
+          "margin": 19,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 7,
+          "opus_v2_delivered": 189,
+          "opponent_delivered": 107,
+          "gifts": 272,
+          "margin": 82,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 8,
+          "opus_v2_delivered": 173,
+          "opponent_delivered": 111,
+          "gifts": 187,
+          "margin": 62,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 9,
+          "opus_v2_delivered": 168,
+          "opponent_delivered": 144,
+          "gifts": 230,
+          "margin": 24,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 10,
+          "opus_v2_delivered": 166,
+          "opponent_delivered": 129,
+          "gifts": 240,
+          "margin": 37,
+          "winner": "opus_v2",
+          "forfeits": []
+        },
+        {
+          "seed": 11,
+          "opus_v2_delivered": 148,
+          "opponent_delivered": 125,
+          "gifts": 230,
+          "margin": 23,
+          "winner": "opus_v2",
+          "forfeits": []
+        }
+      ],
+      "elapsed_seconds": 28.056056375033222,
+      "margin": 384,
+      "mean_margin_pp": 23.50457721169778
+    }
+  ],
+  "elapsed_seconds": 375.02148041600594,
+  "protocol_audit": "No independent per-response timeout/protocol audit collected; official replay forfeits recorded.",
+  "total_matches": 108,
+  "total_halves": 216,
+  "wins": 92,
+  "draws": 1,
+  "losses": 15,
+  "forfeits": 0,
+  "live_sources_changed_since_snapshot": [
+    "kit-fox"
+  ]
+}

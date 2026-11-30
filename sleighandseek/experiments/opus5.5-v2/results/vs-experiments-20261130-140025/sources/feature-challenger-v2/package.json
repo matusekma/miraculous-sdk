@@ -1,0 +1,20 @@
+{
+  "name": "sleigh-seek-feature-challenger-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node bot.ts",
+    "generate": "node tools/generate.ts",
+    "check:generated": "node tools/generate.ts --check",
+    "test": "node tools/generate.ts --check && node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

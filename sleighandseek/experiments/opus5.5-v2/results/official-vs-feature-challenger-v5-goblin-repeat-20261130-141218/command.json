@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-u",
+    "/Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/sleigh-and-seek-player-kit/play.py",
+    "/Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/opus5.5-v2/results/official-vs-feature-challenger-v5-goblin-20261130-141056/sources/opus5.5-v2/bot.ts",
+    "/Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/opus5.5-v2/results/official-vs-feature-challenger-v5-goblin-20261130-141056/sources/feature-challenger-v5-goblin/bot.ts",
+    "--seeds",
+    "0-11",
+    "--log",
+    "/Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/opus5.5-v2/results/official-vs-feature-challenger-v5-goblin-repeat-20261130-141218/replays"
+  ],
+  "cwd": "/Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek",
+  "node": "/Users/I564133/.nvm/versions/node/v24.18.0/bin/node",
+  "node_version": "v24.18.0",
+  "source_snapshot_directory": "/Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/opus5.5-v2/results/official-vs-feature-challenger-v5-goblin-20261130-141056/sources",
+  "runner": "unmodified official play.py"
+}

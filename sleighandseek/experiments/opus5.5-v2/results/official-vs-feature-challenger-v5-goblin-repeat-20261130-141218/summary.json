@@ -1,0 +1,114 @@
+{
+  "runner": "unmodified official play.py",
+  "node_version": "v24.18.0",
+  "games": [
+    {
+      "seed": 0,
+      "opus_v2_delivered": 31,
+      "v5_delivered": 20,
+      "gifts": 46,
+      "margin": 11,
+      "winner": "opus_v2"
+    },
+    {
+      "seed": 1,
+      "opus_v2_delivered": 46,
+      "v5_delivered": 40,
+      "gifts": 92,
+      "margin": 6,
+      "winner": "opus_v2"
+    },
+    {
+      "seed": 2,
+      "opus_v2_delivered": 41,
+      "v5_delivered": 36,
+      "gifts": 64,
+      "margin": 5,
+      "winner": "opus_v2"
+    },
+    {
+      "seed": 3,
+      "opus_v2_delivered": 58,
+      "v5_delivered": 50,
+      "gifts": 89,
+      "margin": 8,
+      "winner": "opus_v2"
+    },
+    {
+      "seed": 4,
+      "opus_v2_delivered": 78,
+      "v5_delivered": 68,
+      "gifts": 135,
+      "margin": 10,
+      "winner": "opus_v2"
+    },
+    {
+      "seed": 5,
+      "opus_v2_delivered": 47,
+      "v5_delivered": 50,
+      "gifts": 89,
+      "margin": -3,
+      "winner": "v5"
+    },
+    {
+      "seed": 6,
+      "opus_v2_delivered": 81,
+      "v5_delivered": 72,
+      "gifts": 120,
+      "margin": 9,
+      "winner": "opus_v2"
+    },
+    {
+      "seed": 7,
+      "opus_v2_delivered": 137,
+      "v5_delivered": 148,
+      "gifts": 272,
+      "margin": -11,
+      "winner": "v5"
+    },
+    {
+      "seed": 8,
+      "opus_v2_delivered": 107,
+      "v5_delivered": 111,
+      "gifts": 187,
+      "margin": -4,
+      "winner": "v5"
+    },
+    {
+      "seed": 9,
+      "opus_v2_delivered": 151,
+      "v5_delivered": 156,
+      "gifts": 230,
+      "margin": -5,
+      "winner": "v5"
+    },
+    {
+      "seed": 10,
+      "opus_v2_delivered": 137,
+      "v5_delivered": 151,
+      "gifts": 240,
+      "margin": -14,
+      "winner": "v5"
+    },
+    {
+      "seed": 11,
+      "opus_v2_delivered": 124,
+      "v5_delivered": 122,
+      "gifts": 230,
+      "margin": 2,
+      "winner": "opus_v2"
+    }
+  ],
+  "wins": 7,
+  "draws": 0,
+  "losses": 5,
+  "opus_v2_delivered": 1038,
+  "v5_delivered": 1024,
+  "forfeits": 0,
+  "elapsed_seconds": 30.392949874978513,
+  "scores_identical_to_previous_run": true,
+  "previous_run": "/Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/opus5.5-v2/results/official-vs-feature-challenger-v5-goblin-20261130-141056",
+  "protocol_audit": "No independent per-response timeout audit collected.",
+  "margin": 14,
+  "matching_replay_halves_except_timestamp": 24
+}
