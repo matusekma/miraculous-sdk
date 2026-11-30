@@ -1,81 +1,34 @@
-# ElfOS — North Pole Design Challenge
+# ElfOS — Ho-ho-hOS
 
-## Overview
+The operating system of the North Pole: a browser-based desktop OS whose wallpaper is a living 3D snow-globe village. The world *is* the dashboard: the aurora shows workshop health, chimney smoke turns grey on bottlenecks, the toy train speeds up with more elves, and tree lights mirror Christmas Spirit.
 
-### The Challenge
+Concept one-pager: [docs/ideas/elfos.md](docs/ideas/elfos.md)
 
-Santa's workshop has grown enormously, and the old paper-based management system is no longer sufficient. Santa needs a modern operating system to help elves organize their work, collaborate, monitor operations, and stay informed.
+## Run
 
-Your mission is to design and build **ElfOS**: a modern, intuitive, and visually impressive digital platform for the North Pole.
+```bash
+npm install
+npm run dev          # http://localhost:5199
+```
 
-## Required Deliverables
+`?skipboot` skips the boot sequence. Chrome is recommended: Jingle uses the on-device Prompt API (Gemini Nano) when available and falls back to an offline rule-based brain otherwise.
 
-### Product Identity
+## Demo script (≈3 min)
 
-Create a logo, color palette, typography, and overall visual identity.
+1. **Power on** → BIOS → splash (boot chime).
+2. **Dashboard**: briefing, tasks (complete one → it gets wrapped), production pulse, live village.
+3. **Click the Toy Factory** in 3D → camera flies in, Toy Factory Control opens.
+4. **Drag a spare elf** onto *Robots* → conveyor/train speeds up, bottleneck clears.
+5. **Wrap** an order 🎁 → **Launch sleigh** → windows step aside, sleigh flies over the aurora.
+6. **⌘K Jingle**: "what's behind schedule?", "boost robots", "time travel to Christmas Eve".
+7. **Wish Post Office**: Jingle reads a child's letter on-device → ✈️ paper plane flies to the workshop.
+8. **Time Machine** (menubar): drag from July to Launch Night — the OS changes mood.
+9. Easter egg: Konami code (↑↑↓↓←→←→BA) or `grinch` in elfsh → Grinch intrusion mini-game.
 
-### Main Dashboard
+## Tech
 
-Design the main screen, providing elves with a clear overview of their work environment and the information they need to perform their daily activities.
+React 19 · Vite · TypeScript · Three.js / react-three-fiber / drei · @react-three/postprocessing (N8AO, bloom, tilt-shift) · Framer Motion · Zustand · Web Audio (synthesized SFX) · Chrome built-in AI (Prompt API) · Web Speech API.
 
-### Functional Module
+## Credits
 
-Design one additional module of your choice that addresses a specific need within Santa's organization. Define its purpose, key features, and user interactions.
-
-For example, the module could manage toy production and track manufacturing progress.
-
-### Interactive Prototype
-
-Build a working, browser-based prototype featuring:
-
-- The main dashboard
-- The additional module
-- Navigation
-- At least two meaningful interactions
-
-Mock data is perfectly fine; no backend is required.
-
-### 3-Minute Video Pitch
-
-Create a video of **no more than 3 minutes** that presents your idea, explains the concept, and demonstrates the final prototype. Briefly introduce the AI tools and technologies used during development.
-
-## Submission Requirements
-
-Submit the following:
-
-- **Prototype URL** — a publicly accessible link to the running application.
-- **Video URL** — a link to the 3-minute pitch and prototype demonstration.
-
-The prototype must be accessible to the jury without special permissions or accounts.
-
-**Deadline: 5 PM sharp**
-
-Submit by email to: [zsofia.stepanne.kolozsvari@sap.com](mailto:zsofia.stepanne.kolozsvari@sap.com)
-
-Only the team's last submission will be considered.
-
-## Rules
-
-- **AI tools:** Use any AI tools you like. Creativity in using AI is encouraged.
-- **Technology:** Any design tools, frameworks, or programming languages are allowed.
-- **Implementation:** No backend, authentication, or database is required. Mock data is perfectly fine.
-
-## Evaluation Criteria
-
-| Criterion | Weight |
-| --- | ---: |
-| Design & User Experience | 30% |
-| Creativity & Innovation | 30% |
-| Prototype Implementation & AI Usage | 30% |
-| Presentation | 10% |
-| **Total** | **100%** |
-
-## The Jury
-
-- Jan Ruzarowsy — Managing Director, SAP Slovakia
-- Agnes Gyovai — User Experience Design Manager
-- Csaba Hereb — Representing the organizers
-
-## The Goal
-
-Do not build another ordinary enterprise application. Surprise the jury with something creative, delightful, and worthy of the North Pole. Let AI power your imagination. Ho ho ho!
+3D models: [Holiday Kit](https://kenney.nl/assets/holiday-kit) by Kenney — CC0 (see `public/models/holiday/LICENSE-Kenney-CC0.txt`).
