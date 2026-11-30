@@ -4,6 +4,7 @@ import { lineHealth, useFactory, workshopHealth } from '../store/factory'
 import { useOS } from '../store/os'
 import { sfx } from '../lib/sfx'
 import { celebrate } from '../lib/celebrate'
+import DeliveryMiniMap from '../minigames/games/Delivery'
 
 function Counter({ value }: { value: number }) {
   const spring = useSpring(value, { stiffness: 60, damping: 20 })
@@ -323,6 +324,7 @@ export function Widgets() {
         <Quota />
         <Pulse />
         <Weather />
+        <DeliveryMiniMap />
       </motion.aside>
     </>
   )

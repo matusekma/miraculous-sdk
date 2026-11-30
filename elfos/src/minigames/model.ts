@@ -18,18 +18,31 @@ export function route(from: number, to: number): number[] {
   while (from !== to) { from += from < to ? 6 : -6; path.push(from) }
   return path
 }
-export interface Stop { house: number; elf: number; status: 'pending' | 'waiting' | 'delivered' | 'skipped'; incident?: ChallengeId; attemptId?: string; seed: number }
+export type IncidentId = Extract<ChallengeId, 'fireplace' | 'lockpick' | 'door-cleaning'>
+export const incidentGames: IncidentId[] = ['fireplace', 'lockpick', 'door-cleaning']
+export const deliveryEdgeTicks = 16
+export const firstIncidentTick = 120
+export interface Stop { house: number; elf: number; status: 'pending' | 'waiting' | 'delivered' | 'skipped'; incident?: ChallengeId; incidentCandidate: boolean; attemptId?: string; seed: number }
 export interface Elf { node: number; to: number | null; progress: number }
-export interface Campaign { seed: number; tick: number; stops: Stop[]; elves: Elf[]; stars: number; receipts: Record<string, GameResult>; log: string[] }
+export interface Campaign { seed: number; tick: number; stops: Stop[]; elves: Elf[]; stars: number; receipts: Record<string, GameResult>; incidentBag: IncidentId[]; incidentIndex: number; log: string[] }
+export function incidentBag(seed: number): IncidentId[] {
+  return random(seed, 700) < .5 ? ['fireplace', 'lockpick', 'door-cleaning'] : ['fireplace', 'door-cleaning', 'lockpick']
+}
 export function createCampaign(seed: number): Campaign {
   const targets = homes.filter(h => h.id !== 0 && h.id !== 23).map(h => h.id)
     .sort((a, b) => random(seed, a) - random(seed, b)).slice(0, 12)
-  return { seed, tick: 0, stars: 0, receipts: {}, elves: [0, 23].map(node => ({ node, to: null, progress: 0 })),
-    stops: targets.map((house, i) => ({ house, elf: i % 2, status: 'pending', seed: Math.floor(random(seed, house + 200) * 4294967296) })),
+  return { seed, tick: 0, stars: 0, receipts: {}, incidentBag: incidentBag(seed), incidentIndex: 0, elves: [0, 23].map(node => ({ node, to: null, progress: 0 })),
+    stops: targets.map((house, i) => ({ house, elf: i % 2, status: 'pending', incidentCandidate: i % 3 === 0, seed: Math.floor(random(seed, house + 200) * 4294967296) })),
     log: ['Pip and Juniper set out with twelve gifts.'] }
 }
 function deliver(c: Campaign, stop: Stop) {
   stop.status = 'delivered'; c.stars++; c.log = [...c.log.slice(-7), `Gift delivered to ${homes[stop.house].name}.`]
+}
+function waitForIncident(c: Campaign, stop: Stop) {
+  stop.status = 'waiting'
+  stop.incident = c.incidentBag[c.incidentIndex % c.incidentBag.length]
+  c.incidentIndex++
+  c.log = [...c.log.slice(-7), `${homes[stop.house].name}: ${stop.incident} needs your help.`]
 }
 export function stepCampaign(previous: Campaign): Campaign {
   const c = structuredClone(previous)
@@ -40,15 +53,14 @@ export function stepCampaign(previous: Campaign): Campaign {
     if (elf.to === null && elf.node !== stop.house) elf.to = route(elf.node, stop.house)[0]
     if (elf.to !== null) {
       elf.progress++
-      if (elf.progress < 24) return
+      if (elf.progress < deliveryEdgeTicks) return
       elf.node = elf.to; elf.to = null; elf.progress = 0
     }
     if (elf.node !== stop.house) return
-    if (random(c.seed, stop.house + 100) < 0.35) {
-      stop.status = 'waiting'
-      stop.incident = (['fireplace', 'lockpick', 'dog'] as const)[Math.floor(random(c.seed, stop.house + 101) * 3)]
-      c.log = [...c.log.slice(-7), `${homes[stop.house].name}: ${stop.incident} needs your help.`]
-    } else deliver(c, stop)
+    const canStartIncident = c.incidentIndex > 0 || c.tick >= firstIncidentTick
+    const anotherIncidentWaiting = c.stops.some(s => s.status === 'waiting')
+    if (stop.incidentCandidate && canStartIncident && !anotherIncidentWaiting) waitForIncident(c, stop)
+    else if (!stop.incidentCandidate) deliver(c, stop)
   })
   return c
 }
@@ -78,15 +90,44 @@ export function stepFire(state: FireState, x: number, y: number, spraying: boole
   if (!spraying || state.water <= 0 || state.heat.every(h => h === 0)) return state
   return { water: Math.max(0, state.water - 0.4), heat: state.heat.map((h, i) => Math.hypot(x - fireCenters[i].x, y - fireCenters[i].y) <= 62 ? Math.max(0, h - 2) : h) }
 }
-export function pinTargets(seed: number) { return [0, 1, 2].map(i => ({ depth: 25 + i * 25, angle: Math.round(-28 + random(seed, i) * 56) })) }
-export interface LockState { pin: number; strain: number; picks: number; open: boolean }
-export function tension(state: LockState, seed: number, depth: number, angle: number, force: number): LockState {
-  if (state.open || !state.picks || force < 55) return state
-  const target = pinTargets(seed)[state.pin]
-  if (Math.abs(depth - target.depth) <= 5 && Math.abs(angle - target.angle) <= 5) return { ...state, pin: state.pin + 1, strain: 0, open: state.pin === 2 }
-  const strain = state.strain + force / 100
-  return strain >= 1 ? { ...state, strain: 0, picks: state.picks - 1 } : { ...state, strain }
+export const keySuccessWindow = { start: 62, end: 122 }
+export const keyHoldTicks = 10
+export interface KeyTurnState { angle: number; heldTicks: number; progress: number; phase: 'turning' | 'cylinder' | 'bolt' | 'door' | 'open' }
+export function createKeyTurn(): KeyTurnState { return { angle: -28, heldTicks: 0, progress: 0, phase: 'turning' } }
+export function keyIsAligned(angle: number) { return angle >= keySuccessWindow.start && angle <= keySuccessWindow.end }
+export function setKeyAngle(state: KeyTurnState, angle: number): KeyTurnState {
+  if (state.phase !== 'turning') return state
+  return { ...state, angle: clamp(angle, -45, 145), heldTicks: 0 }
 }
+export function advanceKeyTurn(state: KeyTurnState, holding: boolean): KeyTurnState {
+  if (state.phase === 'turning') {
+    if (!holding || !keyIsAligned(state.angle)) return state.heldTicks ? { ...state, heldTicks: 0 } : state
+    const heldTicks = state.heldTicks + 1
+    return heldTicks >= keyHoldTicks ? { ...state, heldTicks, progress: 0, phase: 'cylinder' } : { ...state, heldTicks }
+  }
+  const progress = state.progress + 1
+  if (state.phase === 'cylinder' && progress >= 10) return { ...state, progress: 0, phase: 'bolt' }
+  if (state.phase === 'bolt' && progress >= 10) return { ...state, progress: 0, phase: 'door' }
+  if (state.phase === 'door' && progress >= 14) return { ...state, progress, phase: 'open' }
+  return { ...state, progress }
+}
+export function unlockKey(state: KeyTurnState): KeyTurnState {
+  return state.phase === 'turning' && keyIsAligned(state.angle) ? { ...state, heldTicks: keyHoldTicks, progress: 0, phase: 'cylinder' } : state
+}
+
+export interface DoorGrimeZone { id: 'snow' | 'soot' | 'mud'; label: string; x: number; y: number; radius: number; color: string }
+export const doorGrimeZones: DoorGrimeZone[] = [
+  { id: 'snow', label: 'packed snow', x: -72, y: 68, radius: 48, color: '#e7f1f4' },
+  { id: 'soot', label: 'chimney soot', x: 48, y: 18, radius: 54, color: '#25232d' },
+  { id: 'mud', label: 'muddy salt', x: -20, y: -78, radius: 50, color: '#705044' },
+]
+export interface DoorCleaningState { cleaned: DoorGrimeZone['id'][] }
+export function createDoorCleaning(): DoorCleaningState { return { cleaned: [] } }
+export function scrubDoor(state: DoorCleaningState, point: { x: number; y: number }): DoorCleaningState {
+  const cleaned = doorGrimeZones.filter(zone => Math.hypot(point.x - zone.x, point.y - zone.y) <= zone.radius && !state.cleaned.includes(zone.id)).map(zone => zone.id)
+  return cleaned.length ? { cleaned: [...state.cleaned, ...cleaned] } : state
+}
+export function doorIsClean(state: DoorCleaningState) { return state.cleaned.length === doorGrimeZones.length }
 export const dogTarget = { x: 410, y: 235, radius: 100 }
 export interface Ball { x: number; y: number; z: number; vx: number; vy: number; vz: number; bounces: number; inPlayArea: boolean; caught: boolean; done: boolean }
 export function throwBall(angle: number, power: number): Ball {

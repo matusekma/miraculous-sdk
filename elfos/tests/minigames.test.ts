@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { createCampaign, stepCampaign, reserve, settle, random, homes, roads, route, stepFire, fireCenters, pinTargets, tension, throwBall, stepBall, dogTarget, createDog, launchDog, stepDog, dogStart, playerPosition } from '../src/minigames/model.ts'
+import { advanceKeyTurn, createCampaign, createDoorCleaning, createKeyTurn, deliveryEdgeTicks, doorGrimeZones, doorIsClean, firstIncidentTick, homes, incidentGames, keyHoldTicks, keySuccessWindow, launchDog, playerPosition, random, reserve, roads, route, scrubDoor, setKeyAngle, settle, stepBall, stepCampaign, stepDog, stepFire, throwBall, unlockKey, fireCenters, dogStart, dogTarget, createDog } from '../src/minigames/model.ts'
 
 test('100 seeds including zero deterministically arrive and settle without duplicate stars', () => {
   for (const seed of [0, 0xffffffff, ...Array.from({ length: 100 }, (_, i) => i + 1)]) {
@@ -48,14 +48,44 @@ test('fire requires geometric aim, conserves water when stopped, can win and fai
   for (let i = 0; i < 260; i++) miss = stepFire(miss, 0, 0, true)
   assert.equal(miss.water, 0); assert.deepEqual(miss.heat, [100, 100, 100])
 })
-test('seeded lock needs depth and angle; wrong tension breaks picks', () => {
-  for (let seed = 0; seed < 100; seed++) {
-    let lock = { pin: 0, strain: 0, picks: 3, open: false }
-    for (const p of pinTargets(seed)) lock = tension(lock, seed, p.depth, p.angle, 100)
-    assert.equal(lock.open, true)
-    const wrong = tension({ pin: 0, strain: 0, picks: 3, open: false }, seed, 0, 40, 100)
-    assert.equal(wrong.picks, 2); assert.equal(wrong.pin, 0)
+test('key turn needs a held broad success window before cylinder, bolt, and door stages', () => {
+  let key = createKeyTurn()
+  assert.equal(key.phase, 'turning')
+  assert.equal(advanceKeyTurn(key, true), key)
+  key = setKeyAngle(key, (keySuccessWindow.start + keySuccessWindow.end) / 2)
+  for (let tick = 0; tick < keyHoldTicks; tick++) key = advanceKeyTurn(key, true)
+  assert.equal(key.phase, 'cylinder')
+  while (key.phase !== 'open') key = advanceKeyTurn(key, false)
+  assert.equal(key.phase, 'open')
+  const oneAction = unlockKey(setKeyAngle(createKeyTurn(), keySuccessWindow.start))
+  assert.equal(oneAction.phase, 'cylinder')
+})
+test('door cleaning uses spatial hits and succeeds only after all visible grime zones', () => {
+  let cleaning = createDoorCleaning()
+  assert.equal(scrubDoor(cleaning, { x: 300, y: 300 }), cleaning)
+  for (const zone of doorGrimeZones) cleaning = scrubDoor(cleaning, zone)
+  assert.equal(doorIsClean(cleaning), true)
+  assert.deepEqual(cleaning.cleaned, doorGrimeZones.map(zone => zone.id))
+})
+test('normal delivery reaches an early fireplace, then cycles every obstacle type without starving one', () => {
+  let campaign = createCampaign(2026)
+  const seen: string[] = []
+  let firstTick = 0
+  for (let tick = 0; tick < 2000 && seen.length < incidentGames.length; tick++) {
+    campaign = stepCampaign(campaign)
+    for (const stop of campaign.stops.filter(item => item.status === 'waiting')) {
+      if (!seen.length) firstTick = campaign.tick
+      seen.push(stop.incident!)
+      const sessionId = `incident-${seen.length}`
+      campaign = reserve(campaign, stop.house, stop.incident!, sessionId)
+      campaign = settle(campaign, { sessionId, game: stop.incident!, outcome: 'succeeded', reason: 'Solved' }, stop.house)
+    }
   }
+  assert.ok(firstTick >= firstIncidentTick)
+  assert.ok(firstTick <= 12 * 20)
+  assert.equal(seen[0], 'fireplace')
+  assert.deepEqual(new Set(seen.slice(0, incidentGames.length)), new Set(incidentGames))
+  assert.equal(deliveryEdgeTicks, 16)
 })
 test('ball lands in the generous deterministic play area without counting a catch', () => {
   const simulate = (angle: number, power: number) => { let b = throwBall(angle, power); for (let i = 0; i < 500 && !b.done; i++) b = stepBall(b); return b }
@@ -146,4 +176,28 @@ test('map progresses except during active obstacle input, while reservations and
   platform().close()
   platform().finish(attempt.id, 'succeeded', 'Late duplicate')
   assert.equal(platform().session, null); assert.equal(platform().campaign.stars, settled.stars)
+})
+test('delivery notifications persist the elf and house and open their exact waiting task', async () => {
+  const { useMinigames } = await import('../src/minigames/store.ts')
+  const { useOS } = await import('../src/store/os.ts')
+  useMinigames.getState().close()
+  useMinigames.getState().newNight(2026)
+  useOS.setState({ notifications: [], notificationCenterOpen: false })
+  let campaign = useMinigames.getState().campaign
+  while (!campaign.stops.some(stop => stop.status === 'waiting')) {
+    useMinigames.getState().tick()
+    campaign = useMinigames.getState().campaign
+  }
+  const stop = campaign.stops.find(item => item.status === 'waiting')!
+  useOS.getState().notifyDelivery({ house: stop.house, game: stop.incident!, elf: stop.elf ? 'Juniper' : 'Pip', houseName: homes[stop.house].name, gameTitle: stop.incident!, seed: campaign.seed })
+  const notification = useOS.getState().notifications[0]!
+  assert.match(notification.title, new RegExp(homes[stop.house].name))
+  assert.equal(notification.delivery?.game, stop.incident)
+  useOS.getState().setNotificationCenterOpen(true)
+  useOS.getState().openNotification(notification.id)
+  assert.equal(useOS.getState().notificationCenterOpen, false)
+  assert.equal(useOS.getState().notifications[0]!.read, true)
+  assert.equal(useMinigames.getState().session?.game, stop.incident)
+  useMinigames.getState().close()
+  useOS.getState().clearNotifications()
 })

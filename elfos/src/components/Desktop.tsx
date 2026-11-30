@@ -6,6 +6,7 @@ import { Dock } from './Dock'
 import { Window, type AppMeta } from './Window'
 import { Widgets } from './Widgets'
 import { Toasts } from './Toasts'
+import { NotificationCenter } from './NotificationCenter'
 import { Jingle } from './Jingle'
 import { MinigameHost } from '../minigames/MinigameHost'
 import { Grinch } from './Grinch'
@@ -15,10 +16,8 @@ import { ReindeerApp } from '../apps/Reindeer'
 import { TerminalApp } from '../apps/Terminal'
 import { AboutApp } from '../apps/About'
 import { GamesApp } from '../apps/Games'
-import DeliveryMap from '../minigames/games/Delivery'
 
 const APPS: Record<AppId, AppMeta & { render: () => ReactNode }> = {
-  delivery: { title: 'Frostpine Delivery Map', icon: '🎁', size: [760, 640], pos: [330, 56], persistent: true, render: () => <DeliveryMap /> },
   factory: { title: 'Toy Factory Control', icon: '🏭', size: [1260, 720], pos: [-14, 56], render: () => <FactoryApp /> },
   wishes: { title: 'Wish Post Office', icon: '💌', size: [1080, 600], pos: [-40, 70], render: () => <WishesApp /> },
   reindeer: { title: 'Reindeer Stables', icon: '🦌', size: [760, 600], pos: [-60, 80], render: () => <ReindeerApp /> },
@@ -42,6 +41,7 @@ export function Desktop() {
       </AnimatePresence>
       <Dock />
       <Toasts />
+      <NotificationCenter />
       <Jingle />
       <Grinch />
       <MinigameHost />

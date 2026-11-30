@@ -6,8 +6,12 @@ export const registry = {
     load: () => import('./games/Fireplace'),
   },
   lockpick: {
-    id: 'lockpick', title: 'Unlock the front door', version: 1,
+    id: 'lockpick', title: 'Turn the front-door key', version: 1,
     load: () => import('./games/Lockpick'),
+  },
+  'door-cleaning': {
+    id: 'door-cleaning', title: 'Scrub the cabin door', version: 1,
+    load: () => import('./games/DoorCleaning'),
   },
   dog: {
     id: 'dog', title: 'A game of fetch', version: 1,

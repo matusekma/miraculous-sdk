@@ -88,8 +88,10 @@ export function MenuBar() {
   const muted = useOS((s) => s.muted)
   const grinch = useOS((s) => s.grinch)
   const urgency = useOS((s) => s.urgency)
+  const unreadNotifications = useOS((s) => s.notifications.filter((notification) => !notification.read).length)
+  const notificationCenterOpen = useOS((s) => s.notificationCenterOpen)
   const mood = useFactory((s) => workshopHealth(s.lines, s.orders).mood)
-  const { toggleMute, setJingle, open } = useOS.getState()
+  const { toggleMute, setJingle, open, setNotificationCenterOpen } = useOS.getState()
   const t = new Date(now())
 
   return (
@@ -122,6 +124,9 @@ export function MenuBar() {
         <span className="mono">{Math.round(spirit)}%</span>
       </div>
       <span className="menubar__weather">❄ −18°C</span>
+      <button className={`menubar__item notification-trigger ${unreadNotifications ? 'is-unread' : ''}`} aria-controls="notification-center" aria-expanded={notificationCenterOpen} aria-label={`Notification Center${unreadNotifications ? `, ${unreadNotifications} unread` : ''}`} onClick={() => setNotificationCenterOpen(!notificationCenterOpen)} title="Notification Center">
+        📬{unreadNotifications ? <span>{unreadNotifications}</span> : null}
+      </button>
       <button className="menubar__item" onClick={toggleMute} title="Sound">
         {muted ? '🔇' : '🔔'}
       </button>
