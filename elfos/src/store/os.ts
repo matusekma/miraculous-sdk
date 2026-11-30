@@ -1,8 +1,9 @@
-import { useMinigames } from '../minigames/store'
+import { useMinigames } from '../minigames/store.ts'
 import { create } from 'zustand'
+import type { ChallengeId } from '../minigames/contracts'
 import type { LineId, Stage } from './factory'
 
-export type AppId = 'delivery' | 'factory' | 'terminal' | 'reindeer' | 'about' | 'wishes' | 'games'
+export type AppId = 'factory' | 'terminal' | 'reindeer' | 'about' | 'wishes' | 'games'
 
 export interface Win {
   id: AppId
@@ -17,6 +18,11 @@ export interface Toast {
   title: string
   body?: string
   tone?: 'info' | 'good' | 'warn' | 'grinch'
+}
+
+export interface OSNotification extends Toast {
+  read: boolean
+  delivery?: { house: number; game: ChallengeId }
 }
 
 export type FocusTarget = 'factory' | 'wrap' | 'sleigh' | 'santa' | 'stables' | 'post' | 'launch' | null
@@ -41,6 +47,8 @@ interface OSState {
   launches: number
   focus: FocusTarget
   toasts: Toast[]
+  notifications: OSNotification[]
+  notificationCenterOpen: boolean
   jingleOpen: boolean
   muted: boolean
   factoryFilter: { lateOnly: boolean; line: LineId | null; stage: Stage | null }
@@ -61,6 +69,11 @@ interface OSState {
   setFocus: (f: FocusTarget) => void
   toast: (t: Omit<Toast, 'id'>) => void
   dismiss: (id: number) => void
+  notifyDelivery: (notification: { house: number; game: ChallengeId; elf: string; houseName: string; gameTitle: string; seed: number }) => void
+  openNotification: (id: number) => void
+  dismissNotification: (id: number) => void
+  clearNotifications: () => void
+  setNotificationCenterOpen: (open: boolean) => void
   setJingle: (v: boolean) => void
   toggleMute: () => void
   setFactoryFilter: (f: Partial<OSState['factoryFilter']>) => void
@@ -70,7 +83,7 @@ let toastSeq = 0
 
 export const useOS = create<OSState>((set, get) => ({
   phase: 'off',
-  windows: { delivery: { id: 'delivery', z: 1, minimized: false, maximized: false } },
+  windows: {},
   zTop: 10,
   timeOffset: 0,
   spirit: 86,
@@ -81,6 +94,8 @@ export const useOS = create<OSState>((set, get) => ({
   launches: 0,
   focus: null,
   toasts: [],
+  notifications: [],
+  notificationCenterOpen: false,
   jingleOpen: false,
   muted: false,
   factoryFilter: { lateOnly: false, line: null, stage: null },
@@ -94,12 +109,11 @@ export const useOS = create<OSState>((set, get) => ({
     })),
   close: (id) =>
     set((s) => {
-      if (id === 'delivery') return s
       const windows = { ...s.windows }
       delete windows[id]
       return { windows, focus: Object.keys(windows).length ? s.focus : null }
     }),
-  minimize: (id) => set((s) => id === 'delivery' ? s : ({ windows: { ...s.windows, [id]: { ...s.windows[id]!, minimized: true } } })),
+  minimize: (id) => set((s) => ({ windows: { ...s.windows, [id]: { ...s.windows[id]!, minimized: true } } })),
   toggleMax: (id) => set((s) => ({ windows: { ...s.windows, [id]: { ...s.windows[id]!, maximized: !s.windows[id]!.maximized } } })),
   raise: (id) => {
     const w = get().windows[id]
@@ -109,7 +123,7 @@ export const useOS = create<OSState>((set, get) => ({
   showDesktop: () =>
     set((s) => ({
       focus: null,
-      windows: Object.fromEntries(Object.entries(s.windows).map(([k, w]) => [k, { ...w!, minimized: k !== 'delivery' }])),
+      windows: Object.fromEntries(Object.entries(s.windows).map(([k, w]) => [k, { ...w!, minimized: true }])),
     })),
 
   setDaysToLaunch: (days) =>
@@ -129,6 +143,21 @@ export const useOS = create<OSState>((set, get) => ({
     setTimeout(() => get().dismiss(id), 5200)
   },
   dismiss: (id) => set((s) => ({ toasts: s.toasts.filter((t) => t.id !== id) })),
+  notifyDelivery: ({ house, game, elf, houseName, gameTitle, seed }) => {
+    const delivery = { house, game }
+    set((s) => s.notifications.some((notification) => notification.delivery?.house === house && notification.body?.endsWith(`Seed ${seed}`)) ? s : ({
+      notifications: [...s.notifications, { id: ++toastSeq, icon: '🎁', title: `${elf} needs help at ${houseName}`, body: `${gameTitle} · Seed ${seed}`, tone: 'warn', read: false, delivery }],
+    }))
+  },
+  openNotification: (id) => {
+    const notification = get().notifications.find((item) => item.id === id)
+    if (!notification) return
+    set((s) => ({ notifications: s.notifications.map((item) => item.id === id ? { ...item, read: true } : item), notificationCenterOpen: false }))
+    if (notification.delivery) useMinigames.getState().open(notification.delivery.game, notification.delivery.house)
+  },
+  dismissNotification: (id) => set((s) => ({ notifications: s.notifications.filter((notification) => notification.id !== id) })),
+  clearNotifications: () => set({ notifications: [] }),
+  setNotificationCenterOpen: (notificationCenterOpen) => set({ notificationCenterOpen }),
   setJingle: (jingleOpen) => set({ jingleOpen }),
   toggleMute: () => set((s) => ({ muted: !s.muted })),
   setFactoryFilter: (f) => set((s) => ({ factoryFilter: { ...s.factoryFilter, ...f } })),

@@ -1,6 +1,6 @@
 import type { ComponentType } from 'react'
 
-export type ChallengeId = 'fireplace' | 'lockpick' | 'dog'
+export type ChallengeId = 'fireplace' | 'lockpick' | 'door-cleaning' | 'dog'
 export type GameId = ChallengeId
 export type Outcome = 'succeeded' | 'failed' | 'abandoned' | 'errored'
 export type Phase = 'loading' | 'running' | 'paused' | 'result' | 'error'

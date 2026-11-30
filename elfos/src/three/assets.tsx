@@ -19,7 +19,7 @@ export type AssetName =
   | 'wreath-decorated' | 'sock-red-cane' | 'floor-wood-snow' | 'festivus-pole'
 
 const PRELOAD: AssetName[] = [
-  'cabin-wall', 'cabin-wall-wreath', 'cabin-window-a', 'cabin-window-b', 'cabin-window-large', 'cabin-overhang-door-rotate', 'cabin-corner',
+  'cabin-wall', 'cabin-wall-wreath', 'cabin-window-a', 'cabin-window-b', 'cabin-window-large', 'cabin-door-rotate', 'cabin-overhang-door-rotate', 'cabin-corner',
   'cabin-roof-snow', 'cabin-roof-snow-chimney', 'cabin-wall-roof', 'tree-snow-a', 'tree-snow-b', 'tree-snow-c', 'tree', 'tree-decorated-snow',
   'rocks-large', 'rocks-medium', 'snow-pile', 'snow-flat-large', 'snowman-hat', 'reindeer', 'nutcracker', 'gingerbread-man', 'gingerbread-woman',
   'present-a-cube', 'present-b-round', 'present-a-rectangle', 'candy-cane-red', 'lantern', 'bench', 'sled-long', 'train-locomotive', 'train-tender',
