@@ -1,0 +1,11 @@
+{
+  "id": "sns-v1",
+  "baseline": "../../baselines/ts-starter-v1/bot.ts",
+  "highestPointer": "../../champions/highest/sns-v1.json",
+  "suites": {
+    "smoke": "../seeds/smoke-v1.json",
+    "qualify": "../seeds/qualify-v1.json"
+  },
+  "qualificationRepeats": 2,
+  "scoringVersion": 1
+}

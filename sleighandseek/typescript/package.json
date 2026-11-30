@@ -1,0 +1,13 @@
+{
+  "name": "sleigh-and-seek-bot",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "generate": "node tools/generate.ts",
+    "validate": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "package": "node tools/package.ts",
+    "champion": "node tools/champion.ts"
+  }
+}
