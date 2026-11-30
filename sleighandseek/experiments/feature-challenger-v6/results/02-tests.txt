@@ -1,0 +1,109 @@
+
+> test
+> node --test test/*.test.ts
+
+✔ ALT is admissible and consistent on all weighted fixture edges (13.337084ms)
+✔ A* equals Dijkstra for every pair including snow and removed roads (4.097125ms)
+✔ A* nonnegative snapshot penalties preserve optimality against independent Floyd oracle (2.414166ms)
+✔ ALT prunes dead-end branches without changing weighted shortest path (4.478292ms)
+✔ bounded A* marks truncation and rejects invalid penalties (0.512584ms)
+✔ A* respects first-hop legality and unreachable targets (0.215ms)
+✔ deterministic rectangular assignment reaches global minimum (44.879042ms)
+✔ detour roadblocks keep connected map and never exceed quota (2.235667ms)
+✔ insertion draft is deterministic and partitions gifts exactly (2.915834ms)
+✔ complete features compile exactly to checked-in imported TypeScript (5.58ms)
+✔ compiler rejects header (0.376791ms)
+✔ compiler rejects side (0.084375ms)
+✔ compiler rejects phase (0.085916ms)
+✔ compiler rejects prototype phase (0.06725ms)
+✔ compiler rejects policy (0.060875ms)
+✔ compiler rejects parameter (0.065667ms)
+✔ compiler rejects missing parameter (0.064042ms)
+✔ compiler rejects duplicate parameter (0.075042ms)
+✔ compiler rejects negative (0.091709ms)
+✔ compiler rejects infinite (0.061875ms)
+✔ compiler rejects NaN (0.044541ms)
+✔ compiler rejects exponent (0.043417ms)
+✔ compiler rejects leading zero (0.038625ms)
+✔ compiler rejects out of range (0.037417ms)
+✔ compiler rejects fractional integer (0.109458ms)
+✔ compiler rejects missing scenario (0.082583ms)
+✔ compiler rejects duplicate scenario (0.069833ms)
+✔ compiler rejects duplicate phase (0.063208ms)
+✔ compiler rejects reordered steps (0.034792ms)
+✔ compiler rejects comment (0.057417ms)
+✔ compiler rejects tag (0.591792ms)
+✔ compiler rejects code (1.263625ms)
+✔ compiler rejects outline (0.22275ms)
+✔ compiler rejects missing Then (0.085541ms)
+✔ bad Goblin input prevents complete compilation (0.264833ms)
+✔ V6 retains the V5 graph draft and assignment primitives (14.481042ms)
+✔ both evolved controllers are selected through generated configuration (0.087209ms)
+✔ empty inference requires consecutive observations and an active failed catch (1.37725ms)
+✔ arrival-departure overlap and one-tick swap are failed catch witnesses (0.319333ms)
+✔ unrelated occupied nodes and mid-road endpoints are not catch witnesses (0.102459ms)
+✔ proven empty elves stay excluded from forecasts and immediate pursuit (1.103625ms)
+✔ compiled public-assignment selection retains the baseline inference behavior (0.6255ms)
+✔ compiled empty inference cap preserves baseline forecasts in larger teams (0.762833ms)
+✔ numeric feature cap changes live inference at the boundary and zero disables it (0.197959ms)
+✔ remaining cargo receives all distributed assignment slots after decoy exclusion (0.235042ms)
+✔ weighted public forecasts include committed transit time and blocked Elf detours (0.165958ms)
+✔ empty-team fallback still leaves at the dwell limit and ignores busy hunters (0.21225ms)
+✔ elf JSONL smoke echoes every tick and exits cleanly (210.769292ms)
+✔ goblin JSONL smoke echoes every tick and exits cleanly (217.278875ms)
+✔ move ordering follows obs.my, transit is inert, dwell limit is respected (6.790333ms)
+✔ Goblin never accesses private cargo destinations ownership or gift fields (0.777917ms)
+✔ Elf switches for cargo, threats, heavy cargo, slow roads, detours, clock, loops and learned pursuit (0.10475ms)
+✔ Goblin switches only on public clock trajectory repetition commitment and shortcuts (0.078833ms)
+✔ opposite-road crossing uses compiled finite loss and ignores busy Goblins (0.159083ms)
+✔ compiled numeric feature changes alter live mode decisions (0.054375ms)
+✔ Goblin construction ignores even injected destination getters (0.114083ms)
+✔ per-tick route expansions stay within configured deterministic limit (0.2945ms)
+✔ runtime imports are contained and never parse feature files or use fs (5.447ms)
+{"timing":{"init":341.996125,"goblinInit":305.2241670000001,"elfDraft":88.93979100000001,"goblinDraft":385.285666,"maxima":{"elf":40.071084000000155,"goblin":125.03441699999985},"warnings":[{"side":"goblin","tick":27,"ms":125.03441699999985}],"rss":241951960}}
+✖ 1500-node, 4-Elf, 32-Goblin workload stays below action and setup deadlines (3909.155125ms)
+✔ all-goal search equals separate complete A* for every nonnegative cost pair (2.622458ms)
+✔ all-goal search marks unsettled goals unreachable instead of claiming optimality (0.438166ms)
+✔ all-goal search rejects negative and nonfinite penalty functions (0.189292ms)
+✔ cargo isolation sacrifices the hard outlier ahead of a delivery cluster (0.39575ms)
+✔ compiled loss alters live road crossing economics without treating catches as forbidden (0.20075ms)
+✔ feature-selected search policies dispatch distinct search algorithms (0.932667ms)
+✔ elf compiler validates every numeric boundary and required parameter (11.824ms)
+✔ goblin compiler validates every numeric boundary and required parameter (3.585416ms)
+✔ strict compiler rejects unimplemented policies rather than selecting a fallback (0.384875ms)
+✔ threat masks count every hunter once including bit 31 (1.067583ms)
+✔ weighted ETA includes current transit destruction and simultaneous departure (1.190125ms)
+✔ unthreatened timed routes reproduce shortest travel and obey legal first hops (0.558666ms)
+✔ an opposite-road hunter is priced even beyond the speculative horizon (0.161417ms)
+✔ bounded timed search never presents an unsettled goal as complete (0.087667ms)
+✔ territory pursuit takes guaranteed crossing and respects busy dwell and unit ordering (1.067958ms)
+✔ runtime has no opponent seed filesystem clock or random strategy selectors (1.431209ms)
+ℹ tests 75
+ℹ suites 0
+ℹ pass 74
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4335.105375
+
+✖ failing tests:
+
+test at test/timing.test.ts:7:1
+✖ 1500-node, 4-Elf, 32-Goblin workload stays below action and setup deadlines (3909.155125ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.max(maxima.elf,maxima.goblin)<100)
+  
+      at TestContext.<anonymous> (file:///Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/test/timing.test.ts:49:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

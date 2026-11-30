@@ -1,0 +1,65 @@
+{
+  "games": [
+    {
+      "seed": 1,
+      "candidate_delivered": 52,
+      "opponent_delivered": 39,
+      "gifts": 92,
+      "winner": "candidate"
+    }
+  ],
+  "wins": 1,
+  "draws": 0,
+  "losses": 0,
+  "candidate_delivered": 52,
+  "opponent_delivered": 39,
+  "gifts": 92,
+  "normalized_margin": {
+    "exact": "13/92",
+    "percentage_points": 14.130434782608695
+  },
+  "protocol": {
+    "candidate": {
+      "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+      "processes": 2,
+      "counts": {
+        "observations": 2623,
+        "echoed_action_ticks": 2623
+      },
+      "max_response_ms": {
+        "ready": 497.9331669965177,
+        "loadout": 5.362332994991448,
+        "slow_tiles": 0.1707500050542876,
+        "elf_starts": 312.9312920063967,
+        "action": 11.500667002110276,
+        "goblin_setup": 341.59770800033584
+      },
+      "forfeits": 0,
+      "stderr_processes": 0,
+      "faults": {}
+    },
+    "opponent": {
+      "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger/bot.ts",
+      "processes": 2,
+      "counts": {
+        "observations": 2623,
+        "echoed_action_ticks": 2623
+      },
+      "max_response_ms": {
+        "ready": 528.2683750046999,
+        "goblin_setup": 376.27529200108256,
+        "action": 10.075499994854908,
+        "loadout": 2.820916000928264,
+        "slow_tiles": 0.16208300075959414,
+        "elf_starts": 254.8837909998838
+      },
+      "forfeits": 0,
+      "stderr_processes": 0,
+      "faults": {}
+    }
+  },
+  "elapsed_seconds": 6.7635064580026665,
+  "margin": 13,
+  "all_seed_wins": true,
+  "valid": true
+}

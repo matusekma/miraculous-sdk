@@ -1,0 +1,17 @@
+{"timing":{"init":375.57441700000004,"goblinInit":360.210458,"elfDraft":81.06349999999998,"goblinDraft":559.310709,"maxima":{"elf":39.1762920000001,"goblin":16.105125000000044},"warnings":[],"rss":191570584}}
+✔ 1500-node, 4-Elf, 32-Goblin workload stays below action and setup deadlines (3474.046333ms)
+✔ threat masks count every hunter once including bit 31 (0.620167ms)
+✔ weighted ETA includes current transit destruction and simultaneous departure (0.545708ms)
+✔ unthreatened timed routes reproduce shortest travel and obey legal first hops (0.348292ms)
+✔ an opposite-road hunter is priced even beyond the speculative horizon (0.315625ms)
+✔ bounded timed search never presents an unsettled goal as complete (0.09675ms)
+✔ territory pursuit takes guaranteed crossing and respects busy dwell and unit ordering (1.030291ms)
+✔ runtime has no opponent seed filesystem clock or random strategy selectors (3.064459ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3722.806292

@@ -1,0 +1,1298 @@
+[
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 0,
+    "counts": {
+      "observations": 301,
+      "echoed_action_ticks": 301
+    },
+    "max_response_ms": {
+      "ready": 242.95858300320106,
+      "loadout": 1.513374998467043,
+      "slow_tiles": 0.12712500029010698,
+      "elf_starts": 80.07074999477481,
+      "action": 4.835708998143673
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "5bd6ef959d4f1e7199d3e6ee040462113fc217e94608b64af0fdfc409330bf45",
+    "result": {
+      "score": 37,
+      "delivered": 37,
+      "destroyed": 9,
+      "ticks": 301,
+      "n_gifts": 46,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 0,
+    "counts": {
+      "observations": 301,
+      "echoed_action_ticks": 301
+    },
+    "max_response_ms": {
+      "ready": 224.62729200196918,
+      "goblin_setup": 100.57520899863448,
+      "action": 2.268124997499399
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "5ea3542a42ced908d6d35befe6263738e4c837a4803fe6cf9f0e1f18966bf1b2",
+    "result": {
+      "score": 37,
+      "delivered": 37,
+      "destroyed": 9,
+      "ticks": 301,
+      "n_gifts": 46,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 0,
+    "counts": {
+      "observations": 213,
+      "echoed_action_ticks": 213
+    },
+    "max_response_ms": {
+      "ready": 202.88179100316484,
+      "loadout": 1.09954100480536,
+      "slow_tiles": 0.12129099923186004,
+      "elf_starts": 62.267749999591615,
+      "action": 2.144292004231829
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "0c9a42e0e1036e442867d14d020d0d91dc67c0806b7ccfdb286ab06a68817605",
+    "result": {
+      "score": 15,
+      "delivered": 15,
+      "destroyed": 31,
+      "ticks": 213,
+      "n_gifts": 46,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 0,
+    "counts": {
+      "observations": 213,
+      "echoed_action_ticks": 213
+    },
+    "max_response_ms": {
+      "ready": 221.45687499869382,
+      "goblin_setup": 90.93174999725306,
+      "action": 2.8989159982302226
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "e06aab4e45a2966c4fd3653cf23b15b35b832094a7b9c0acdd4802c301c78172",
+    "result": {
+      "score": 15,
+      "delivered": 15,
+      "destroyed": 31,
+      "ticks": 213,
+      "n_gifts": 46,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 1,
+    "counts": {
+      "observations": 717,
+      "echoed_action_ticks": 717
+    },
+    "max_response_ms": {
+      "ready": 398.6357500034501,
+      "loadout": 4.785375000210479,
+      "slow_tiles": 0.1523750033811666,
+      "elf_starts": 305.62270800146507,
+      "action": 5.903917000978254
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "c578d6219eb49f84d06a54530390679ef9b3a3a75d90ac4adfe9c2f540e0a0d0",
+    "result": {
+      "score": 33,
+      "delivered": 33,
+      "destroyed": 59,
+      "ticks": 717,
+      "n_gifts": 92,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 1,
+    "counts": {
+      "observations": 717,
+      "echoed_action_ticks": 717
+    },
+    "max_response_ms": {
+      "ready": 394.2452080009389,
+      "goblin_setup": 359.6298750053393,
+      "action": 2.755124995019287
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "6045c0f1f2031a263b35b6d4aeb7c87a72e1b2a04b4757be3cf525bb8741f056",
+    "result": {
+      "score": 33,
+      "delivered": 33,
+      "destroyed": 59,
+      "ticks": 717,
+      "n_gifts": 92,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 1,
+    "counts": {
+      "observations": 757,
+      "echoed_action_ticks": 757
+    },
+    "max_response_ms": {
+      "ready": 370.41179099469446,
+      "loadout": 1.3195830033509992,
+      "slow_tiles": 0.16387499636039138,
+      "elf_starts": 229.18670800572727,
+      "action": 3.2236670012935065
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "7d4d3e9e8f4dc2bb426850ef3020006766e0846a2b09fc06a2bee3d9204359c2",
+    "result": {
+      "score": 29,
+      "delivered": 29,
+      "destroyed": 63,
+      "ticks": 757,
+      "n_gifts": 92,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 1,
+    "counts": {
+      "observations": 757,
+      "echoed_action_ticks": 757
+    },
+    "max_response_ms": {
+      "ready": 424.38604200287955,
+      "goblin_setup": 301.73304100026144,
+      "action": 3.3225000006495975
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "94640eac04525fe367bb5db0d6e178f8ac49f60d52651a7ac8c89d8ee4bc039b",
+    "result": {
+      "score": 29,
+      "delivered": 29,
+      "destroyed": 63,
+      "ticks": 757,
+      "n_gifts": 92,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 2,
+    "counts": {
+      "observations": 1331,
+      "echoed_action_ticks": 1331
+    },
+    "max_response_ms": {
+      "ready": 547.0824170042761,
+      "loadout": 2.253209000627976,
+      "slow_tiles": 0.13337499694898725,
+      "elf_starts": 444.9369159992784,
+      "action": 6.654416996752843
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "0cc131bcb3bddf386ecab38b0880753d7d86218a2d35fd07be076cc426f879bb",
+    "result": {
+      "score": 42,
+      "delivered": 42,
+      "destroyed": 22,
+      "ticks": 1331,
+      "n_gifts": 64,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 2,
+    "counts": {
+      "observations": 1331,
+      "echoed_action_ticks": 1331
+    },
+    "max_response_ms": {
+      "ready": 475.28054199938197,
+      "goblin_setup": 555.7390419999138,
+      "action": 5.584999998973217
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "d71e22dc2ee83eaaf8c5ffdc0c9e76891d7e15442734d8ca29040e332779ac00",
+    "result": {
+      "score": 42,
+      "delivered": 42,
+      "destroyed": 22,
+      "ticks": 1331,
+      "n_gifts": 64,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 2,
+    "counts": {
+      "observations": 905,
+      "echoed_action_ticks": 905
+    },
+    "max_response_ms": {
+      "ready": 485.8331249997718,
+      "loadout": 0.9346249935333617,
+      "slow_tiles": 0.09966599463950843,
+      "elf_starts": 370.72566699498566,
+      "action": 4.300207998312544
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "ee4da83cf87384fc9d120e428b4d44acbe3788a21aea388be43fd4bca39cc16c",
+    "result": {
+      "score": 24,
+      "delivered": 24,
+      "destroyed": 40,
+      "ticks": 905,
+      "n_gifts": 64,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 2,
+    "counts": {
+      "observations": 905,
+      "echoed_action_ticks": 905
+    },
+    "max_response_ms": {
+      "ready": 520.7605410032556,
+      "goblin_setup": 443.9817089951248,
+      "action": 5.9480420022737235
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "1cae8580c257628be44ce5253b88e05aa0eaa36302cdd352c3c349df2b5a0f9b",
+    "result": {
+      "score": 24,
+      "delivered": 24,
+      "destroyed": 40,
+      "ticks": 905,
+      "n_gifts": 64,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 3,
+    "counts": {
+      "observations": 205,
+      "echoed_action_ticks": 205
+    },
+    "max_response_ms": {
+      "ready": 237.46995799592696,
+      "loadout": 2.537500004109461,
+      "slow_tiles": 0.12279099610168487,
+      "elf_starts": 84.06333300081315,
+      "action": 9.939540999766905
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "9f923fb4278fc7f98708c431c2d568fcdfbd3b6224cb05d962199b28db223333",
+    "result": {
+      "score": 64,
+      "delivered": 64,
+      "destroyed": 25,
+      "ticks": 205,
+      "n_gifts": 89,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 3,
+    "counts": {
+      "observations": 205,
+      "echoed_action_ticks": 205
+    },
+    "max_response_ms": {
+      "ready": 220.50400000443915,
+      "goblin_setup": 102.92608300369466,
+      "action": 3.3135839985334314
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "d463cc8658eb1e87db98a8a02de49aa67187d312aca40137384b64fa0495c8d2",
+    "result": {
+      "score": 64,
+      "delivered": 64,
+      "destroyed": 25,
+      "ticks": 205,
+      "n_gifts": 89,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 3,
+    "counts": {
+      "observations": 155,
+      "echoed_action_ticks": 155
+    },
+    "max_response_ms": {
+      "ready": 212.3272500029998,
+      "loadout": 1.1296670054434799,
+      "slow_tiles": 0.10295800166204572,
+      "elf_starts": 65.92350000573788,
+      "action": 3.3184580024681054
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "faf613ac3b61b8f6c0f178927b20cc2652299235e18bf3190db9ce377feb89da",
+    "result": {
+      "score": 46,
+      "delivered": 46,
+      "destroyed": 43,
+      "ticks": 155,
+      "n_gifts": 89,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 3,
+    "counts": {
+      "observations": 155,
+      "echoed_action_ticks": 155
+    },
+    "max_response_ms": {
+      "ready": 217.25591699942015,
+      "goblin_setup": 93.89912500046194,
+      "action": 4.286709001462441
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "edb4ff5ff53a1782505df69caab3d9929990c203958fa789cfccdeb4198dc03a",
+    "result": {
+      "score": 46,
+      "delivered": 46,
+      "destroyed": 43,
+      "ticks": 155,
+      "n_gifts": 89,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 4,
+    "counts": {
+      "observations": 405,
+      "echoed_action_ticks": 405
+    },
+    "max_response_ms": {
+      "ready": 333.75083400460426,
+      "loadout": 4.28345799446106,
+      "slow_tiles": 0.10379200102761388,
+      "elf_starts": 192.95012499787845,
+      "action": 11.906542000360787
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "b3a862869900e9b27fcdb2f907c893a8444cc1cfd91057059d2019470d581b1c",
+    "result": {
+      "score": 74,
+      "delivered": 74,
+      "destroyed": 61,
+      "ticks": 405,
+      "n_gifts": 135,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 4,
+    "counts": {
+      "observations": 405,
+      "echoed_action_ticks": 405
+    },
+    "max_response_ms": {
+      "ready": 293.46808300033445,
+      "goblin_setup": 262.4671660014428,
+      "action": 10.811207997903693
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "e0b4fae2c9bd199b8c10169e2f80519042517eb00a52f316761d49d84736e8ea",
+    "result": {
+      "score": 74,
+      "delivered": 74,
+      "destroyed": 61,
+      "ticks": 405,
+      "n_gifts": 135,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 4,
+    "counts": {
+      "observations": 537,
+      "echoed_action_ticks": 537
+    },
+    "max_response_ms": {
+      "ready": 289.66420800134074,
+      "loadout": 2.3517500012530945,
+      "slow_tiles": 0.41229199996450916,
+      "elf_starts": 149.7389580035815,
+      "action": 9.255334000044968
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "7cd117be41da371fdd2dab01e6c4f33596b0892b74fdf11bba013a111c7019ee",
+    "result": {
+      "score": 70,
+      "delivered": 70,
+      "destroyed": 65,
+      "ticks": 537,
+      "n_gifts": 135,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 4,
+    "counts": {
+      "observations": 537,
+      "echoed_action_ticks": 537
+    },
+    "max_response_ms": {
+      "ready": 307.1774159980123,
+      "goblin_setup": 207.9872920003254,
+      "action": 10.49083299585618
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "a672a30fde036653e477b8e35f65298f5a695e53ecaf957710ee6feeab07a55a",
+    "result": {
+      "score": 70,
+      "delivered": 70,
+      "destroyed": 65,
+      "ticks": 537,
+      "n_gifts": 135,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 5,
+    "counts": {
+      "observations": 330,
+      "echoed_action_ticks": 330
+    },
+    "max_response_ms": {
+      "ready": 225.96820799662964,
+      "loadout": 2.4474579986417666,
+      "slow_tiles": 0.19095800234936178,
+      "elf_starts": 66.71374999859836,
+      "action": 9.087625003303401
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "03ee5ec35becbe5ca86c6e31acaf5a533d992b1134c47362eb2611bab6ffca4a",
+    "result": {
+      "score": 67,
+      "delivered": 67,
+      "destroyed": 22,
+      "ticks": 330,
+      "n_gifts": 89,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 5,
+    "counts": {
+      "observations": 330,
+      "echoed_action_ticks": 330
+    },
+    "max_response_ms": {
+      "ready": 224.29533399554202,
+      "goblin_setup": 66.13433299935423,
+      "action": 3.756708996661473
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "1758e21433e0210300ddebae94343c36bba3722b0f7b5355e9ac39e951cae057",
+    "result": {
+      "score": 67,
+      "delivered": 67,
+      "destroyed": 22,
+      "ticks": 330,
+      "n_gifts": 89,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 5,
+    "counts": {
+      "observations": 297,
+      "echoed_action_ticks": 297
+    },
+    "max_response_ms": {
+      "ready": 184.13604099623626,
+      "loadout": 1.5750000020489097,
+      "slow_tiles": 0.19679099932545796,
+      "elf_starts": 38.191749998077285,
+      "action": 3.6253340003895573
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "c4432d74dc2fb83f409473ae61768418f4e76fb1d6742cc7a30aee1581002784",
+    "result": {
+      "score": 46,
+      "delivered": 46,
+      "destroyed": 43,
+      "ticks": 297,
+      "n_gifts": 89,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 5,
+    "counts": {
+      "observations": 297,
+      "echoed_action_ticks": 297
+    },
+    "max_response_ms": {
+      "ready": 193.75112499983516,
+      "goblin_setup": 45.504000001528766,
+      "action": 5.128459000843577
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "1a17ef9831d64afff2cf161137ca8186ca4cc5eba498af192ccdef869a550cea",
+    "result": {
+      "score": 46,
+      "delivered": 46,
+      "destroyed": 43,
+      "ticks": 297,
+      "n_gifts": 89,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 6,
+    "counts": {
+      "observations": 268,
+      "echoed_action_ticks": 268
+    },
+    "max_response_ms": {
+      "ready": 183.4905420037103,
+      "loadout": 3.317832997709047,
+      "slow_tiles": 0.12774999777320772,
+      "elf_starts": 39.40616700128885,
+      "action": 6.719833996612579
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "1a161992a27063f45ec621014de975ad6ca64c0c7aeef2237177f71114df0bab",
+    "result": {
+      "score": 89,
+      "delivered": 89,
+      "destroyed": 31,
+      "ticks": 268,
+      "n_gifts": 120,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 6,
+    "counts": {
+      "observations": 268,
+      "echoed_action_ticks": 268
+    },
+    "max_response_ms": {
+      "ready": 165.48487499676412,
+      "goblin_setup": 45.17095799383242,
+      "action": 3.4765419986797497
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "9e17231206a615aba79050b6f18febbaabc526c80a1be8a8aed8c50ef7f3edff",
+    "result": {
+      "score": 89,
+      "delivered": 89,
+      "destroyed": 31,
+      "ticks": 268,
+      "n_gifts": 120,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 6,
+    "counts": {
+      "observations": 208,
+      "echoed_action_ticks": 208
+    },
+    "max_response_ms": {
+      "ready": 161.8992090006941,
+      "loadout": 2.140457996574696,
+      "slow_tiles": 0.16599999798927456,
+      "elf_starts": 34.4624589997693,
+      "action": 3.1831250016693957
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "c27542e0d01eaca68d790ac022ab000ee7548fec4cb1211f0b3519345a181b3f",
+    "result": {
+      "score": 69,
+      "delivered": 69,
+      "destroyed": 51,
+      "ticks": 208,
+      "n_gifts": 120,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 6,
+    "counts": {
+      "observations": 208,
+      "echoed_action_ticks": 208
+    },
+    "max_response_ms": {
+      "ready": 178.54850000003353,
+      "goblin_setup": 36.93741700408282,
+      "action": 4.008167001302354
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "5c68b99e6e0c1bdfcd687a20c25ab46386d7002afb6642738cc5c17401667b2d",
+    "result": {
+      "score": 69,
+      "delivered": 69,
+      "destroyed": 51,
+      "ticks": 208,
+      "n_gifts": 120,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 7,
+    "counts": {
+      "observations": 872,
+      "echoed_action_ticks": 872
+    },
+    "max_response_ms": {
+      "ready": 400.4312909964938,
+      "loadout": 17.64687499962747,
+      "slow_tiles": 0.15020799764897674,
+      "elf_starts": 271.7637090026983,
+      "action": 22.955541993724182
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "054078b224343c6893dab8e3e493ef04ca176ff07104bc555dd0439878c9396c",
+    "result": {
+      "score": 152,
+      "delivered": 152,
+      "destroyed": 120,
+      "ticks": 872,
+      "n_gifts": 272,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 7,
+    "counts": {
+      "observations": 872,
+      "echoed_action_ticks": 872
+    },
+    "max_response_ms": {
+      "ready": 378.047082995181,
+      "goblin_setup": 497.20629199873656,
+      "action": 5.732416997489054
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "2247042d8a2db8d7d023187edfd371d46a00c3b6be774b67ccbbb9e18c7a8ef3",
+    "result": {
+      "score": 152,
+      "delivered": 152,
+      "destroyed": 120,
+      "ticks": 872,
+      "n_gifts": 272,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 7,
+    "counts": {
+      "observations": 466,
+      "echoed_action_ticks": 466
+    },
+    "max_response_ms": {
+      "ready": 429.94341600569896,
+      "loadout": 6.497667003714014,
+      "slow_tiles": 0.20845799735980108,
+      "elf_starts": 238.1317500039586,
+      "action": 14.831417000095826
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "40cf2405aab8f69009a5496a5d3f4b1262a851a993d63a459320fccff3fc0926",
+    "result": {
+      "score": 99,
+      "delivered": 99,
+      "destroyed": 173,
+      "ticks": 466,
+      "n_gifts": 272,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 7,
+    "counts": {
+      "observations": 466,
+      "echoed_action_ticks": 466
+    },
+    "max_response_ms": {
+      "ready": 436.2307090050308,
+      "goblin_setup": 308.0623329951777,
+      "action": 12.519874995632563
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "ebfea83da67e311fd7c2e1bf9a9b80e8420cda7349af1e47b55e82a45577be6b",
+    "result": {
+      "score": 99,
+      "delivered": 99,
+      "destroyed": 173,
+      "ticks": 466,
+      "n_gifts": 272,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 8,
+    "counts": {
+      "observations": 696,
+      "echoed_action_ticks": 696
+    },
+    "max_response_ms": {
+      "ready": 287.96637499908684,
+      "loadout": 6.17312499525724,
+      "slow_tiles": 0.19637499644886702,
+      "elf_starts": 150.97258299647365,
+      "action": 14.991459000157192
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "7f3fd5ad33c3d35487330c90d1f4e6551f82e94741c7e3f1468a1dd7f87348a2",
+    "result": {
+      "score": 156,
+      "delivered": 156,
+      "destroyed": 31,
+      "ticks": 696,
+      "n_gifts": 187,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 8,
+    "counts": {
+      "observations": 696,
+      "echoed_action_ticks": 696
+    },
+    "max_response_ms": {
+      "ready": 268.29695900232764,
+      "goblin_setup": 222.09291699982714,
+      "action": 9.820708000916056
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "2ed461f6fb9ae07049206477e37d34679d4e660d5fe39731803314511637483c",
+    "result": {
+      "score": 156,
+      "delivered": 156,
+      "destroyed": 31,
+      "ticks": 696,
+      "n_gifts": 187,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 8,
+    "counts": {
+      "observations": 436,
+      "echoed_action_ticks": 436
+    },
+    "max_response_ms": {
+      "ready": 269.6474580006907,
+      "loadout": 2.5754160014912486,
+      "slow_tiles": 0.12587499804794788,
+      "elf_starts": 114.38383300264832,
+      "action": 5.133166996529326
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "de985732f4c74f36d29697e4db335d9282539b289f0e67be975751e87d60c911",
+    "result": {
+      "score": 98,
+      "delivered": 98,
+      "destroyed": 89,
+      "ticks": 436,
+      "n_gifts": 187,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 8,
+    "counts": {
+      "observations": 436,
+      "echoed_action_ticks": 436
+    },
+    "max_response_ms": {
+      "ready": 288.479874994664,
+      "goblin_setup": 138.0594160000328,
+      "action": 8.316291001392528
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "fcba9e7c79120461b0a956ce4afbee83f84523dbbfd2f1a93c6e125fb7808639",
+    "result": {
+      "score": 98,
+      "delivered": 98,
+      "destroyed": 89,
+      "ticks": 436,
+      "n_gifts": 187,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 9,
+    "counts": {
+      "observations": 322,
+      "echoed_action_ticks": 322
+    },
+    "max_response_ms": {
+      "ready": 395.5203750010696,
+      "loadout": 8.122291998006403,
+      "slow_tiles": 0.1615410001249984,
+      "elf_starts": 204.3870830020751,
+      "action": 29.268250000313856
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "04407d926e27217e5d069da6fc66068d812ed76673031a0c5851b64ad62ce35f",
+    "result": {
+      "score": 167,
+      "delivered": 167,
+      "destroyed": 63,
+      "ticks": 322,
+      "n_gifts": 230,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 9,
+    "counts": {
+      "observations": 322,
+      "echoed_action_ticks": 322
+    },
+    "max_response_ms": {
+      "ready": 319.9736250026035,
+      "goblin_setup": 297.357124996779,
+      "action": 8.312917001603637
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "3ce0ff4872112c22d1cee48018e58d0f12e162d08f9391620317ae79b077f202",
+    "result": {
+      "score": 167,
+      "delivered": 167,
+      "destroyed": 63,
+      "ticks": 322,
+      "n_gifts": 230,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 9,
+    "counts": {
+      "observations": 337,
+      "echoed_action_ticks": 337
+    },
+    "max_response_ms": {
+      "ready": 304.5409580008709,
+      "loadout": 3.6779169968212955,
+      "slow_tiles": 0.14445799752138555,
+      "elf_starts": 165.56987499643583,
+      "action": 15.68862499698298
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "9bfae652666ae81fb5a3aba0c4c051e56456bdcd715bcf217a57214fb9bb71d3",
+    "result": {
+      "score": 130,
+      "delivered": 130,
+      "destroyed": 100,
+      "ticks": 337,
+      "n_gifts": 230,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 9,
+    "counts": {
+      "observations": 337,
+      "echoed_action_ticks": 337
+    },
+    "max_response_ms": {
+      "ready": 330.05212500575,
+      "goblin_setup": 215.83129200007534,
+      "action": 7.745625000097789
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "6bf77a5ae7a48096326b88341b7361cbbb7e7e8ce9f32731de00c40a71b7ae96",
+    "result": {
+      "score": 130,
+      "delivered": 130,
+      "destroyed": 100,
+      "ticks": 337,
+      "n_gifts": 230,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 10,
+    "counts": {
+      "observations": 832,
+      "echoed_action_ticks": 832
+    },
+    "max_response_ms": {
+      "ready": 198.2590839979821,
+      "loadout": 8.321958004671615,
+      "slow_tiles": 0.14879200170980766,
+      "elf_starts": 54.107709001982585,
+      "action": 10.449749999679625
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "85535ce03d4c1c7102bccb5bf86ccbb7b69baf7fb352d59b305d903f539c92ae",
+    "result": {
+      "score": 154,
+      "delivered": 154,
+      "destroyed": 86,
+      "ticks": 832,
+      "n_gifts": 240,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 10,
+    "counts": {
+      "observations": 832,
+      "echoed_action_ticks": 832
+    },
+    "max_response_ms": {
+      "ready": 184.53445899649523,
+      "goblin_setup": 84.89441600249847,
+      "action": 4.139249998843297
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "cdfa701a0828adb8b526638a3bb831f22a7ff90f83101b39d43e4d0f2b70faab",
+    "result": {
+      "score": 154,
+      "delivered": 154,
+      "destroyed": 86,
+      "ticks": 832,
+      "n_gifts": 240,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 10,
+    "counts": {
+      "observations": 369,
+      "echoed_action_ticks": 369
+    },
+    "max_response_ms": {
+      "ready": 182.9819580016192,
+      "loadout": 8.21337500383379,
+      "slow_tiles": 0.6637500046053901,
+      "elf_starts": 101.840582996374,
+      "action": 24.024665995966643
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "180c28d1ea5e9aeca76742d1e89a3ff3324d608e0cc9653fb9df697cc983a24d",
+    "result": {
+      "score": 133,
+      "delivered": 133,
+      "destroyed": 107,
+      "ticks": 369,
+      "n_gifts": 240,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 10,
+    "counts": {
+      "observations": 369,
+      "echoed_action_ticks": 369
+    },
+    "max_response_ms": {
+      "ready": 511.9115419947775,
+      "goblin_setup": 158.8967080024304,
+      "action": 27.095500001451
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "83d246042bd3aa19cc511a2e31ae9d1dd41d47fd678a0ffcd97133ff099192b9",
+    "result": {
+      "score": 133,
+      "delivered": 133,
+      "destroyed": 107,
+      "ticks": 369,
+      "n_gifts": 240,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "elf",
+    "seed": 11,
+    "counts": {
+      "observations": 1261,
+      "echoed_action_ticks": 1261
+    },
+    "max_response_ms": {
+      "ready": 307.73233299987623,
+      "loadout": 8.329832999152131,
+      "slow_tiles": 0.17337500321445987,
+      "elf_starts": 205.402542000229,
+      "action": 14.742375002242625
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "e343e90ae0add6af2fbd071e9da21c76234e58abe2c909052544e982c41f2627",
+    "result": {
+      "score": 141,
+      "delivered": 141,
+      "destroyed": 89,
+      "ticks": 1261,
+      "n_gifts": 230,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "goblin",
+    "seed": 11,
+    "counts": {
+      "observations": 1261,
+      "echoed_action_ticks": 1261
+    },
+    "max_response_ms": {
+      "ready": 306.60358400200494,
+      "goblin_setup": 376.31266599782975,
+      "action": 6.938166996405926
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "7ca09efe74735ed9ae42779d88d8d12fef6d251209a89b0a8c214868d61736b5",
+    "result": {
+      "score": 141,
+      "delivered": 141,
+      "destroyed": 89,
+      "ticks": 1261,
+      "n_gifts": 230,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v2/bot.ts",
+    "side": "elf",
+    "seed": 11,
+    "counts": {
+      "observations": 1156,
+      "echoed_action_ticks": 1156
+    },
+    "max_response_ms": {
+      "ready": 309.6941250041709,
+      "loadout": 4.27375000435859,
+      "slow_tiles": 0.14837500202702358,
+      "elf_starts": 163.50462500122376,
+      "action": 11.239666993787978
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "eb528bd7e439423479c93557b5a52cd080379d35a97783ef1b2bfdf1f825a320",
+    "result": {
+      "score": 105,
+      "delivered": 105,
+      "destroyed": 125,
+      "ticks": 1156,
+      "n_gifts": 230,
+      "forfeit": null
+    }
+  },
+  {
+    "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/bot.ts",
+    "side": "goblin",
+    "seed": 11,
+    "counts": {
+      "observations": 1156,
+      "echoed_action_ticks": 1156
+    },
+    "max_response_ms": {
+      "ready": 308.0499999996391,
+      "goblin_setup": 177.55683299765224,
+      "action": 11.604084000282455
+    },
+    "forfeit": null,
+    "stderr_tail": [],
+    "slow_actions": [],
+    "action_sha256": "9ea6b29d68aff0878e5c0ee8a6376d6904b7da5e6f4c8173468d20be2872c2fc",
+    "result": {
+      "score": 105,
+      "delivered": 105,
+      "destroyed": 125,
+      "ticks": 1156,
+      "n_gifts": 230,
+      "forfeit": null
+    }
+  }
+]

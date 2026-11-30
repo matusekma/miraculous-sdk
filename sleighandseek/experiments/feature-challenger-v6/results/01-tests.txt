@@ -1,0 +1,302 @@
+
+> test
+> node --test test/*.test.ts
+
+✔ ALT is admissible and consistent on all weighted fixture edges (6.511833ms)
+✔ A* equals Dijkstra for every pair including snow and removed roads (1.433542ms)
+✔ A* nonnegative snapshot penalties preserve optimality against independent Floyd oracle (0.880208ms)
+✔ ALT prunes dead-end branches without changing weighted shortest path (3.869958ms)
+✔ bounded A* marks truncation and rejects invalid penalties (0.437708ms)
+✔ A* respects first-hop legality and unreachable targets (0.162042ms)
+✔ deterministic rectangular assignment reaches global minimum (2.013125ms)
+✔ detour roadblocks keep connected map and never exceed quota (1.212083ms)
+✔ insertion draft is deterministic and partitions gifts exactly (0.491042ms)
+✔ complete features compile exactly to checked-in imported TypeScript (3.700458ms)
+✔ compiler rejects header (0.1555ms)
+✔ compiler rejects side (0.060875ms)
+✔ compiler rejects phase (0.072959ms)
+✔ compiler rejects prototype phase (0.056ms)
+✔ compiler rejects policy (0.1015ms)
+✔ compiler rejects parameter (0.257292ms)
+✔ compiler rejects missing parameter (0.217209ms)
+✔ compiler rejects duplicate parameter (0.12775ms)
+✔ compiler rejects negative (0.375584ms)
+✔ compiler rejects infinite (0.179917ms)
+✔ compiler rejects NaN (0.104292ms)
+✔ compiler rejects exponent (0.065125ms)
+✔ compiler rejects leading zero (0.238333ms)
+✔ compiler rejects out of range (0.149958ms)
+✔ compiler rejects fractional integer (0.314959ms)
+✔ compiler rejects missing scenario (0.280125ms)
+✔ compiler rejects duplicate scenario (0.241875ms)
+✔ compiler rejects duplicate phase (0.177792ms)
+✔ compiler rejects reordered steps (0.091917ms)
+✔ compiler rejects comment (0.177666ms)
+✔ compiler rejects tag (0.129584ms)
+✔ compiler rejects code (0.062417ms)
+✔ compiler rejects outline (0.034ms)
+✔ compiler rejects missing Then (0.200625ms)
+✔ bad Goblin input prevents complete compilation (0.171292ms)
+✔ V6 retains the V5 graph draft and assignment primitives (113.73975ms)
+✔ both evolved controllers are selected through generated configuration (0.109708ms)
+✔ empty inference requires consecutive observations and an active failed catch (1.299416ms)
+✔ arrival-departure overlap and one-tick swap are failed catch witnesses (0.260458ms)
+✔ unrelated occupied nodes and mid-road endpoints are not catch witnesses (0.110041ms)
+✔ proven empty elves stay excluded from forecasts and immediate pursuit (0.70125ms)
+✔ compiled public-assignment selection retains the baseline inference behavior (0.149917ms)
+✔ compiled empty inference cap preserves baseline forecasts in larger teams (0.642375ms)
+✔ numeric feature cap changes live inference at the boundary and zero disables it (0.167875ms)
+✔ remaining cargo receives all distributed assignment slots after decoy exclusion (0.226334ms)
+✔ weighted public forecasts include committed transit time and blocked Elf detours (0.162875ms)
+✔ empty-team fallback still leaves at the dwell limit and ignores busy hunters (0.135459ms)
+✔ elf JSONL smoke echoes every tick and exits cleanly (205.898458ms)
+✔ goblin JSONL smoke echoes every tick and exits cleanly (196.512084ms)
+✔ move ordering follows obs.my, transit is inert, dwell limit is respected (5.659875ms)
+✔ Goblin never accesses private cargo destinations ownership or gift fields (0.424375ms)
+✔ Elf switches for cargo, threats, heavy cargo, slow roads, detours, clock, loops and learned pursuit (0.08625ms)
+✔ Goblin switches only on public clock trajectory repetition commitment and shortcuts (0.080667ms)
+✔ opposite-road crossing uses compiled finite loss and ignores busy Goblins (0.158958ms)
+✔ compiled numeric feature changes alter live mode decisions (0.056458ms)
+✔ Goblin construction ignores even injected destination getters (0.116292ms)
+✔ per-tick route expansions stay within configured deterministic limit (0.247917ms)
+✔ runtime imports are contained and never parse feature files or use fs (2.704375ms)
+{"timing":{"init":294.69575,"goblinInit":310.65604200000007,"elfDraft":50.50229200000001,"goblinDraft":462.55266700000004,"maxima":{"elf":137.35808300000008,"goblin":90.19495800000004},"warnings":[{"side":"elf","tick":12,"ms":137.35808300000008},{"side":"goblin","tick":0,"ms":90.19495800000004}],"rss":146696032}}
+✖ 1500-node, 4-Elf, 32-Goblin workload stays below action and setup deadlines (5533.949125ms)
+✔ all-goal search equals separate complete A* for every nonnegative cost pair (1.580208ms)
+✔ all-goal search marks unsettled goals unreachable instead of claiming optimality (0.468083ms)
+✔ all-goal search rejects negative and nonfinite penalty functions (0.199916ms)
+✔ cargo isolation sacrifices the hard outlier ahead of a delivery cluster (0.369959ms)
+✔ compiled loss alters live road crossing economics without treating catches as forbidden (0.248417ms)
+✔ feature-selected search policies dispatch distinct search algorithms (1.714709ms)
+✔ elf compiler validates every numeric boundary and required parameter (7.675542ms)
+✔ goblin compiler validates every numeric boundary and required parameter (4.046542ms)
+✔ strict compiler rejects unimplemented policies rather than selecting a fallback (0.397458ms)
+✔ threat masks count every hunter once including bit 31 (1.281834ms)
+✔ weighted ETA includes current transit destruction and simultaneous departure (1.258625ms)
+✔ unthreatened timed routes reproduce shortest travel and obey legal first hops (0.316708ms)
+✔ an opposite-road hunter is priced even beyond the speculative horizon (0.152208ms)
+✔ bounded timed search never presents an unsettled goal as complete (0.098583ms)
+✔ territory pursuit takes guaranteed crossing and respects busy dwell and unit ordering (0.999583ms)
+✖ runtime has no opponent seed filesystem clock or random strategy selectors (29.824292ms)
+ℹ tests 75
+ℹ suites 0
+ℹ pass 73
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6113.091791
+
+✖ failing tests:
+
+test at test/timing.test.ts:7:1
+✖ 1500-node, 4-Elf, 32-Goblin workload stays below action and setup deadlines (5533.949125ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.max(maxima.elf,maxima.goblin)<100)
+  
+      at TestContext.<anonymous> (file:///Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/test/timing.test.ts:49:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at test/v6.test.ts:58:1
+✖ runtime has no opponent seed filesystem clock or random strategy selectors (29.824292ms)
+  AssertionError [ERR_ASSERTION]: The input was expected to not match the regular expression /process\.(argv|env)|Math\.random|Date\.|performance\.|opus|astra|sol56|sol61|seed|signature|node:fs/i. Input:
+  
+  'import { Graph } from "./graph.ts";\n' +
+    'import { timedRoutes, goblinETA } from "./timed-routing.ts";\n' +
+    'import type { Edge } from "./graph.ts";\n' +
+    'import type { ElfMode, StrategyConfig } from "./policy.ts";\n' +
+    'import type { Goblin, Observation, Position, Unit } from "./types.ts";\n' +
+    '\n' +
+    'export const endpoint = (unit: Position): number => unit.node ?? unit.transit!.to;\n' +
+    'export const remaining = (unit: Position): number => unit.transit ? unit.transit.weight - unit.transit.progress : 0;\n' +
+    '\n' +
+    'interface Memory { nodes: number[]; cargo: number; lastProgress: number; target: number; }\n' +
+    'export interface ElfSignals { cargo: number; danger: number; remaining: number; nearest: number; stalled: number; detour: number; slow: number; aggression: number; }\n' +
+    'export function elfMode(signals: ElfSignals, config: StrategyConfig["elf"]["movement"]): ElfMode {\n' +
+    '  if (!signals.cargo) return "decoy";\n' +
+    '  if (signals.remaining <= Math.max(config.endgame, signals.nearest * 1.8)) return "sprint";\n' +
+    '  if (signals.stalled >= config.stalled) return "recover";\n' +
+    '  if (signals.danger <= config.threat + Math.min(4, signals.slow / 3)\n' +
+    '    + (signals.cargo >= config.heavy ? 2 : 0) + signals.aggression * 3\n' +
+    '    || (signals.detour > 1.4 && signals.danger < config.threat * 2)) return "evade";\n' +
+    '  return "cruise";\n' +
+    '}\n' +
+    '\n' +
+    'export class ElfController {\n' +
+    '  graph: Graph;\n' +
+    '  hunter: Graph;\n' +
+    '  destinations: Record<string, number>;\n' +
+    '  config: StrategyConfig["elf"];\n' +
+    '  tMax: number;\n' +
+    '  memory = new Map<number, Memory>();\n' +
+    '  modes = new Map<number, ElfMode>();\n' +
+    '  opponentPrevious = new Map<number, number>();\n' +
+    '  aggression = 0;\n' +
+    '  expansions = 0;\n' +
+    '  truncated = 0;\n' +
+    '  constructor(graph: Graph, hunter: Graph, destinations: Record<string, number>, tMax: number, config: StrategyConfig["elf"]) {\n' +
+    '    this.graph = graph; this.hunter = hunter; this.destinations = destinations; this.tMax = tMax; this.config = config;\n' +
+    '  }\n' +
+    '  arrival(goblin: Goblin, node: number): number {\n' +
+    '    return goblinETA(this.hunter, goblin, node);\n' +
+    '  }\n' +
+    '  crossing(from: number, edge: Edge, goblins: Goblin[]): number {\n' +
+    '    let risk = 0;\n' +
+    '    for (const goblin of goblins) {\n' +
+    '      if (goblin.destroy_timer > 0) continue;\n' +
+    '      if (goblin.node === edge.to) risk += this.config.movement.loss * 0.6;\n' +
+    '      const transit = goblin.transit;\n' +
+    '      if (!transit) continue;\n' +
+    '      if (transit.frm === edge.to && transit.to === from) risk += this.config.movement.loss;\n' +
+    '      if (transit.to === edge.to) {\n' +
+    '        const gap = Math.abs(remaining(goblin) - edge.weight);\n' +
+    '        if (gap <= 1) risk += this.config.movement.loss * 0.6;\n' +
+    '        else if (gap <= 3) risk += 25;\n' +
+    '      }\n' +
+    '      if (transit.to === from && remaining(goblin) <= 1) risk += 30;\n' +
+    '    }\n' +
+    '    return risk;\n' +
+    '  }\n' +
+    '  observe(obs: Observation): void {\n' +
+    '    let approaches = 0, changed = 0;\n' +
+    '    for (const goblin of obs.goblins) {\n' +
+    '      const node = endpoint(goblin), previous = this.opponentPrevious.get(goblin.idx);\n' +
+    '      if (previous !== undefined && previous !== node && !goblin.destroy_timer) {\n' +
+    '        const oldDistance = Math.min(...obs.elves.map(e => this.hunter.distance(previous, endpoint(e))));\n' +
+    '        const newDistance = Math.min(...obs.elves.map(e => this.hunter.distance(node, endpoint(e))));\n' +
+    '        approaches += newDistance < oldDistance ? 1 : 0;\n' +
+    '        changed++;\n' +
+    '      }\n' +
+    '      this.opponentPrevious.set(goblin.idx, node);\n' +
+    '    }\n' +
+    '    if (changed) this.aggression = 0.85 * this.aggression + 0.15 * approaches / changed;\n' +
+    '  }\n' +
+    '  decoy(unit: Unit, obs: Observation, danger: Float64Array): number | null {\n' +
+    '    const loaded = obs.elves.filter(e => e.idx !== unit.idx && (obs.carrying?.[e.idx]?.length ?? 0) > 0);\n' +
+    '    let best = -Infinity, choice: number | null = null;\n' +
+    '    for (const next of unit.legal_targets) {\n' +
+    '      const separation = loaded.length ? Math.min(...loaded.map(e => this.hunter.distance(endpoint(e), next))) : 0;\n' +
+    '      const score = separation - Math.min(30, danger[next]) * 0.3;\n' +
+    '      if (score > best) { best = score; choice = next; }\n' +
+    '    }\n' +
+    '    return choice;\n' +
+    '  }\n' +
+    '  moves(obs: Observation): (number | null)[] {\n' +
+    '    this.observe(obs);\n' +
+    '    this.expansions = 0;\n' +
+    '    const danger = new Float64Array(this.graph.n).fill(Infinity);\n' +
+    '    for (const goblin of obs.goblins) {\n' +
+    '      const distances = this.hunter.distances[endpoint(goblin)];\n' +
+    '      const delay = remaining(goblin) + goblin.destroy_timer;\n' +
+    '      for (let node = 0; node < this.graph.n; node++) danger[node] = Math.min(danger[node], delay + distances[node]);\n' +
+    '    }\n' +
+    '    return obs.my.map(unit => {\n' +
+    '      if (unit.node === null || !unit.legal_targets.length) return null;\n' +
+    '      const from = unit.node, gifts = obs.carrying?.[unit.idx] ?? [];\n' +
+    '      const memory = this.memory.get(unit.idx) ?? { nodes: [], cargo: gifts.length, lastProgress: obs.tick, target: -1 };\n' +
+    '      if (memory.cargo !== gifts.length) { memory.cargo = gifts.length; memory.lastProgress = obs.tick; }\n' +
+    '      if (memory.nodes.at(-1) !== from) {\n' +
+    '        memory.nodes.push(from);\n' +
+    '        if (memory.nodes.length > 10) memory.nodes.shift();\n' +
+    '      }\n' +
+    '      this.memory.set(unit.idx, memory);\n' +
+    '      if (!gifts.length) { this.modes.set(unit.idx, "decoy"); return this.decoy(unit, obs, danger); }\n' +
+    '      const candidates = gifts.map(gift => {\n' +
+    '        const node = this.destinations[gift], distance = this.graph.distance(from, node);\n' +
+    '        let onward = Infinity;\n' +
+    '        for (const other of gifts) if (other !== gift) onward = Math.min(onward, this.graph.distance(node, this.destinations[other]));\n' +
+    '        const rank = distance + (Number.isFinite(onward) ? 0.12 * onward : 0)\n' +
+    '          - (gift === memory.target ? 1.5 : 0);\n' +
+    '        return { gift, node, distance, onward: Number.isFinite(onward) ? onward : 0, rank };\n' +
+    '      }).sort((a, b) => a.rank - b.rank || a.gift - b.gift);\n' +
+    '      const nearest = candidates[0];\n' +
+    '      const slow = Math.min(...unit.legal_targets.map(next => this.graph.weight(from, next)));\n' +
+    '      const mode = elfMode({ cargo: gifts.length, danger: danger[from], remaining: this.tMax - obs.tick,\n' +
+    '        nearest: nearest.distance, stalled: obs.tick - memory.lastProgress,\n' +
+    '        detour: nearest.distance / Math.max(1, this.hunter.distance(from, nearest.node)), slow, aggression: this.aggression }, this.config.movement);\n' +
+    '      this.modes.set(unit.idx, mode);\n' +
+    '      const parameters = this.config[mode as Exclude<ElfMode, "decoy">];\n' +
+    '      const legal = new Set(unit.legal_targets), sourceDistance = this.graph.distances[from];\n' +
+    '      if (this.config.movement.policy === "catch-budget") {\n' +
+    '        const routes = timedRoutes(this.graph, this.hunter, obs.goblins, from, legal,\n' +
+    '          memory.nodes.at(-2) ?? -1, parameters.reversal, this.config.routing, this.config.movement.expansions);\n' +
+    '        this.expansions += routes.expansions;\n' +
+    '        let best = Infinity, choice: number | null = null;\n' +
+    '        for (const candidate of candidates) {\n' +
+    '          if (routes.time[candidate.node] > this.tMax - obs.tick || !Number.isFinite(routes.cost[candidate.node])) continue;\n' +
+    '          let escapes = 0;\n' +
+    '          for (let node = 0; node < this.graph.n && escapes < this.config.routing.escape; node++) {\n' +
+    '            const arrival = routes.time[candidate.node] + this.graph.distance(candidate.node, node);\n' +
+    '            if (obs.goblins.every(g => arrival < this.arrival(g, node))) escapes++;\n' +
+    '          }\n' +
+    '          const score = routes.cost[candidate.node] + (this.config.routing.escape - escapes) * this.config.routing.trap\n' +
+    '            + (mode === "sprint" ? 0 : candidate.onward * 0.12) - (candidate.gift === memory.target ? 1.5 : 0);\n' +
+    '          if (score < best && legal.has(routes.first[candidate.node])) {\n' +
+    '            best = score; choice = routes.first[candidate.node]; memory.target = candidate.gift;\n' +
+    '          }\n' +
+    '        }\n' +
+    '        if (choice !== null) return choice;\n' +
+    '        this.truncated++;\n' +
+    '      }\n' +
+    '      const penalty = (u: number, edge: Edge): number => {\n' +
+    '        const elapsed = sourceDistance[u] + edge.weight;\n' +
+    '        const gap = danger[edge.to] - elapsed;\n' +
+    '        const attenuation = Math.exp(-sourceDistance[u] / parameters.horizon);\n' +
+    '        let cost = parameters.risk * Math.exp(-Math.max(0, gap) / 5) * attenuation;\n' +
+    '        if (u === from) {\n' +
+    '          cost += this.crossing(from, edge, obs.goblins);\n' +
+    '          if (edge.to === memory.nodes.at(-2)) cost += parameters.reversal;\n' +
+    '          if (mode === "recover") cost += memory.nodes.filter(n => n === edge.to).length * 5;\n' +
+    '          const escapes = this.graph.adj[edge.to].filter(next => next.to !== from\n' +
+    '            && danger[next.to] > edge.weight + next.weight + 1).length;\n' +
+    '          if (!escapes && danger[edge.to] <= edge.weight + 3) cost += parameters.risk * 0.75;\n' +
+    '        }\n' +
+    '        return cost;\n' +
+    '      };\n' +
+    '      let choice: number | null = null, best = Infinity, target = nearest.gift;\n' +
+    '      const tree = this.config.movement.policy === "all-goal"\n' +
+    '        ? this.graph.search(from, penalty, legal, this.config.movement.expansions) : undefined;\n' +
+    '      if (tree) this.expansions += tree.order.length;\n' +
+    '      for (const candidate of tree ? candidates : candidates.slice(0, this.config.movement.candidates)) {\n' +
+    '        if (candidate.node === from) return null;\n' +
+    '        if (candidate.distance > this.tMax - obs.tick) continue;\n' +
+    '        const route = tree ? { cost: tree.distance[candidate.node], first: tree.first[candidate.node], expansions: 0,\n' +
+    '          complete: Number.isFinite(tree.distance[candidate.node]) }\n' +
+    '          : this.graph.astar(from, candidate.node, { legal, penalty, limit: this.config.movement.expansions });\n' +
+    '        this.expansions += route.expansions;\n' +
+    '        if (!route.complete) { this.truncated++; continue; }\n' +
+    '        let score = route.cost + (mode === "sprint" ? 0 : candidate.onward * 0.12);\n' +
+    '        if (candidate.gift === memory.target) score *= 0.96;\n' +
+    '        if (score < best && legal.has(route.first)) { best = score; choice = route.first; target = candidate.gift; }\n' +
+    '      }\n' +
+    '      if (choice === null) {\n' +
+    '        for (const edge of this.graph.adj[from]) {\n' +
+    '          if (!legal.has(edge.to)) continue;\n' +
+    '          const score = edge.weight + this.graph.distance(edge.to, nearest.node) + penalty(from, edge);\n' +
+    '          if (score < best) { be'... 115 more characters
+  
+      at TestContext.<anonymous> (file:///Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6/test/v6.test.ts:61:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'import { Graph } from "./graph.ts";\nimport { timedRoutes, goblinETA } from "./timed-routing.ts";\nimport type { Edge } from "./graph.ts";\nimport type { ElfMode, StrategyConfig } from "./policy.ts";\nimport type { Goblin, Observation, Position, Unit } from "./types.ts";\n\nexport const endpoint = (unit: Position): number => unit.node ?? unit.transit!.to;\nexport const remaining = (unit: Position): number => unit.transit ? unit.transit.weight - unit.transit.progress : 0;\n\ninterface Memory { nodes: number[]; cargo: number; lastProgress: number; target: number; }\nexport interface ElfSignals { cargo: number; danger: number; remaining: number; nearest: number; stalled: number; detour: number; slow: number; aggression: number; }\nexport function elfMode(signals: ElfSignals, config: StrategyConfig["elf"]["movement"]): ElfMode {\n  if (!signals.cargo) return "decoy";\n  if (signals.remaining <= Math.max(config.endgame, signals.nearest * 1.8)) return "sprint";\n  if (signals.stalled >= config.stalled) return "recover";\n  if (signals.danger <= config.threat + Math.min(4, signals.slow / 3)\n    + (signals.cargo >= config.heavy ? 2 : 0) + signals.aggression * 3\n    || (signals.detour > 1.4 && signals.danger < config.threat * 2)) return "evade";\n  return "cruise";\n}\n\nexport class ElfController {\n  graph: Graph;\n  hunter: Graph;\n  destinations: Record<string, number>;\n  config: StrategyConfig["elf"];\n  tMax: number;\n  memory = new Map<number, Memory>();\n  modes = new Map<number, ElfMode>();\n  opponentPrevious = new Map<number, number>();\n  aggression = 0;\n  expansions = 0;\n  truncated = 0;\n  constructor(graph: Graph, hunter: Graph, destinations: Record<string, number>, tMax: number, config: StrategyConfig["elf"]) {\n    this.graph = graph; this.hunter = hunter; this.destinations = destinations; this.tMax = tMax; this.config = config;\n  }\n  arrival(goblin: Goblin, node: number): number {\n    return goblinETA(this.hunter, goblin, node);\n  }\n  crossing(from: number, edge: Edge, goblins: Goblin[]): number {\n    let risk = 0;\n    for (const goblin of goblins) {\n      if (goblin.destroy_timer > 0) continue;\n      if (goblin.node === edge.to) risk += this.config.movement.loss * 0.6;\n      const transit = goblin.transit;\n      if (!transit) continue;\n      if (transit.frm === edge.to && transit.to === from) risk += this.config.movement.loss;\n      if (transit.to === edge.to) {\n        const gap = Math.abs(remaining(goblin) - edge.weight);\n        if (gap <= 1) risk += this.config.movement.loss * 0.6;\n        else if (gap <= 3) risk += 25;\n      }\n      if (transit.to === from && remaining(goblin) <= 1) risk += 30;\n    }\n    return risk;\n  }\n  observe(obs: Observation): void {\n    let approaches = 0, changed = 0;\n    for (const goblin of obs.goblins) {\n      const node = endpoint(goblin), previous = this.opponentPrevious.get(goblin.idx);\n      if (previous !== undefined && previous !== node && !goblin.destroy_timer) {\n        const oldDistance = Math.min(...obs.elves.map(e => this.hunter.distance(previous, endpoint(e))));\n        const newDistance = Math.min(...obs.elves.map(e => this.hunter.distance(node, endpoint(e))));\n        approaches += newDistance < oldDistance ? 1 : 0;\n        changed++;\n      }\n      this.opponentPrevious.set(goblin.idx, node);\n    }\n    if (changed) this.aggression = 0.85 * this.aggression + 0.15 * approaches / changed;\n  }\n  decoy(unit: Unit, obs: Observation, danger: Float64Array): number | null {\n    const loaded = obs.elves.filter(e => e.idx !== unit.idx && (obs.carrying?.[e.idx]?.length ?? 0) > 0);\n    let best = -Infinity, choice: number | null = null;\n    for (const next of unit.legal_targets) {\n      const separation = loaded.length ? Math.min(...loaded.map(e => this.hunter.distance(endpoint(e), next))) : 0;\n      const score = separation - Math.min(30, danger[next]) * 0.3;\n      if (score > best) { best = score; choice = next; }\n    }\n    return choice;\n  }\n  moves(obs: Observation): (number | null)[] {\n    this.observe(obs);\n    this.expansions = 0;\n    const danger = new Float64Array(this.graph.n).fill(Infinity);\n    for (const goblin of obs.goblins) {\n      const distances = this.hunter.distances[endpoint(goblin)];\n      const delay = remaining(goblin) + goblin.destroy_timer;\n      for (let node = 0; node < this.graph.n; node++) danger[node] = Math.min(danger[node], delay + distances[node]);\n    }\n    return obs.my.map(unit => {\n      if (unit.node === null || !unit.legal_targets.length) return null;\n      const from = unit.node, gifts = obs.carrying?.[unit.idx] ?? [];\n      const memory = this.memory.get(unit.idx) ?? { nodes: [], cargo: gifts.length, lastProgress: obs.tick, target: -1 };\n      if (memory.cargo !== gifts.length) { memory.cargo = gifts.length; memory.lastProgress = obs.tick; }\n      if (memory.nodes.at(-1) !== from) {\n        memory.nodes.push(from);\n        if (memory.nodes.length > 10) memory.nodes.shift();\n      }\n      this.memory.set(unit.idx, memory);\n      if (!gifts.length) { this.modes.set(unit.idx, "decoy"); return this.decoy(unit, obs, danger); }\n      const candidates = gifts.map(gift => {\n        const node = this.destinations[gift], distance = this.graph.distance(from, node);\n        let onward = Infinity;\n        for (const other of gifts) if (other !== gift) onward = Math.min(onward, this.graph.distance(node, this.destinations[other]));\n        const rank = distance + (Number.isFinite(onward) ? 0.12 * onward : 0)\n          - (gift === memory.target ? 1.5 : 0);\n        return { gift, node, distance, onward: Number.isFinite(onward) ? onward : 0, rank };\n      }).sort((a, b) => a.rank - b.rank || a.gift - b.gift);\n      const nearest = candidates[0];\n      const slow = Math.min(...unit.legal_targets.map(next => this.graph.weight(from, next)));\n      const mode = elfMode({ cargo: gifts.length, danger: danger[from], remaining: this.tMax - obs.tick,\n        nearest: nearest.distance, stalled: obs.tick - memory.lastProgress,\n        detour: nearest.distance / Math.max(1, this.hunter.distance(from, nearest.node)), slow, aggression: this.aggression }, this.config.movement);\n      this.modes.set(unit.idx, mode);\n      const parameters = this.config[mode as Exclude<ElfMode, "decoy">];\n      const legal = new Set(unit.legal_targets), sourceDistance = this.graph.distances[from];\n      if (this.config.movement.policy === "catch-budget") {\n        const routes = timedRoutes(this.graph, this.hunter, obs.goblins, from, legal,\n          memory.nodes.at(-2) ?? -1, parameters.reversal, this.config.routing, this.config.movement.expansions);\n        this.expansions += routes.expansions;\n        let best = Infinity, choice: number | null = null;\n        for (const candidate of candidates) {\n          if (routes.time[candidate.node] > this.tMax - obs.tick || !Number.isFinite(routes.cost[candidate.node])) continue;\n          let escapes = 0;\n          for (let node = 0; node < this.graph.n && escapes < this.config.routing.escape; node++) {\n            const arrival = routes.time[candidate.node] + this.graph.distance(candidate.node, node);\n            if (obs.goblins.every(g => arrival < this.arrival(g, node))) escapes++;\n          }\n          const score = routes.cost[candidate.node] + (this.config.routing.escape - escapes) * this.config.routing.trap\n            + (mode === "sprint" ? 0 : candidate.onward * 0.12) - (candidate.gift === memory.target ? 1.5 : 0);\n          if (score < best && legal.has(routes.first[candidate.node])) {\n            best = score; choice = routes.first[candidate.node]; memory.target = candidate.gift;\n          }\n        }\n        if (choice !== null) return choice;\n        this.truncated++;\n      }\n      const penalty = (u: number, edge: Edge): number => {\n        const elapsed = sourceDistance[u] + edge.weight;\n        const gap = danger[edge.to] - elapsed;\n        const attenuation = Math.exp(-sourceDistance[u] / parameters.horizon);\n        let cost = parameters.risk * Math.exp(-Math.max(0, gap) / 5) * attenuation;\n        if (u === from) {\n          cost += this.crossing(from, edge, obs.goblins);\n          if (edge.to === memory.nodes.at(-2)) cost += parameters.reversal;\n          if (mode === "recover") cost += memory.nodes.filter(n => n === edge.to).length * 5;\n          const escapes = this.graph.adj[edge.to].filter(next => next.to !== from\n            && danger[next.to] > edge.weight + next.weight + 1).length;\n          if (!escapes && danger[edge.to] <= edge.weight + 3) cost += parameters.risk * 0.75;\n        }\n        return cost;\n      };\n      let choice: number | null = null, best = Infinity, target = nearest.gift;\n      const tree = this.config.movement.policy === "all-goal"\n        ? this.graph.search(from, penalty, legal, this.config.movement.expansions) : undefined;\n      if (tree) this.expansions += tree.order.length;\n      for (const candidate of tree ? candidates : candidates.slice(0, this.config.movement.candidates)) {\n        if (candidate.node === from) return null;\n        if (candidate.distance > this.tMax - obs.tick) continue;\n        const route = tree ? { cost: tree.distance[candidate.node], first: tree.first[candidate.node], expansions: 0,\n          complete: Number.isFinite(tree.distance[candidate.node]) }\n          : this.graph.astar(from, candidate.node, { legal, penalty, limit: this.config.movement.expansions });\n        this.expansions += route.expansions;\n        if (!route.complete) { this.truncated++; continue; }\n        let score = route.cost + (mode === "sprint" ? 0 : candidate.onward * 0.12);\n        if (candidate.gift === memory.target) score *= 0.96;\n        if (score < best && legal.has(route.first)) { best = score; choice = route.first; target = candidate.gift; }\n      }\n      if (choice === null) {\n        for (const edge of this.graph.adj[from]) {\n          if (!legal.has(edge.to)) continue;\n          const score = edge.weight + this.graph.distance(edge.to, nearest.node) + penalty(from, edge);\n          if (score < best) { be'... 115 more characters,
+    expected: /process\.(argv|env)|Math\.random|Date\.|performance\.|opus|astra|sol56|sol61|seed|signature|node:fs/i,
+    operator: 'doesNotMatch',
+    diff: 'simple'
+  }

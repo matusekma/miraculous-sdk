@@ -1,0 +1,26 @@
+✔ elf JSONL smoke echoes every tick and exits cleanly (235.603291ms)
+✔ goblin JSONL smoke echoes every tick and exits cleanly (186.355042ms)
+✔ move ordering follows obs.my, transit is inert, dwell limit is respected (8.467958ms)
+✔ Goblin never accesses private cargo destinations ownership or gift fields (0.720292ms)
+✔ Elf switches for cargo, threats, heavy cargo, slow roads, detours, clock, loops and learned pursuit (0.129ms)
+✔ Goblin switches only on public clock trajectory repetition commitment and shortcuts (0.06925ms)
+✔ opposite-road crossing uses compiled finite loss and ignores busy Goblins (0.196ms)
+✔ compiled numeric feature changes alter live mode decisions (0.067334ms)
+✔ Goblin construction ignores even injected destination getters (0.159083ms)
+✔ per-tick route expansions stay within configured deterministic limit (0.241667ms)
+✔ runtime imports are contained and never parse feature files or use fs (2.933791ms)
+✔ threat masks count every hunter once including bit 31 (0.525458ms)
+✔ weighted ETA includes current transit destruction and simultaneous departure (0.728709ms)
+✔ unthreatened timed routes reproduce shortest travel and obey legal first hops (0.946167ms)
+✔ an opposite-road hunter is priced even beyond the speculative horizon (0.36625ms)
+✔ bounded timed search never presents an unsettled goal as complete (0.114917ms)
+✔ territory pursuit takes guaranteed crossing and respects busy dwell and unit ordering (1.991459ms)
+✔ runtime has no opponent seed filesystem clock or random strategy selectors (1.199875ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 713.246375
