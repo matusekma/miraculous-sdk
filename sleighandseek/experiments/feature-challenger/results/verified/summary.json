@@ -1,0 +1,131 @@
+{
+  "games": [
+    {
+      "seed": 0,
+      "challenger": 26,
+      "astra": 31,
+      "gifts": 46,
+      "margin": -5
+    },
+    {
+      "seed": 1,
+      "challenger": 48,
+      "astra": 42,
+      "gifts": 92,
+      "margin": 6
+    },
+    {
+      "seed": 2,
+      "challenger": 38,
+      "astra": 42,
+      "gifts": 64,
+      "margin": -4
+    },
+    {
+      "seed": 3,
+      "challenger": 58,
+      "astra": 54,
+      "gifts": 89,
+      "margin": 4
+    },
+    {
+      "seed": 4,
+      "challenger": 79,
+      "astra": 73,
+      "gifts": 135,
+      "margin": 6
+    },
+    {
+      "seed": 5,
+      "challenger": 62,
+      "astra": 50,
+      "gifts": 89,
+      "margin": 12
+    },
+    {
+      "seed": 6,
+      "challenger": 86,
+      "astra": 83,
+      "gifts": 120,
+      "margin": 3
+    },
+    {
+      "seed": 7,
+      "challenger": 127,
+      "astra": 148,
+      "gifts": 272,
+      "margin": -21
+    },
+    {
+      "seed": 8,
+      "challenger": 140,
+      "astra": 117,
+      "gifts": 187,
+      "margin": 23
+    },
+    {
+      "seed": 9,
+      "challenger": 171,
+      "astra": 160,
+      "gifts": 230,
+      "margin": 11
+    },
+    {
+      "seed": 10,
+      "challenger": 154,
+      "astra": 144,
+      "gifts": 240,
+      "margin": 10
+    },
+    {
+      "seed": 11,
+      "challenger": 124,
+      "astra": 101,
+      "gifts": 230,
+      "margin": 23
+    }
+  ],
+  "wins": 9,
+  "draws": 0,
+  "losses": 3,
+  "challenger_deliveries": 1113,
+  "astra_deliveries": 1045,
+  "total_gifts": 1794,
+  "average_normalized_margin": 0.031543582345868335,
+  "exact_average_normalized_margin": "52161997/1653648480",
+  "protocol": {
+    "challenger": {
+      "counts": {
+        "observations": 16651,
+        "echoed_action_ticks": 16651
+      },
+      "max_response_ms": {
+        "ready": 462.21629100182327,
+        "loadout": 9.964791999664158,
+        "slow_tiles": 0.3185419991496019,
+        "elf_starts": 311.151667003287,
+        "action": 15.133749999222346,
+        "goblin_setup": 673.9800840005046
+      },
+      "stderr": [],
+      "forfeits": []
+    },
+    "astra": {
+      "counts": {
+        "observations": 16651,
+        "echoed_action_ticks": 16651
+      },
+      "max_response_ms": {
+        "ready": 465.72345800086623,
+        "goblin_setup": 40.61245799675817,
+        "action": 5.545916996197775,
+        "loadout": 9.216500002366956,
+        "slow_tiles": 16.31749999796739,
+        "elf_starts": 611.3205840010778
+      },
+      "stderr": [],
+      "forfeits": []
+    }
+  },
+  "determinism": "All 24 halves have identical frame states, moves, and results across two runs."
+}

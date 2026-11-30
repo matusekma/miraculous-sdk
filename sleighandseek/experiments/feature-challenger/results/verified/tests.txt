@@ -1,0 +1,48 @@
+
+> sleigh-seek-feature-challenger@1.0.0 test
+> node tools/generate-features.ts --check && node --test test/*.test.ts
+
+✔ weighted paths count both endpoints' slow tiles and exclude roadblocks (0.974708ms)
+✔ roadblocks preserve connectivity, respect budgets, and leave tree bridges alone (2.968209ms)
+✔ Elf loadout is complete and slow tiles never touch its planned route spine (0.862459ms)
+✔ Elf starts exclude every gift and Goblin start after blocked-road draft (0.538208ms)
+✔ Goblin setup uses only public state and is deterministic (1.270584ms)
+✔ moves stay legal in my-unit order, transit stays inert, and Goblins counter oncoming Elves (1.377ms)
+✔ feature choices change loadout and snow behavior rather than metadata (1.415ms)
+✔ compiled movement policies dispatch distinct Elf and Goblin implementations (1.179333ms)
+✔ Goblin policy ignores accidentally supplied secret destination and ownership fields (0.504833ms)
+✔ temporal Elf routing rejects opposite-road crossing when a safe branch delivers (0.190333ms)
+✔ bot runtime dependency tree excludes feature files and the static compiler (1.285292ms)
+✔ JSONL protocol smoke: elf (178.33425ms)
+✔ JSONL protocol smoke: goblin (154.800625ms)
+✔ features compile deterministically to the imported strategy config (1.633958ms)
+✔ compiler accepts distinct policy choices and boundary parameters (0.086542ms)
+✔ compiler rejects wrong header (0.10725ms)
+✔ compiler rejects wrong side (0.043666ms)
+✔ compiler rejects unknown phase (0.055708ms)
+✔ compiler rejects unknown policy (0.045834ms)
+✔ compiler rejects unknown parameter (0.047291ms)
+✔ compiler rejects duplicate parameter (0.043666ms)
+✔ compiler rejects missing parameter (0.060584ms)
+✔ compiler rejects fractional integer (0.087167ms)
+✔ compiler rejects out of range (0.054375ms)
+✔ compiler rejects negative number (0.043833ms)
+✔ compiler rejects nonfinite number (0.034917ms)
+✔ compiler rejects code injection (0.041458ms)
+✔ compiler rejects unsupported step (0.045917ms)
+✔ compiler rejects out of order (0.026208ms)
+✔ compiler rejects missing phase (0.032541ms)
+✔ compiler rejects duplicate phase (0.051584ms)
+✔ compiler rejects duplicate scenario (0.038625ms)
+✔ compiler rejects trailing garbage (0.032834ms)
+✔ compiler rejects empty feature (0.019667ms)
+✔ compiler rejects unsupported comments (0.0305ms)
+✔ compiler rejects Goblin-specific parameter and policy errors (0.074583ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 504.853792

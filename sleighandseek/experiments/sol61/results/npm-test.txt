@@ -1,0 +1,20 @@
+
+> test
+> node --test tests/smoke.test.ts
+
+✔ heap returns increasing costs, including ties and final element (0.669042ms)
+✔ distances apply slow weights and Elf-only blocks without mutating input (0.575167ms)
+✔ Elf routes to carried destinations, not lost gifts, and empty or in-transit Elves stay (0.29825ms)
+✔ Elf avoids an active Goblin and opposite transit but uses a busy Goblin's route (0.16875ms)
+✔ draft partitions every gift exactly once and starts exclude all gifts and Goblins (0.377958ms)
+✔ Goblin intercepts a visible road, pursues a node, and never camps past dwell limit (0.374875ms)
+✔ Elf JSONL covers the complete handshake and draft and echoes nonconsecutive ticks (160.021209ms)
+✔ Goblin JSONL works with no Elf secrets and cannot depend on injected secrets (281.847666ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 593.513917

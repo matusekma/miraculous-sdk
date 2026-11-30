@@ -1,0 +1,12 @@
+maps (seeds): 0,5,10   (play them again: --seeds 0,5,10)
+
+A = sleighandseek/experiments/astra/bot.ts, B = random (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       771 nodes, seed 0: A as Elf 46/46, B as Elf 0/46 (46 destroyed) -> A wins
+spatial, 2 elves  431 nodes, seed 5: A as Elf 89/89, B as Elf 2/89 (87 destroyed) -> A wins
+walls, 4 elves    624 nodes, seed 10: A as Elf 236/240 (4 destroyed), B as Elf 6/240 (234 destroyed) -> A wins
+
+grid, 1 elf     : A 1 wins, 0 draws, B 0 wins
+spatial, 2 elves: A 1 wins, 0 draws, B 0 wins
+walls, 4 elves  : A 1 wins, 0 draws, B 0 wins
+
+logs in sleighandseek/experiments/astra/validation/retry-replays: open viewer.html and pick one

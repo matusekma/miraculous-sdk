@@ -1,0 +1,28 @@
+maps (seeds): 62,63,64,65,66,67,68,69,70,71,72   (play them again: --seeds 62,63,64,65,66,67,68,69,70,71,72)
+
+A = sleighandseek/experiments/sol61/bot.ts, B = random (each plays Elf once per map; more deliveries as Elf wins)
+spatial, 1 elf   1193 nodes, seed 62: A as Elf 74/74, B as Elf 2/74 (72 destroyed) -> A wins
+grid, 2 elves     467 nodes, seed 63: A as Elf 80/82 (2 destroyed), B as Elf 2/82 (80 destroyed) -> A wins
+walls, 2 elves   1296 nodes, seed 64: A as Elf 163/165 (2 destroyed), B as Elf 0/165 (165 destroyed) -> A wins
+spatial, 2 elves  733 nodes, seed 65: A as Elf 97/102 (5 destroyed), B as Elf 1/102 (101 destroyed) -> A wins
+grid, 3 elves    1278 nodes, seed 66: A as Elf 192/193 (1 destroyed), B as Elf 3/193 (190 destroyed) -> A wins
+walls, 3 elves    708 nodes, seed 67: A as Elf 135/141 (6 destroyed), B as Elf 1/141 (140 destroyed) -> A wins
+spatial, 3 elves 1037 nodes, seed 68: A as Elf 150/153 (3 destroyed), B as Elf 1/153 (152 destroyed) -> A wins
+grid, 4 elves    1117 nodes, seed 69: A as Elf 284/286 (2 destroyed), B as Elf 5/286 (281 destroyed) -> A wins
+walls, 4 elves   1154 nodes, seed 70: A as Elf 299/303 (4 destroyed), B as Elf 0/303 (303 destroyed) -> A wins
+spatial, 4 elves  661 nodes, seed 71: A as Elf 232/241 (9 destroyed), B as Elf 7/241 (234 destroyed) -> A wins
+grid, 1 elf       944 nodes, seed 72: A as Elf 69/72 (3 left when time ran out), B as Elf 2/72 (70 destroyed) -> A wins
+
+grid, 1 elf     : A 1 wins, 0 draws, B 0 wins
+spatial, 1 elf  : A 1 wins, 0 draws, B 0 wins
+grid, 2 elves   : A 1 wins, 0 draws, B 0 wins
+walls, 2 elves  : A 1 wins, 0 draws, B 0 wins
+spatial, 2 elves: A 1 wins, 0 draws, B 0 wins
+grid, 3 elves   : A 1 wins, 0 draws, B 0 wins
+walls, 3 elves  : A 1 wins, 0 draws, B 0 wins
+spatial, 3 elves: A 1 wins, 0 draws, B 0 wins
+grid, 4 elves   : A 1 wins, 0 draws, B 0 wins
+walls, 4 elves  : A 1 wins, 0 draws, B 0 wins
+spatial, 4 elves: A 1 wins, 0 draws, B 0 wins
+
+logs in sleighandseek/experiments/sol61/results/seeds62-72: open viewer.html and pick one

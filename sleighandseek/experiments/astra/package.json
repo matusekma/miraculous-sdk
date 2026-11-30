@@ -1,0 +1,8 @@
+{
+  "name": "sleigh-seek-astra",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node bot.ts", "test": "node --test test/*.test.ts" }
+}

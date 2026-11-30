@@ -1,0 +1,6 @@
+maps (seeds): 61   (play them again: --seeds 61)
+
+A = sleighandseek/experiments/sol61/bot.ts, B = random (each plays Elf once per map; more deliveries as Elf wins)
+walls, 1 elf     1209 nodes, seed 61: A as Elf 71/78 (2 destroyed, 5 left when time ran out), B as Elf 0/78 (78 destroyed) -> A wins
+
+walls, 1 elf    : A 1 wins, 0 draws, B 0 wins

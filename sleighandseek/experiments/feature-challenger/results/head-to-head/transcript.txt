@@ -1,0 +1,31 @@
+maps (seeds): 0,1,2,3,4,5,6,7,8,9,10,11   (play them again: --seeds 0,1,2,3,4,5,6,7,8,9,10,11)
+
+A = bot.ts, B = ../astra/bot.ts (each plays Elf once per map; more deliveries as Elf wins)
+grid, 1 elf       771 nodes, seed 0: A as Elf 26/46 (20 destroyed), B as Elf 31/46 (15 destroyed) -> B wins
+walls, 1 elf     1469 nodes, seed 1: A as Elf 48/92 (44 destroyed), B as Elf 42/92 (50 destroyed) -> A wins
+spatial, 1 elf   1492 nodes, seed 2: A as Elf 38/64 (26 destroyed), B as Elf 42/64 (22 destroyed) -> B wins
+grid, 2 elves     757 nodes, seed 3: A as Elf 58/89 (31 destroyed), B as Elf 54/89 (35 destroyed) -> A wins
+walls, 2 elves   1163 nodes, seed 4: A as Elf 79/135 (56 destroyed), B as Elf 73/135 (62 destroyed) -> A wins
+spatial, 2 elves  431 nodes, seed 5: A as Elf 62/89 (27 destroyed), B as Elf 50/89 (39 destroyed) -> A wins
+grid, 3 elves     429 nodes, seed 6: A as Elf 86/120 (34 destroyed), B as Elf 83/120 (37 destroyed) -> A wins
+walls, 3 elves   1445 nodes, seed 7: A as Elf 127/272 (145 destroyed), B as Elf 148/272 (124 destroyed) -> B wins
+spatial, 3 elves  825 nodes, seed 8: A as Elf 140/187 (47 destroyed), B as Elf 117/187 (70 destroyed) -> A wins
+grid, 4 elves    1191 nodes, seed 9: A as Elf 171/230 (59 destroyed), B as Elf 160/230 (70 destroyed) -> A wins
+walls, 4 elves    624 nodes, seed 10: A as Elf 154/240 (86 destroyed), B as Elf 144/240 (96 destroyed) -> A wins
+spatial, 4 elves 1161 nodes, seed 11: A as Elf 124/230 (106 destroyed), B as Elf 101/230 (129 destroyed) -> A wins
+
+grid, 1 elf     : A 0 wins, 0 draws, B 1 wins
+walls, 1 elf    : A 1 wins, 0 draws, B 0 wins
+spatial, 1 elf  : A 0 wins, 0 draws, B 1 wins
+grid, 2 elves   : A 1 wins, 0 draws, B 0 wins
+walls, 2 elves  : A 1 wins, 0 draws, B 0 wins
+spatial, 2 elves: A 1 wins, 0 draws, B 0 wins
+grid, 3 elves   : A 1 wins, 0 draws, B 0 wins
+walls, 3 elves  : A 0 wins, 0 draws, B 1 wins
+spatial, 3 elves: A 1 wins, 0 draws, B 0 wins
+grid, 4 elves   : A 1 wins, 0 draws, B 0 wins
+walls, 4 elves  : A 1 wins, 0 draws, B 0 wins
+spatial, 4 elves: A 1 wins, 0 draws, B 0 wins
+
+logs in results/head-to-head/replays: open viewer.html and pick one
+protocol audit: results/head-to-head/protocol-audit.json

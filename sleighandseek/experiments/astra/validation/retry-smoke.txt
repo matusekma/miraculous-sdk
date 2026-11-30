@@ -1,0 +1,16 @@
+✔ weighted paths count both endpoints' slow tiles and exclude roadblocks (1.293708ms)
+✔ roadblocks preserve connectivity, respect budgets, and leave tree bridges alone (1.694291ms)
+✔ Elf loadout is complete and slow tiles never touch its planned route spine (1.148708ms)
+✔ Elf starts exclude every gift and Goblin start after blocked-road draft (0.585125ms)
+✔ Goblin setup uses only public state and is deterministic (0.951084ms)
+✔ moves stay legal in my-unit order, transit stays inert, and Goblins counter oncoming Elves (1.272583ms)
+✔ JSONL protocol smoke: elf (145.159791ms)
+✔ JSONL protocol smoke: goblin (137.048542ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 437.702708

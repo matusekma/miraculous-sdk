@@ -1,0 +1,266 @@
+{
+  "games": 12,
+  "halves": 24,
+  "wins": 12,
+  "seeds": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "legal_logged_unit_actions_checked": 94241,
+  "forfeits": 0,
+  "elf_delivered": 1846,
+  "random_elf_delivered": 24,
+  "gifts_per_side": 1890,
+  "halves_detail": [
+    {
+      "seed": 61,
+      "side": "elf",
+      "score": 71,
+      "delivered": 71,
+      "destroyed": 2,
+      "ticks": 1739,
+      "n_gifts": 78,
+      "forfeit": null
+    },
+    {
+      "seed": 61,
+      "side": "goblin",
+      "score": 0,
+      "delivered": 0,
+      "destroyed": 78,
+      "ticks": 363,
+      "n_gifts": 78,
+      "forfeit": null
+    },
+    {
+      "seed": 72,
+      "side": "elf",
+      "score": 69,
+      "delivered": 69,
+      "destroyed": 0,
+      "ticks": 1229,
+      "n_gifts": 72,
+      "forfeit": null
+    },
+    {
+      "seed": 72,
+      "side": "goblin",
+      "score": 2,
+      "delivered": 2,
+      "destroyed": 70,
+      "ticks": 218,
+      "n_gifts": 72,
+      "forfeit": null
+    },
+    {
+      "seed": 63,
+      "side": "elf",
+      "score": 80,
+      "delivered": 80,
+      "destroyed": 2,
+      "ticks": 631,
+      "n_gifts": 82,
+      "forfeit": null
+    },
+    {
+      "seed": 63,
+      "side": "goblin",
+      "score": 2,
+      "delivered": 2,
+      "destroyed": 80,
+      "ticks": 256,
+      "n_gifts": 82,
+      "forfeit": null
+    },
+    {
+      "seed": 66,
+      "side": "elf",
+      "score": 192,
+      "delivered": 192,
+      "destroyed": 1,
+      "ticks": 1229,
+      "n_gifts": 193,
+      "forfeit": null
+    },
+    {
+      "seed": 66,
+      "side": "goblin",
+      "score": 3,
+      "delivered": 3,
+      "destroyed": 190,
+      "ticks": 200,
+      "n_gifts": 193,
+      "forfeit": null
+    },
+    {
+      "seed": 69,
+      "side": "elf",
+      "score": 284,
+      "delivered": 284,
+      "destroyed": 2,
+      "ticks": 1534,
+      "n_gifts": 286,
+      "forfeit": null
+    },
+    {
+      "seed": 69,
+      "side": "goblin",
+      "score": 5,
+      "delivered": 5,
+      "destroyed": 281,
+      "ticks": 644,
+      "n_gifts": 286,
+      "forfeit": null
+    },
+    {
+      "seed": 62,
+      "side": "elf",
+      "score": 74,
+      "delivered": 74,
+      "destroyed": 0,
+      "ticks": 878,
+      "n_gifts": 74,
+      "forfeit": null
+    },
+    {
+      "seed": 62,
+      "side": "goblin",
+      "score": 2,
+      "delivered": 2,
+      "destroyed": 72,
+      "ticks": 185,
+      "n_gifts": 74,
+      "forfeit": null
+    },
+    {
+      "seed": 65,
+      "side": "elf",
+      "score": 97,
+      "delivered": 97,
+      "destroyed": 5,
+      "ticks": 669,
+      "n_gifts": 102,
+      "forfeit": null
+    },
+    {
+      "seed": 65,
+      "side": "goblin",
+      "score": 1,
+      "delivered": 1,
+      "destroyed": 101,
+      "ticks": 131,
+      "n_gifts": 102,
+      "forfeit": null
+    },
+    {
+      "seed": 68,
+      "side": "elf",
+      "score": 150,
+      "delivered": 150,
+      "destroyed": 3,
+      "ticks": 629,
+      "n_gifts": 153,
+      "forfeit": null
+    },
+    {
+      "seed": 68,
+      "side": "goblin",
+      "score": 1,
+      "delivered": 1,
+      "destroyed": 152,
+      "ticks": 232,
+      "n_gifts": 153,
+      "forfeit": null
+    },
+    {
+      "seed": 71,
+      "side": "elf",
+      "score": 232,
+      "delivered": 232,
+      "destroyed": 9,
+      "ticks": 881,
+      "n_gifts": 241,
+      "forfeit": null
+    },
+    {
+      "seed": 71,
+      "side": "goblin",
+      "score": 7,
+      "delivered": 7,
+      "destroyed": 234,
+      "ticks": 404,
+      "n_gifts": 241,
+      "forfeit": null
+    },
+    {
+      "seed": 64,
+      "side": "elf",
+      "score": 163,
+      "delivered": 163,
+      "destroyed": 2,
+      "ticks": 1439,
+      "n_gifts": 165,
+      "forfeit": null
+    },
+    {
+      "seed": 64,
+      "side": "goblin",
+      "score": 0,
+      "delivered": 0,
+      "destroyed": 165,
+      "ticks": 255,
+      "n_gifts": 165,
+      "forfeit": null
+    },
+    {
+      "seed": 67,
+      "side": "elf",
+      "score": 135,
+      "delivered": 135,
+      "destroyed": 6,
+      "ticks": 1197,
+      "n_gifts": 141,
+      "forfeit": null
+    },
+    {
+      "seed": 67,
+      "side": "goblin",
+      "score": 1,
+      "delivered": 1,
+      "destroyed": 140,
+      "ticks": 169,
+      "n_gifts": 141,
+      "forfeit": null
+    },
+    {
+      "seed": 70,
+      "side": "elf",
+      "score": 299,
+      "delivered": 299,
+      "destroyed": 4,
+      "ticks": 978,
+      "n_gifts": 303,
+      "forfeit": null
+    },
+    {
+      "seed": 70,
+      "side": "goblin",
+      "score": 0,
+      "delivered": 0,
+      "destroyed": 303,
+      "ticks": 497,
+      "n_gifts": 303,
+      "forfeit": null
+    }
+  ]
+}
