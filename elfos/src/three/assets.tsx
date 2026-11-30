@@ -3,7 +3,7 @@ import { useMemo, type ComponentProps, type ReactNode } from 'react'
 import * as THREE from 'three'
 
 /** Kenney Holiday Kit (CC0) — https://kenney.nl/assets/holiday-kit */
-export const ASSET_BASE = '/models/holiday/'
+export const ASSET_BASE = `${import.meta.env.BASE_URL}models/holiday/`
 
 export type AssetName =
   | 'cabin-wall' | 'cabin-wall-wreath' | 'cabin-window-a' | 'cabin-window-b' | 'cabin-window-c' | 'cabin-window-large'

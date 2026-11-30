@@ -31,7 +31,7 @@ export function Scene({ active, children, annotations, onReady, ...events }: Omi
 }
 
 export function HolidayModel({ name, ...props }: Omit<ComponentProps<'group'>, 'children'> & { name: 'tree-snow-a' | 'cabin-fence' | 'lantern' | 'wreath-decorated' | 'sock-red-cane' | 'cabin-wall' | 'cabin-door-rotate' | 'cabin-overhang-door-rotate' | 'snow-pile' }) {
-  const { scene } = useGLTF(`/models/holiday/${name}.glb`)
+  const { scene } = useGLTF(`${import.meta.env.BASE_URL}models/holiday/${name}.glb`)
   const clone = useMemo(() => scene.clone(true), [scene])
   return <group {...props} dispose={null}><primitive object={clone} /></group>
 }
