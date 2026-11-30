@@ -1,56 +1,10 @@
-<!-- Source: https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol -->
-<!-- Retrieved through Crest MCP. -->
-
-# 🛷 Sleigh & Seek
-
-[Leaderboard](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/)
-
-·
-
-[Tournament](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/tournament)
-
-·
-
-[Games](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/games)
-
-·
-
-[Replay viewer](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/replay)
-
-·
-
-[Docs](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs)
-
-·
-
-[Team Miraculous-SDK](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/team)
-
-·
-
-[Miraculous-SDK](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/account)
-
-Log out
-
-[Start](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs)
-
-[Rules](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/rules)
-
-[Bot protocol](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol)
-
-- [A half, message by message](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#a-half-message-by-message)
-- [Timeouts and faults](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#timeouts-and-faults)
-- [Determinism](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#determinism)
-- [Slow tiles](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#slow-tiles)
-- [Message reference](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#messages)
-- [Shared types](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#types)
-
-[Sandbox and languages](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/limits)
+[Start](start.md) · [Rules](rules.md) · [Bot protocol](protocol.md) · [Sandbox and languages](sandbox-and-languages.md) · [Message schema](messages.schema.json)
 
 ## Bot protocol
 
 Your bot is a program that reads **one JSON object per line** on stdin and writes **one JSON object per line** on stdout, flushing after every line. Every message has a `type`. Use stderr for your own logs: anything else on stdout breaks the stream. The starter kits already do all of this.
 
-Every message and every field is described in `protocol/messages.schema.json` (JSON Schema), with an example of each. The docs page shows it as the message reference, and any JSON Schema validator can check your bot's replies against it.
+Every message and every field is described in [`messages.schema.json`](messages.schema.json) (JSON Schema), with an example of each. The docs page shows it as the message reference, and any JSON Schema validator can check your bot's replies against it.
 
 ### A half, message by message
 
@@ -90,9 +44,9 @@ Every map has them (`n_slow_tiles` in `init`). In draft step 2, right after its 
 
 ## Message reference
 
-Every message a half sends, in order. Built from [messages.schema.json](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/messages.schema.json) (JSON Schema), the same file the engine is tested against; check your bot's replies with any JSON Schema validator, e.g. `{"$ref": "#/$defs/action"}`.
+Every message a half sends, in order. Built from [messages.schema.json](messages.schema.json) (JSON Schema), the same file the engine is tested against; check your bot's replies with any JSON Schema validator, e.g. `{"$ref": "#/$defs/action"}`.
 
-Jump to: [`init`](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-init) · [`ready`](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-ready) · [`loadout`](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-loadout) · [`loadout` reply](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-loadout-reply) · [`slow_tiles`](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-slow-tiles) · [`slow_tiles` reply](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-slow-tiles-reply) · [`goblin_setup`](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-goblin-setup) · [`goblin_setup` reply](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-goblin-setup-reply) · [`elf_starts`](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-elf-starts) · [`elf_starts` reply](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-elf-starts-reply) · [`obs`](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-obs) · [`action`](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-action) · [`game_over`](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol#msg-game-over)
+Jump to: [`init`](#init) · [`ready`](#ready) · [`loadout`](#loadout) · [`loadout` reply](#loadout-reply) · [`slow_tiles`](#slow_tiles) · [`slow_tiles` reply](#slow_tiles-reply) · [`goblin_setup`](#goblin_setup) · [`goblin_setup` reply](#goblin_setup-reply) · [`elf_starts`](#elf_starts) · [`elf_starts` reply](#elf_starts-reply) · [`obs`](#obs) · [`action`](#action) · [`game_over`](#game_over)
 
 ### `init`
 

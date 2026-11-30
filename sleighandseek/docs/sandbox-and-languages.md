@@ -1,48 +1,4 @@
-<!-- Source: https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/limits -->
-<!-- Retrieved through Crest MCP. -->
-
-# 🛷 Sleigh & Seek
-
-[Leaderboard](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/)
-
-·
-
-[Tournament](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/tournament)
-
-·
-
-[Games](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/games)
-
-·
-
-[Replay viewer](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/replay)
-
-·
-
-[Docs](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs)
-
-·
-
-[Team Miraculous-SDK](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/team)
-
-·
-
-[Miraculous-SDK](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/account)
-
-Log out
-
-[Start](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs)
-
-[Rules](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/rules)
-
-[Bot protocol](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/protocol)
-
-[Sandbox and languages](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/limits)
-
-- [Every bot](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/limits#every-bot)
-- [Each language](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/limits#each-language)
-- [Uploads](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/limits#uploads)
-- [Packages](https://sns-24c7513f.germanywestcentral.cloudapp.azure.com/docs/limits#packages)
+[Start](start.md) · [Rules](rules.md) · [Bot protocol](protocol.md) · [Sandbox and languages](sandbox-and-languages.md) · [Message schema](messages.schema.json)
 
 ## Sandbox, languages and uploads
 
