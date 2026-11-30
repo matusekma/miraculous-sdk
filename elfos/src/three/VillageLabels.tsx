@@ -1,7 +1,9 @@
 import { BUILDINGS, labelEls, useBuildingStatus, useVillageUI } from './Village'
 import { useOS, type FocusTarget } from '../store/os'
+import { ThemeIcon, type ThemeIconName } from '../components/ThemeIcon'
 
 type Key = Exclude<FocusTarget, null | 'launch'>
+const ICONS: Record<Key, ThemeIconName> = { factory: 'factory', wrap: 'delivery', sleigh: 'delivery', santa: 'brand', stables: 'reindeer', post: 'wishes' }
 
 const ALL: { key: Key; label: string; emoji: string }[] = [
   ...BUILDINGS.map((b) => ({ key: b.key, label: b.label, emoji: b.emoji })),
@@ -23,7 +25,7 @@ function Label({ k, label, emoji }: { k: Key; label: string; emoji: string }) {
     >
       <div className={`village-label tone-${status.tone} ${active ? 'is-hover' : ''}`}>
         <span className="village-label__title">
-          {emoji} {label}
+          <ThemeIcon name={ICONS[k]} fallback={emoji} /> {label}
         </span>
         <span className="village-label__status">{status.text}</span>
       </div>

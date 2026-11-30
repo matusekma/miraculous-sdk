@@ -2,9 +2,10 @@ import { motion, useMotionValue, useSpring, useTransform, type MotionValue } fro
 import { useRef } from 'react'
 import { useOS, type AppId } from '../store/os'
 import { sfx } from '../lib/sfx'
+import { ThemeIcon, type ThemeIconName } from './ThemeIcon'
 
 interface DockItem {
-  key: string
+  key: ThemeIconName
   label: string
   icon: string
   hue: string
@@ -62,7 +63,7 @@ function Ornament({ item, mouseX }: { item: DockItem; mouseX: MotionValue<number
       aria-label={item.label}
     >
       <span className="ornament__cap" />
-      <span className="ornament__icon">{item.icon}</span>
+      <span className="ornament__icon"><ThemeIcon name={item.key} fallback={item.icon} /></span>
       <span className="ornament__tip">{item.label}</span>
       {running && <span className="ornament__dot" />}
     </motion.button>

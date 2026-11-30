@@ -1,8 +1,12 @@
 import { useId } from 'react'
+import { useTheme } from '../store/theme'
+import { ThemeIcon } from './ThemeIcon'
 
 /** ElfOS mark: an elf hat that doubles as the stroke of a power symbol. */
 export function Logo({ size = 48, animated = false, glow = true }: { size?: number; animated?: boolean; glow?: boolean }) {
   const id = useId().replace(/:/g, '')
+  const theme = useTheme(s => s.theme)
+  if (theme !== 'classic') return <span className="theme-mark" role="img" aria-label="ElfOS logo" style={{ width: size, height: size, fontSize: size }}><ThemeIcon name="brand" fallback="" /></span>
   return (
     <svg width={size} height={size} viewBox="0 0 100 100" className={animated ? 'logo logo--animated' : 'logo'} aria-label="ElfOS logo">
       <defs>

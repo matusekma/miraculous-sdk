@@ -1,0 +1,242 @@
+/* Theme picker is additive. Classic deliberately keeps every existing design token. */
+.theme-trigger { display: flex; align-items: center; gap: 5px; flex: none; white-space: nowrap; }
+.theme-trigger > span:first-child { font-size: 18px; line-height: 1; }
+.theme-picker {
+  position: fixed; inset: 56px 16px auto auto; margin: 0; width: 384px;
+  max-width: calc(100vw - 24px); max-height: calc(100dvh - 72px); overflow: auto;
+  padding: 20px; border-radius: 20px; color: var(--snow); font-family: var(--font-ui);
+  background: var(--theme-surface, #111b35); box-shadow: 0 24px 80px #0008;
+}
+.theme-picker::backdrop { background: transparent; }
+.theme-picker__head { display: flex; align-items: flex-start; gap: 12px; justify-content: space-between; }
+.theme-picker__head .icon-btn { flex: none; }
+.theme-picker__eyebrow { font: 700 9px var(--font-mono); letter-spacing: .12em; color: var(--accent); }
+.theme-picker h2 { font: 700 22px/1.2 var(--font-display); margin: 7px 0 18px; }
+.theme-picker__options { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; min-width: 0; }
+.theme-picker__options legend { font-size: 12px; color: var(--theme-muted, #b4bdd4); margin-bottom: 10px; }
+.theme-option {
+  position: relative; display: grid; grid-template-columns: 62px 1fr 18px; align-items: center; gap: 12px;
+  padding: 10px; border: 1px solid var(--glass-border); border-radius: 12px; cursor: pointer;
+  background: var(--theme-raised, #ffffff05);
+}
+.theme-option:hover { background: var(--theme-hover, #ffffff0e); }
+.theme-option:has(input:checked) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 9%, var(--theme-surface, #111b35)); }
+.theme-option:has(input:focus-visible) { outline: 3px solid var(--accent); outline-offset: 3px; }
+.theme-option input, .theme-picker__status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; opacity: 0; overflow: hidden; clip-path: inset(50%); }
+.theme-option__copy { display: grid; gap: 3px; }
+.theme-option__copy small { font: 700 8px var(--font-mono); letter-spacing: .08em; color: var(--theme-muted, #b4bdd4); }
+.theme-option__copy strong { font-size: 14px; line-height: 1.3; }
+.theme-option__copy > span { font-size: 11px; line-height: 1.4; color: var(--theme-muted, #b4bdd4); }
+.theme-option__check { color: var(--accent); font-weight: 900; }
+.theme-picker__foot { font-size: 11px; line-height: 1.5; margin: 14px 0 0; color: var(--theme-muted, #b4bdd4); }
+.theme-preview { height: 62px; border-radius: 8px; position: relative; overflow: hidden; display: grid; place-content: center; border: 1px solid #ffffff30; }
+.theme-preview b { font: 30px/1 monospace; position: relative; }
+.theme-preview i { position: absolute; top: 7px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+.theme-preview i:nth-child(1) { left: 7px; }.theme-preview i:nth-child(2) { left: 14px; }.theme-preview i:nth-child(3) { left: 21px; }
+.theme-option--classic .theme-preview { color: #60ebd5; background: radial-gradient(ellipse at 85% 100%, #754bd4, transparent), #10213d; }
+.theme-option--pixel .theme-preview { color: #ffdf73; background: repeating-linear-gradient(0deg, #0002 0 2px, transparent 2px 4px), #252347; border-radius: 0; box-shadow: inset -4px -4px #131126; }
+.theme-option--lego .theme-preview { color: #fff; background: radial-gradient(circle at 8px 8px, #ffffff66 0 3px, #0002 4px 5px, transparent 6px) 0 0 / 18px 18px, #e22626; border: 2px solid #af1e1e; box-shadow: inset 0 -5px #0002; }
+.theme-option--sap .theme-preview { color: #0070f2; background: linear-gradient(#0070f2 0 14px, #f5f6f7 14px); border: 1px solid #ccd7e3; border-radius: 5px; }
+.theme-option--sap .theme-preview i { color: #fff; }
+.theme-option--abyss .theme-preview { color: #e3be72; background: repeating-radial-gradient(circle at center, transparent 0 9px, #749d8833 10px 11px), #102f2b; border: 2px solid #a38551; border-radius: 50%; }
+
+/* Each alternative changes surfaces, type, geometry, controls and the world layer.
+   Game rules, canvas input, window state and seasonal simulation stay untouched. */
+:root[data-theme='pixel'] {
+  --night: #141126; --navy: #24213d; --snow: #f5f1ff;
+  --teal: #81f4c3; --violet: #c5abff; --red: #ff8da3; --gold: #ffdf73; --green: #81f4c3; --accent: #81f4c3;
+  --theme-surface: #24213d; --theme-raised: #302c4c; --theme-hover: #403959; --theme-muted: #c4badb;
+  --glass-bg: #24213d; --glass-border: #696080; --theme-border: #696080;
+  --theme-shadow: 5px 5px 0 #0b0919; --radius: 0px; --control-radius: 0px;
+  --font-ui: 'JetBrains Mono', ui-monospace, monospace; --font-display: 'JetBrains Mono', ui-monospace, monospace;
+  color-scheme: dark;
+}
+:root[data-theme='lego'] {
+  --night: #87b9d0; --navy: #e4edf4; --snow: #142b44;
+  --teal: #006747; --violet: #0055a6; --red: #bc1724; --gold: #815500; --green: #006747; --accent: #0055a6;
+  --theme-surface: #fffdf5; --theme-raised: #eef3f8; --theme-hover: #e0eaf5; --theme-muted: #4c6072;
+  --glass-bg: #fffdf5; --glass-border: #829bb2; --theme-border: #829bb2;
+  --theme-shadow: 0 6px 0 #244562, 0 12px 24px #17364c38; --radius: 10px; --control-radius: 6px;
+  --font-display: 'Nunito', system-ui, sans-serif;
+  color-scheme: light;
+}
+:root[data-theme='sap'] {
+  /* Official SAP Morning Horizon tokens, scoped to this theme only. */
+  --night: var(--sapShell_Background); --navy: var(--sapBackgroundColor); --snow: var(--sapTextColor);
+  --teal: var(--sapPositiveTextColor); --violet: var(--sapInformationColor); --red: var(--sapNegativeTextColor);
+  --gold: var(--sapCriticalTextColor); --green: var(--sapPositiveTextColor); --accent: var(--sapBrandColor);
+  --theme-surface: var(--sapGroup_ContentBackground); --theme-raised: var(--sapBackgroundColor);
+  --theme-hover: var(--sapList_Hover_Background); --theme-muted: var(--sapContent_LabelColor);
+  --glass-bg: var(--sapGroup_ContentBackground); --glass-border: var(--sapGroup_ContentBorderColor); --theme-border: var(--sapButton_BorderColor);
+  --theme-shadow: var(--sapContent_Shadow0); --radius: var(--sapGroup_BorderCornerRadius); --control-radius: var(--sapButton_BorderCornerRadius);
+  --font-ui: var(--sapFontFamily); --font-display: var(--sapFontFamily);
+  color-scheme: light;
+}
+:root[data-theme='abyss'] {
+  --night: #061e1b; --navy: #0c2925; --snow: #eee1b9;
+  --teal: #99d7b3; --violet: #aac9b3; --red: #ffad83; --gold: #e3be72; --green: #99d7b3; --accent: #e3be72;
+  --theme-surface: #102f2b; --theme-raised: #183c34; --theme-hover: #254a3d; --theme-muted: #b5c2a6;
+  --glass-bg: #102f2b; --glass-border: #8e794b; --theme-border: #8e794b;
+  --theme-shadow: 0 0 0 3px #08211d, 0 0 0 4px #6e603e, 0 12px 36px #0005;
+  --radius: 5px; --control-radius: 3px;
+  --font-ui: 'JetBrains Mono', ui-monospace, monospace; --font-display: Georgia, serif;
+  color-scheme: dark;
+}
+
+/* Specificity is intentional: even lazily loaded game CSS inherits the theme. */
+:root:where([data-theme]:not([data-theme='classic'])) {
+  & body { cursor: auto; }
+  & .glass { background: var(--glass-bg); border-color: var(--glass-border); box-shadow: var(--theme-shadow); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  & :is(.menubar, .widget, .window, .dock, .popover, .theme-picker, .jingle, .grinch__alert, .mg-host, .games__hero) { border-radius: var(--radius); }
+  & :is(.briefing, .tasks li, .task__check, .elfpool, .weather__grid div, .btn, .chip, .icon-btn, .menubar__item, .countdown, .aurora-pill, .jingle-btn, .pill, .line, .col, .card, .deer, .nose, .envelope, .kpi, .theme-option, .msg, .games__cart, .mg-host button, .mg-map-panel button, .mg-scene, .mg-map, .paper, .toast) { border-radius: var(--control-radius); }
+  & :is(.muted, .ticker, .task__text small, .menubar__item, .menubar__weather, .village-label__status, .boot__hint, .splash__tag, .splash__status, .timemachine__scale, .kpi small, .card__title small, .col__empty, .engine, .extract dt, .extract__empty, .toast small, .games__blurb, .mg-legend, .mg-host footer, .mg-accessible-controls summary) { color: var(--theme-muted); }
+  & :is(.card__wish, .extract__summary) { color: var(--snow); }
+  & .theme-picker { background: var(--theme-surface); }
+  & .tasks li { background: var(--theme-raised); }
+  & .task__check { border-color: var(--theme-border); }
+  & .briefing { background: color-mix(in srgb, var(--accent) 9%, var(--theme-surface)); border-color: var(--glass-border); }
+  & .team__count { color: var(--theme-surface); }
+  & :is(.kpi, .line, .deer, .nose, .weather__grid div, .type div, .principle, .swatch, .extract dl, .envelope, .team__face, .about__hero, .games__cart, .msg--elf) { background: var(--theme-raised); }
+  & :is(.card, .col, .terminal, .mg-host, .mg-scene-loading) { background: var(--theme-surface); }
+  & :is(.card, .line, .deer, .col, .games__cart, .envelope) { border-color: var(--theme-border); }
+  & :is(.window__bar, .jingle__head, .kpis, .lines, .inbox, .extract, .mg-heading, .mg-incident, .mg-host footer) { border-color: var(--glass-border); }
+  & :is(.window__bar, .timemachine__readout, .stepper, .jingle__input) { background: var(--theme-raised); }
+  & :is(.btn--ghost, .chip, .icon-btn, .pill, :where(.mg-host, .mg-map-panel) button) { background: var(--theme-raised); border-color: var(--theme-border); }
+  & :is(.chip:hover, .icon-btn:hover, .menubar__item:hover, .envelope:hover, .line:hover, .games__cart:hover, .mg-host button:hover, .mg-map-panel button:hover) { background: var(--theme-hover); }
+  & :is(.btn--accent, .jingle-btn, .chip--accent) { background: var(--accent); color: var(--theme-surface); box-shadow: none; }
+  & :is(.btn--gold, .btn--launch, .launch-btn) { background: var(--gold); color: var(--theme-surface); box-shadow: none; }
+  & :is(.chip--on, .line.is-active, .envelope.is-sel, .games__cart.is-active, .mg-host button[aria-pressed=true], .mg-map-panel button[aria-pressed=true]) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--theme-surface)); }
+  & :is(.card.is-late, .line.status-bottleneck, .col.is-overcap) { border-color: var(--red); }
+  & .card.is-ready { border-color: var(--teal); }
+  & .deer.is-tired { border-color: var(--gold); }
+  & .col.is-over { border-color: var(--accent); }
+  & .col.is-highlight { border-color: var(--gold); }
+  & .pill--bad { color: var(--red); background: color-mix(in srgb, var(--red) 12%, var(--theme-surface)); }
+  & .village-label { background: var(--theme-surface); border-color: var(--glass-border); border-radius: var(--control-radius); }
+  & .village-label.tone-bad, & .village-label.tone-bad .village-label__status { color: var(--red); border-color: var(--red); }
+  & .village-label.tone-busy .village-label__status { color: var(--gold); }
+  & :is(.line__bar, .col__cap, .card__bar, .deer__bar, .nice__bar, .spirit__cell) { background: var(--theme-hover); border-color: var(--theme-border); }
+  & .spirit__cell::after { background: var(--theme-border); }
+  & .ornament { border-radius: var(--control-radius); background: var(--theme-raised); border: 2px solid var(--theme-border); box-shadow: var(--theme-shadow); }
+  & :is(.ornament__cap, .dock__garland) { display: none; }
+  & .ornament__tip { background: var(--theme-surface); border: 1px solid var(--theme-border); }
+  & .mg-scene, & .mg-map { background: var(--night); border-color: var(--theme-border); }
+  & .mg-scene-label { background: var(--theme-surface); color: var(--snow); }
+  & .mg-scene-loading { color: var(--snow); }
+  & .mg-map-panel .mg-urgent { color: var(--red); background: color-mix(in srgb, var(--red) 12%, var(--theme-surface)); border-color: var(--red); }
+  & .mg-map-panel .mg-urgent:hover { background: color-mix(in srgb, var(--red) 20%, var(--theme-surface)); }
+  & .mg-clock-error { color: var(--gold); }
+  & :is(.mg-host, .mg-map-panel) { scrollbar-color: var(--theme-border) var(--theme-surface); }
+  & .boot--off { background: radial-gradient(ellipse at center, var(--theme-raised), var(--night)); }
+  & .boot--splash { background: color-mix(in srgb, var(--theme-surface) 94%, transparent); }
+  & .power-btn { background: var(--accent); color: var(--theme-surface); }
+  & .paper { background: repeating-linear-gradient(transparent 0 31px, color-mix(in srgb, var(--accent) 15%, transparent) 31px 32px), var(--theme-raised); color: var(--snow); }
+  & .paper__input { color: var(--snow); }
+  & :is(.doom__hud, .doom__overlay) { background: var(--theme-surface); color: var(--snow); }
+  & :is(.doom__keys, .doom__label) { color: var(--theme-muted); }
+  & .doom__num--sm { color: var(--accent); }
+  & .doom__exit { color: var(--snow); background: var(--theme-surface); }
+  & .grinch__alert h2 { color: var(--teal); }
+  & body.is-grinch { --accent: var(--teal); --glass-bg: var(--theme-surface); --glass-border: var(--teal); }
+  & ::-webkit-scrollbar-thumb { background: var(--theme-border); }
+  & :is(button, input, textarea, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+}
+
+/* 8-bit: stepped geometry, hard shadows, low-resolution world rendering. */
+:root[data-theme='pixel'] {
+  & .glass { border-width: 2px; }
+  & :is(.window__bar, .widget__head) { border-bottom: 2px solid var(--glass-border); }
+  & :is(.window__title, .widget h3, .menubar__brand) { text-transform: uppercase; letter-spacing: .04em; }
+  & :is(.light, .team__face, .avatar, .dot, .card__bar, .line__bar) { border-radius: 0; }
+  & .card { box-shadow: 3px 3px 0 #110e21; }
+  & .ornament { background: #393153; border-color: #8f80b5; box-shadow: 4px 4px 0 #100d20; }
+  & .ornament__icon { filter: none; }
+  & .wallpaper { filter: saturate(1.3) contrast(1.12); background: #141126; }
+  & .wallpaper canvas { image-rendering: pixelated; }
+  & .wallpaper::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, #100a2518 0 2px, transparent 2px 4px); }
+  & .paper { transform: none; }
+  & :is(.paper__text, .paper__input, .card__wish, .extract__summary) { font-family: var(--font-mono); }
+}
+
+/* Toy bricks: molded edges, studded title bars and primary-color launcher tiles. */
+:root[data-theme='lego'] {
+  & .glass { border-width: 2px; }
+  & .menubar { background: #ffcf00; border-color: #ba9200; box-shadow: 0 4px 0 #b18a00; }
+  & .window__bar { background: radial-gradient(circle at 10px 8px, #ffffff38 0 4px, #0002 5px 6px, transparent 7px) 0 0 / 24px 24px, #0055a6; color: #fff; border-bottom: 4px solid #003b73; }
+  & .light { border: 1px solid #ffffffcc; }
+  & .widget { border-top: 7px solid #d52329; }
+  & .widget:nth-child(2n) { border-top-color: #ffcf00; }
+  & .widget:nth-child(3n) { border-top-color: #00854a; }
+  & :is(.card, .deer, .games__cart) { border-bottom-width: 4px; }
+  & .ornament { background: radial-gradient(circle at 12px 11px, #ffffff55 0 6px, #0002 7px 8px, transparent 9px) 0 0 / 26px 26px, #ffcf00; border-color: #b18a00; box-shadow: 0 5px 0 #9e7800; }
+  & .ornament:nth-of-type(3n) { background-color: #e33932; border-color: #a91e21; box-shadow: 0 5px 0 #a91e21; }
+  & .ornament:nth-of-type(3n + 1) { background-color: #2583cb; border-color: #0055a6; box-shadow: 0 5px 0 #0055a6; }
+  & .wallpaper { background: #87b9d0; filter: saturate(1.1) brightness(1.05); }
+  & .paper { transform: none; }
+  & .theme-picker__eyebrow { color: #0055a6; }
+}
+
+/* SAP controls use the official normal / hover / pressed / focus parameters. */
+:root[data-theme='sap'] {
+  & .menubar { background: var(--sapShell_Navigation_Background); border-top: 3px solid var(--sapBrandColor); border-radius: var(--sapButton_BorderCornerRadius); }
+  & .menubar__brand { color: var(--sapLinkColor); }
+  & :is(.window__title, .widget h3, .about__h) { font-weight: 700; }
+  & .window__bar { background: var(--sapGroup_TitleBackground); border-bottom: 1px solid var(--sapGroup_TitleBorderColor); }
+  & .window.is-top { box-shadow: var(--sapContent_Shadow2); }
+  & .light { border-radius: 3px; }
+  & .card { background: var(--sapList_Background); box-shadow: var(--sapContent_Shadow0); }
+  & :is(.btn, .chip, .icon-btn, .jingle-btn, :where(.mg-host) button, :where(.mg-map-panel) button:where(:not(.mg-urgent))) {
+    background: var(--sapButton_Background); color: var(--sapButton_TextColor);
+    border: var(--sapButton_BorderWidth) solid var(--sapButton_BorderColor); border-radius: var(--sapButton_BorderCornerRadius);
+    font-family: var(--sapButton_FontFamily); font-weight: 600; box-shadow: none;
+  }
+  & :is(.btn, .chip, .icon-btn, :where(.mg-host) button, :where(.mg-map-panel) button:where(:not(.mg-urgent))):hover { background: var(--sapButton_Hover_Background); border-color: var(--sapButton_Hover_BorderColor); color: var(--sapButton_Hover_TextColor); transform: none; filter: none; }
+  & :is(.btn, .chip, .icon-btn, :where(.mg-host) button, :where(.mg-map-panel) button:where(:not(.mg-urgent))):active { background: var(--sapButton_Active_Background); border-color: var(--sapButton_Active_BorderColor); color: var(--sapButton_Active_TextColor); transform: none; }
+  & :is(.chip.chip--on, .mg-host button[aria-pressed=true], .mg-map-panel button[aria-pressed=true]) { background: var(--sapButton_Selected_Background); border-color: var(--sapButton_Selected_BorderColor); color: var(--sapButton_Selected_TextColor); }
+  & :is(.btn.btn--accent, .btn.btn--gold, .btn.btn--launch, .chip.chip--accent, .jingle-btn) { background: var(--sapButton_Emphasized_Background); border-color: var(--sapButton_Emphasized_BorderColor); color: var(--sapButton_Emphasized_TextColor); font-weight: var(--sapButton_Emphasized_FontWeight); }
+  & :is(.btn.btn--accent, .btn.btn--gold, .btn.btn--launch, .chip.chip--accent, .jingle-btn):hover { background: var(--sapButton_Emphasized_Hover_Background); border-color: var(--sapButton_Emphasized_Hover_BorderColor); color: var(--sapButton_Emphasized_Hover_TextColor); }
+  & :is(.btn.btn--accent, .btn.btn--gold, .btn.btn--launch, .chip.chip--accent, .jingle-btn):active { background: var(--sapButton_Emphasized_Active_Background); border-color: var(--sapButton_Emphasized_Active_BorderColor); color: var(--sapButton_Emphasized_Active_TextColor); }
+  & :is(.paper__input, .jingle__input input) { background: var(--sapField_Background); color: var(--sapField_TextColor); border: var(--sapField_BorderWidth) solid var(--sapField_BorderColor); border-radius: var(--sapField_BorderCornerRadius); padding-inline: 8px; }
+  & :is(.paper__input, .jingle__input input):hover { border-color: var(--sapField_Hover_BorderColor); }
+  & :is(button, input, textarea, summary):focus-visible { outline: 2px solid var(--sapContent_FocusColor); }
+  & .ornament { background: var(--sapTile_Background); border: 1px solid var(--sapTile_Interactive_BorderColor); box-shadow: var(--sapContent_Shadow0); border-radius: var(--sapTile_BorderCornerRadius); }
+  & .ornament:hover { background: var(--sapTile_Hover_Background); }
+  & .ornament__icon { filter: none; }
+  & .wallpaper { background: var(--sapShell_Background); filter: none; }
+  & .wallpaper canvas { opacity: 1; filter: none; }
+  & :is(.frost, .eve-vignette) { opacity: .08; }
+  & .paper { transform: none; box-shadow: none; border: 1px solid var(--glass-border); }
+  & :is(.paper__text, .paper__input, .card__wish, .extract__summary) { font-family: var(--font-ui); }
+  & .countdown { border-color: var(--sapList_SelectionBorderColor); background: var(--sapList_SelectionBackgroundColor); }
+  & .avatar { background: var(--sapList_SelectionBackgroundColor); }
+}
+
+/* Bathysphere 1934: brass portholes, phosphor ink, bathymetric chart paper. */
+:root[data-theme='abyss'] {
+  & .menubar { border-block: 2px solid #a58a51; }
+  & .window__bar { background: repeating-linear-gradient(90deg, transparent 0 15px, #e3be7220 15px 16px), #17372e; border-bottom: 2px solid #8e794b; }
+  & .window__title { font-family: Georgia, serif; font-size: 16px; letter-spacing: .04em; }
+  & .widget { background: radial-gradient(circle at 9px 9px, #d3b36b 0 2px, #061e1b 3px, transparent 4px), var(--theme-surface); }
+  & :is(.widget h3, .theme-picker__eyebrow) { color: #e3be72; }
+  & .ornament { border-radius: 50%; border: 3px double #c6a661; background: #143e32; box-shadow: inset 0 0 12px #0006, 0 3px 0 #071b17; }
+  & .wallpaper { background: #061e1b; filter: brightness(.9); }
+  & .wallpaper::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: repeating-radial-gradient(circle at 65% 55%, transparent 0 119px, #d3b36b40 120px 121px), linear-gradient(#a3c5ad12 1px, transparent 1px) 0 0 / 40px 40px, linear-gradient(90deg, #a3c5ad12 1px, transparent 1px) 0 0 / 40px 40px; }
+  & .terminal { text-shadow: 0 0 6px #99d7b344; }
+  & .paper { background: repeating-linear-gradient(transparent 0 31px, #d3b36b20 31px 32px), #17372e; transform: none; }
+  & .theme-picker { border: 3px double #c6a661; }
+}
+
+/* Leave essential navigation and the switcher reachable on smaller screens. */
+@media (max-width: 1450px) { .menubar__weather, .menubar__clock { display: none; } }
+@media (max-width: 1180px) { .menubar .aurora-pill { display: none; } .menubar__item { padding-inline: 7px; } }
+@media (max-width: 960px) { .menubar .spirit { display: none; } .menubar__center .countdown { font-size: 10px; padding-inline: 6px; } }
+@media (max-width: 760px) {
+  .menubar { overflow-x: auto; scrollbar-width: none; }
+  .menubar > button { flex-shrink: 0; white-space: nowrap; }
+  .menubar__center { display: none; }
+  .theme-trigger { position: sticky; right: 0; background: var(--theme-surface, #111b35); color: var(--snow); z-index: 1; }
+  .theme-picker { inset: 54px 12px auto auto; padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-picker *, .theme-trigger { transition: none; }
+}

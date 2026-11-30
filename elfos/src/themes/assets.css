@@ -1,0 +1,11 @@
+/* Official SAP icon font, vendored from Theming Base Content 11.36.5. */
+@font-face {
+  font-family: 'ElfOS SAP Icons'; font-style: normal; font-weight: 400; font-display: block;
+  src: url('/themes/sap/fonts/SAP-icons.woff2') format('woff2');
+}
+.theme-icon { display: inline-block; width: 1em; height: 1em; vertical-align: -.12em; flex: none; }
+.theme-icon--sap { font-family: 'ElfOS SAP Icons'; font-weight: 400; font-style: normal; line-height: 1; text-align: center; }
+.theme-icon--pixel { shape-rendering: crispEdges; color: var(--gold); }
+.ornament .theme-icon { width: 32px; height: 32px; font-size: 32px; }
+.theme-mark { display: inline-flex; align-items: center; justify-content: center; flex: none; line-height: 1; color: var(--accent); }
+:root[data-theme='pixel'] .mg-map { shape-rendering: crispEdges; }

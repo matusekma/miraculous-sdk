@@ -4,8 +4,13 @@ import { useMinigames } from '../store'
 import { useClock } from '../input'
 import { registry } from '../registry'
 import { useOS } from '../../store/os'
+import { useTheme } from '../../store/theme'
+import { ASSET_PALETTES } from '../../themes/assetPalette'
+import { MapHome, MapCourier } from '../../themes/MapArtwork'
 
 export default function DeliveryMiniMap() {
+  const theme = useTheme(s => s.theme)
+  const palette = ASSET_PALETTES[theme]
   const campaign = useMinigames(s => s.campaign)
   const obstacleActive = useMinigames(s => s.session?.phase === 'running')
   const [clockError, setClockError] = useState<string | null>(null)
@@ -26,20 +31,26 @@ export default function DeliveryMiniMap() {
   }, [campaign.seed, notifyDelivery, waiting])
   return <section className="widget delivery-mini" aria-label="Frostpine delivery minimap">
     <div className="widget__head"><h3>🎁 Frostpine run</h3><span className="pill">{campaign.stars}/12</span></div>
-    <svg className="delivery-mini__map" viewBox="0 0 650 430" role="img" aria-label={`${moving} elves are moving. ${waiting.length} delivery incidents need help.`}>
+    <svg className="delivery-mini__map mg-map" viewBox="0 0 650 430" role="img" aria-label={`${moving} elves are moving. ${waiting.length} delivery incidents need help.`}>
       <title>Frostpine delivery minimap</title>
-      <path d="M300 42L638 230L330 405L15 230Z" fill="#243c51" stroke="#6d8baf" strokeWidth="3" />
-      {roads.map(([from, to]) => <path key={`${from}-${to}`} d={`M${homes[from].x} ${homes[from].y}L${homes[to].x} ${homes[to].y}`} stroke="#9faecb" strokeWidth="8" strokeLinecap="round" />)}
+      <path d="M300 42L638 230L330 405L15 230Z" fill={theme === 'classic' ? '#243c51' : palette.ground} stroke={theme === 'classic' ? '#6d8baf' : palette.trim} strokeWidth="3" />
+      {roads.map(([from, to]) => <path key={`${from}-${to}`} d={`M${homes[from].x} ${homes[from].y}L${homes[to].x} ${homes[to].y}`} stroke={theme === 'classic' ? '#9faecb' : theme === 'lego' ? '#284463' : palette.body} strokeWidth="8" strokeLinecap="round" />)}
       {homes.map(home => {
         const stop = campaign.stops.find(item => item.house === home.id)
         const waitingHere = stop?.status === 'waiting'
-        return <g key={home.id} transform={`translate(${home.x} ${home.y})`}><title>{home.name}{waitingHere ? ': help needed' : stop?.status === 'delivered' ? ': delivered' : ''}</title>{stop && <circle r="20" fill="none" stroke={waitingHere ? '#ff4d6d' : stop.status === 'delivered' ? '#ffc857' : '#3fe0c5'} strokeWidth="3" />}{waitingHere && <circle r="10" fill="#ff4d6d" />}{!waitingHere && <circle r="5" fill="#dce4f5" />}</g>
+        return <g key={home.id} transform={`translate(${home.x} ${home.y})`}>
+          <title>{home.name}{waitingHere ? ': help needed' : stop?.status === 'delivered' ? ': delivered' : ''}</title>
+          {stop && <ellipse rx="27" ry="14" fill="none" stroke={waitingHere ? '#ff4d6d' : stop.status === 'delivered' ? '#ffc857' : '#3fe0c5'} strokeWidth="3" />}
+          <MapHome theme={theme} />
+          {waitingHere && <text y="-47" textAnchor="middle" fill="#ff4d6d" fontSize="20">!</text>}
+          {stop?.status === 'delivered' && <text y="-47" textAnchor="middle" fill="#ffc857" fontSize="18">✓</text>}
+        </g>
       })}
       {campaign.elves.map((elf, index) => {
         const from = homes[elf.node]
         const to = homes[elf.to ?? elf.node]
         const progress = elf.progress / deliveryEdgeTicks
-        return <g key={index} transform={`translate(${from.x + (to.x - from.x) * progress} ${from.y + (to.y - from.y) * progress})`}><circle r="13" fill={index ? '#ffc857' : '#3fe0c5'} stroke="#060b1d" strokeWidth="4" /><path d="M-7 2L0 -14L8 2Z" fill="#f4f7ff" /></g>
+        return <g key={index} transform={`translate(${from.x + (to.x - from.x) * progress} ${from.y + (to.y - from.y) * progress - 12})`}><MapCourier theme={theme} index={index} /></g>
       })}
     </svg>
     {clockError && <p className="delivery-mini__error" role="alert">Delivery tracking paused: {clockError}</p>}

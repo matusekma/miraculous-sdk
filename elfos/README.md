@@ -25,6 +25,40 @@ npm run dev          # http://localhost:5199
 8. **Time Machine** (menubar): drag from July to Launch Night — the OS changes mood.
 9. Easter egg: Konami code (↑↑↓↓←→←→BA) or `grinch` in elfsh → Grinch intrusion mini-game.
 
+## Themes
+
+Open **Themes** in the menu bar to switch the whole desktop without resetting open
+windows, typed text, or the running workshop:
+
+- **ElfOS Classic** — the original/default aurora-and-glass theme.
+- **Pixel Art** — hard-edged panels, arcade colors, and a low-resolution village.
+- **LEGO** — studded bricks, primary colors, and molded controls.
+- **SAP UI** — official SAP Morning Horizon parameters and self-hosted 72 fonts.
+- **Bathysphere 1934** — brass portholes, phosphor text, and deep-sea chart grids.
+
+The picker supports arrow keys, Space, Escape, and click-outside dismissal. The
+preference is saved as `elfos.theme` in local storage and also applies at boot.
+Missing/invalid preferences fall back to Classic; blocked storage keeps the choice
+for the current session. Game mechanics are unchanged. Classic retains the original
+Kenney assets, map illustrations, emoji icons, and ElfOS mark. The other themes
+replace the village models, obstacle-scene props, delivery-map buildings and
+couriers, launcher/window icons, and boot mark:
+
+- Pixel Art: voxel trees, stepped houses, block vehicles, pixel glyphs.
+- LEGO: studded brick houses, stacked-plate trees, toy vehicles, brick icons.
+- SAP UI: architectural campus buildings, planters, logistics vehicles, and official SAP icons.
+- Bathysphere: pressure domes, kelp, diving helmets, cargo spheres, and submersibles.
+
+Replacement 3D assets are original procedural models in `src/three/themeAssets.ts`.
+Geometry is merged by material and cached per theme/asset, then fitted to the
+original model bounds to preserve placements, animation paths, and click targets.
+Classic model geometry is never mutated. SAP icon/font provenance is below.
+
+SAP styling uses official button, field, panel, list, and tile theme parameters on
+the existing controls; it does not replace them with SAPUI5 components or load a
+UI5 runtime. Sources, version, modifications, and license are in
+[`public/themes/sap/NOTICE.md`](public/themes/sap/NOTICE.md).
+
 ## Tech
 
 React 19 · Vite · TypeScript · Three.js / react-three-fiber / drei · @react-three/postprocessing (N8AO, bloom, tilt-shift) · Framer Motion · Zustand · Web Audio (synthesized SFX) · Chrome built-in AI (Prompt API) · Web Speech API.

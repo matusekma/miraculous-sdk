@@ -2,6 +2,7 @@ import { motion, useDragControls } from 'framer-motion'
 import type { ReactNode } from 'react'
 import { useOS, type AppId } from '../store/os'
 import { sfx } from '../lib/sfx'
+import { ThemeIcon } from './ThemeIcon'
 
 export interface AppMeta {
   title: string
@@ -59,7 +60,7 @@ export function Window({ id, meta, children }: { id: AppId; meta: AppMeta; child
           <button className="light light--max" aria-label="Maximize" onPointerDown={(e) => e.stopPropagation()} onClick={() => toggleMax(id)} />
         </div>
         <div className="window__title">
-          <span>{meta.icon}</span> {meta.title}
+          <span><ThemeIcon name={id} fallback={meta.icon} /></span> {meta.title}
         </div>
         <div className="window__spacer" />
       </header>

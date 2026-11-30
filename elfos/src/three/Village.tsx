@@ -1,4 +1,7 @@
 import { useMinigames } from '../minigames/store'
+import { useTheme } from '../store/theme'
+import { ASSET_PALETTES } from '../themes/assetPalette'
+import { ThemeCharacter } from './ThemeCharacter'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { Stars } from '@react-three/drei'
 import { Bloom, EffectComposer, N8AO, TiltShift2, ToneMapping, Vignette } from '@react-three/postprocessing'
@@ -165,6 +168,7 @@ function Snow() {
 /* ------------------------------------------------------------------ terrain & nature */
 
 function Ground() {
+  const theme = useTheme(s => s.theme)
   const hills = useMemo(
     () =>
       Array.from({ length: 16 }, (_, i) => {
@@ -188,12 +192,12 @@ function Ground() {
     <group>
       <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
         <circleGeometry args={[80, 64]} />
-        <meshStandardMaterial color="#DDE6FA" roughness={0.92} />
+        <meshStandardMaterial color={ASSET_PALETTES[theme].ground} roughness={0.92} />
       </mesh>
       {hills.map((h, i) => (
         <mesh key={i} position={h.pos} scale={[h.s, h.s * 0.45, h.s]} receiveShadow>
           <sphereGeometry args={[1, 20, 14]} />
-          <meshStandardMaterial color="#E6EDFF" roughness={1} />
+          <meshStandardMaterial color={theme === 'classic' ? '#E6EDFF' : ASSET_PALETTES[theme].ground} roughness={1} />
         </mesh>
       ))}
       {patches.map((p, i) => (
@@ -205,11 +209,12 @@ function Ground() {
 }
 
 function Pond() {
+  const theme = useTheme(s => s.theme)
   return (
     <group position={[7, 0, 7]}>
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.04, 0]} receiveShadow>
         <circleGeometry args={[2.6, 48]} />
-        <meshStandardMaterial color="#8FD0FF" roughness={0.08} metalness={0.5} emissive="#2a6fa8" emissiveIntensity={0.25} />
+        <meshStandardMaterial color={theme === 'classic' ? '#8FD0FF' : ASSET_PALETTES[theme].glass} roughness={0.08} metalness={0.5} emissive="#2a6fa8" emissiveIntensity={0.25} />
       </mesh>
       {Array.from({ length: 9 }, (_, i) => {
         const a = (i / 9) * Math.PI * 2
@@ -907,6 +912,7 @@ function Elf({ seed }: { seed: number }) {
   })
   return (
     <group ref={ref} scale={0.95}>
+      <ThemeCharacter kind="elf">
       <mesh position={[0, 0.42, 0]} castShadow>
         <capsuleGeometry args={[0.2, 0.3, 6, 12]} />
         <meshStandardMaterial color="#2E9E6A" roughness={0.7} />
@@ -937,6 +943,7 @@ function Elf({ seed }: { seed: number }) {
         <boxGeometry args={[0.32, 0.1, 0.22]} />
         <meshStandardMaterial color="#5A3A2E" />
       </mesh>
+      </ThemeCharacter>
     </group>
   )
 }
@@ -977,6 +984,7 @@ function SkatingElf() {
   })
   return (
     <group ref={ref} scale={0.8}>
+      <ThemeCharacter kind="elf">
       <mesh position={[0, 0.3, 0]}>
         <coneGeometry args={[0.22, 0.6, 8]} />
         <meshStandardMaterial color="#8B6CFF" />
@@ -993,6 +1001,7 @@ function SkatingElf() {
         <cylinderGeometry args={[0.04, 0.04, 0.9, 6]} />
         <meshStandardMaterial color="#FFC857" />
       </mesh>
+      </ThemeCharacter>
     </group>
   )
 }
@@ -1072,9 +1081,10 @@ function SceneFog() {
     const os = useOS.getState()
     const fog = scene.fog as THREE.Fog
     tmpV.set(0, 0, 0)
-    const c = new THREE.Color(os.grinch ? '#0d2a0a' : '#0A1330')
+    const palette = ASSET_PALETTES[useTheme.getState().theme]
+    const c = new THREE.Color(os.grinch ? '#0d2a0a' : palette.fog)
     fog.color.lerp(c, 1 - Math.pow(0.2, dt))
-    ;(scene.background as THREE.Color).lerp(os.grinch ? new THREE.Color('#06140a') : new THREE.Color('#060B1D'), 1 - Math.pow(0.2, dt))
+    ;(scene.background as THREE.Color).lerp(os.grinch ? new THREE.Color('#06140a') : new THREE.Color(palette.sky), 1 - Math.pow(0.2, dt))
   })
   return null
 }
@@ -1109,6 +1119,7 @@ function Moonlight() {
 }
 
 export function Village() {
+  const pixelTheme = useTheme(s => s.theme === 'pixel')
   const gameActive = useMinigames(s => !!s.session)
   const reducedMotion = useMinigames(s => s.reducedMotion)
   const launches = useOS((s) => s.launches)
@@ -1134,7 +1145,7 @@ export function Village() {
   }
 
   return (
-    <Canvas frameloop={gameActive ? 'never' : reducedMotion ? 'demand' : 'always'} shadows camera={{ position: [0, 12.5, 31], fov: 45 }} dpr={[1, 1.75]} gl={{ antialias: false, toneMapping: THREE.NoToneMapping }}>
+    <Canvas frameloop={gameActive ? 'never' : reducedMotion ? 'demand' : 'always'} shadows camera={{ position: [0, 12.5, 31], fov: 45 }} dpr={pixelTheme ? 0.4 : [1, 1.75]} gl={{ antialias: false, toneMapping: THREE.NoToneMapping }}>
       <color attach="background" args={['#060B1D']} />
       <fog attach="fog" args={['#0A1330', 32, 90]} />
       <SceneFog />

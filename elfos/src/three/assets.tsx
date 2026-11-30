@@ -1,6 +1,8 @@
 import { useGLTF } from '@react-three/drei'
 import { useMemo, type ComponentProps, type ReactNode } from 'react'
 import * as THREE from 'three'
+import { useTheme } from '../store/theme'
+import { themedCabin, themedModel } from './themeAssets'
 
 /** Kenney Holiday Kit (CC0) — https://kenney.nl/assets/holiday-kit */
 export const ASSET_BASE = `${import.meta.env.BASE_URL}models/holiday/`
@@ -54,8 +56,14 @@ export function setWindowGlow(v: number) {
 type ModelProps = Omit<ComponentProps<'group'>, 'children'> & { name: AssetName; shadows?: boolean; tint?: string }
 
 export function Model({ name, shadows = true, tint, ...props }: ModelProps) {
+  const theme = useTheme(s => s.theme)
   const { scene } = useGLTF(`${ASSET_BASE}${name}.glb`)
   const obj = useMemo(() => {
+    if (theme !== 'classic') {
+      const model = themedModel(theme, name, new THREE.Box3().setFromObject(scene)).clone(true)
+      model.traverse(obj => { if (obj instanceof THREE.Mesh) obj.castShadow = shadows })
+      return model
+    }
     scene.traverse((o) => {
       const m = o as THREE.Mesh
       if (m.isMesh && name.startsWith('cabin-window')) {
@@ -83,8 +91,8 @@ export function Model({ name, shadows = true, tint, ...props }: ModelProps) {
       }
     })
     return c
-  }, [scene, shadows, tint, name])
-  return <primitive object={obj} {...props} />
+  }, [scene, shadows, tint, name, theme])
+  return <primitive object={obj} dispose={null} {...props} />
 }
 
 type V3 = [number, number, number]
@@ -107,6 +115,13 @@ export const chimneyTop = (depth: number): V3 => [0.72, 2.45, -(depth - 1) / 2]
 
 /** Two cells wide, `depth` cells deep log cabin built from modular Kenney pieces. Front faces +z. */
 export function Cabin({ position = [0, 0, 0], rotation = 0, scale = 2.2, depth = 2, chimney = true, wreath = true, frontWindow = 'cabin-window-large', children }: CabinProps) {
+  const theme = useTheme(s => s.theme)
+  const replacement = useMemo(() => theme === 'classic' ? null : themedCabin(theme, depth, chimney).clone(true), [theme, depth, chimney])
+  if (replacement) return <group position={position} rotation={[0, rotation, 0]} scale={scale}>
+    <primitive object={replacement} dispose={null} />
+    {children}
+  </group>
+
   const zs = Array.from({ length: depth }, (_, i) => i - (depth - 1) / 2)
   const front = zs[zs.length - 1]
   const back = zs[0]

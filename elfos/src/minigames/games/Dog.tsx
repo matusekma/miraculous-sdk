@@ -4,9 +4,11 @@ import { clamp, createDog, dogStart, dogTarget, landing, launchDog, playerPositi
 import { point, scenePosition, useClock } from '../input'
 import { Slider } from './Controls'
 import { Block, HolidayModel, Ring, Scene, SceneLabel } from './Scene'
+import { ThemeCharacter } from '../../three/ThemeCharacter'
 
 function LowPolyDog({ x, y, returning, stride }: { x: number; y: number; returning: boolean; stride: number }) {
   return <group position={scenePosition(x, y, 26)} rotation={[-0.5, returning ? Math.PI : 0, 0]} scale={0.75}>
+    <ThemeCharacter kind="dog">
     <mesh position={[0, 20, 0]}><boxGeometry args={[56, 28, 24]} /><meshStandardMaterial color="#b98058" /></mesh>
     <mesh position={[29, 36, 0]}><boxGeometry args={[26, 26, 26]} /><meshStandardMaterial color="#ddb180" /></mesh>
     <mesh position={[45, 30, 0]}><boxGeometry args={[18, 12, 18]} /><meshStandardMaterial color="#d6a374" /></mesh>
@@ -18,6 +20,7 @@ function LowPolyDog({ x, y, returning, stride }: { x: number; y: number; returni
     </group>)}
     <mesh position={[23, 24, 0]}><boxGeometry args={[7, 28, 26]} /><meshStandardMaterial color="#3fe0c5" /></mesh>
     <mesh position={[-35, 30, 0]} rotation={[0, 0, -0.7]}><boxGeometry args={[8, 28, 8]} /><meshStandardMaterial color="#b98058" /></mesh>
+    </ThemeCharacter>
   </group>
 }
 

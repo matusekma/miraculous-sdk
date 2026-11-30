@@ -5,6 +5,7 @@ import { useFactory, workshopHealth } from '../store/factory'
 import { sfx } from '../lib/sfx'
 import { launchSleigh } from '../ai/jingle'
 import { Logo } from './Logo'
+import { ThemeSwitcher } from './ThemeSwitcher'
 
 const pad = (n: number) => String(Math.floor(n)).padStart(2, '0')
 
@@ -124,6 +125,7 @@ export function MenuBar() {
         <span className="mono">{Math.round(spirit)}%</span>
       </div>
       <span className="menubar__weather">❄ −18°C</span>
+      <ThemeSwitcher />
       <button className={`menubar__item notification-trigger ${unreadNotifications ? 'is-unread' : ''}`} aria-controls="notification-center" aria-expanded={notificationCenterOpen} aria-label={`Notification Center${unreadNotifications ? `, ${unreadNotifications} unread` : ''}`} onClick={() => setNotificationCenterOpen(!notificationCenterOpen)} title="Notification Center">
         📬{unreadNotifications ? <span>{unreadNotifications}</span> : null}
       </button>

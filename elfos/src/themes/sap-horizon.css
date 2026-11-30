@@ -1,0 +1,85 @@
+/**
+ * Copyright (c) 2012-2025 SAP SE or an SAP affiliate company and
+ * Theming Base Content contributors. Apache-2.0; see public/themes/sap/LICENSE.txt.
+ * Source: @sap-theming/theming-base-content 11.36.5, sap_horizon/css_variables.css.
+ * Modified for ElfOS: subset of official parameters, scoped to the SAP theme;
+ * font URLs point to locally vendored full-character-set WOFF2 files.
+ */
+@font-face {
+  font-family: '72'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('/themes/sap/fonts/72-Regular-full.woff2') format('woff2');
+}
+@font-face {
+  font-family: '72'; font-style: normal; font-weight: 600; font-display: swap;
+  src: url('/themes/sap/fonts/72-SemiboldDuplex-full.woff2') format('woff2');
+}
+@font-face {
+  font-family: '72'; font-style: normal; font-weight: 700 900; font-display: swap;
+  src: url('/themes/sap/fonts/72-Bold-full.woff2') format('woff2');
+}
+@font-face {
+  font-family: '72-SemiboldDuplex'; font-style: normal; font-weight: 400 900; font-display: swap;
+  src: url('/themes/sap/fonts/72-SemiboldDuplex-full.woff2') format('woff2');
+}
+
+:root[data-theme='sap'] {
+  --sapShell_Background: #eff1f2;
+  --sapBackgroundColor: #f5f6f7;
+  --sapTextColor: #131e29;
+  --sapPositiveTextColor: #256f3a;
+  --sapInformationColor: #0070f2;
+  --sapNegativeTextColor: #aa0808;
+  --sapCriticalTextColor: #b44f00;
+  --sapBrandColor: #0070f2;
+  --sapGroup_ContentBackground: #fff;
+  --sapList_Hover_Background: #eaecee;
+  --sapContent_LabelColor: #556b82;
+  --sapGroup_ContentBorderColor: #d9d9d9;
+  --sapButton_BorderColor: #bcc3ca;
+  --sapContent_Shadow0: 0 0 0.125rem 0 rgba(34,53,72,0.2), 0 0.125rem 0.25rem 0 rgba(34,53,72,0.2);
+  --sapGroup_BorderCornerRadius: .75rem;
+  --sapButton_BorderCornerRadius: .5rem;
+  --sapFontFamily: "72", "72full", Arial, Helvetica, sans-serif;
+  --sapShell_Navigation_Background: #fff;
+  --sapLinkColor: #0064d9;
+  --sapGroup_TitleBackground: #fff;
+  --sapGroup_TitleBorderColor: #a8b2bd;
+  --sapContent_Shadow2: 0 0 0 0.0625rem rgba(34,53,72,0.48), 0 0.625rem 1.875rem 0 rgba(34,53,72,0.25);
+  --sapList_Background: #fff;
+  --sapButton_Background: #fff;
+  --sapButton_TextColor: #0064d9;
+  --sapButton_BorderWidth: .0625rem;
+  --sapButton_FontFamily: "72-SemiboldDuplex", "72-SemiboldDuplexfull", "72", "72full", Arial, Helvetica, sans-serif;
+  --sapButton_Hover_Background: #eaecee;
+  --sapButton_Hover_BorderColor: #bcc3ca;
+  --sapButton_Hover_TextColor: #0064d9;
+  --sapButton_Active_Background: #fff;
+  --sapButton_Active_BorderColor: #0064d9;
+  --sapButton_Active_TextColor: #0064d9;
+  --sapButton_Selected_Background: #edf6ff;
+  --sapButton_Selected_BorderColor: #0064d9;
+  --sapButton_Selected_TextColor: #0064d9;
+  --sapButton_Emphasized_Background: #0070f2;
+  --sapButton_Emphasized_BorderColor: #0070f2;
+  --sapButton_Emphasized_TextColor: #fff;
+  --sapButton_Emphasized_FontWeight: bold;
+  --sapButton_Emphasized_Hover_Background: #0064d9;
+  --sapButton_Emphasized_Hover_BorderColor: #0064d9;
+  --sapButton_Emphasized_Hover_TextColor: #fff;
+  --sapButton_Emphasized_Active_Background: #fff;
+  --sapButton_Emphasized_Active_BorderColor: #0064d9;
+  --sapButton_Emphasized_Active_TextColor: #0064d9;
+  --sapField_Background: #fff;
+  --sapField_TextColor: #131e29;
+  --sapField_BorderWidth: .0625rem;
+  --sapField_BorderColor: #556b81;
+  --sapField_BorderCornerRadius: .25rem;
+  --sapField_Hover_BorderColor: #0064d9;
+  --sapContent_FocusColor: #0032a5;
+  --sapTile_Background: #fff;
+  --sapTile_Interactive_BorderColor: #b3b3b3;
+  --sapTile_BorderCornerRadius: 1rem;
+  --sapTile_Hover_Background: #eaecee;
+  --sapList_SelectionBorderColor: #0064d9;
+  --sapList_SelectionBackgroundColor: #ebf8ff;
+}
