@@ -1,0 +1,20 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+const raw={0:{1:1,3:2},1:{0:1,2:1},2:{1:1,3:1},3:{0:2,2:1}};
+for(const side of ['elf','goblin']) test(`JSONL ${side}: draft, tick echo, transit and clean game_over`,()=>{
+  const stat={side,graph:raw,n_nodes:4,my_units:[0],t_max:40,n_roadblocks:1,n_slow_tiles:1,slow_ticks:8,goblin_max_dwell:3,destroy_ticks:3,...(side==='elf'?{gift_dests:{0:2}}:{})};
+  const e={idx:0,node:0,transit:null},g={idx:0,node:3,transit:null,destroy_timer:0,dwell:3};
+  const own=side==='elf'?e:g;
+  const obs={tick:17,score:0,elves:[e],goblins:[g],my:[{...own,legal_targets:Object.keys(raw[own.node as keyof typeof raw]).map(Number)}],gifts:[{gid:0,status:'carried'}],roadblocks:[],slow_tiles:[],...(side==='elf'?{carrying:{0:[0]}}:{})};
+  const messages:unknown[]=[{type:'init',static:stat}];
+  if(side==='elf') messages.push({type:'loadout',view:{gift_ids:[0],n_elves:1}},{type:'slow_tiles',view:{n_slow_tiles:1,slow_ticks:8,carrying:{0:[0]}}},{type:'elf_starts',view:{n_elves:1,carrying:{0:[0]},goblin_starts:[3],roadblocks:[],default_starts:[0],slow_tiles:[]}});
+  else messages.push({type:'goblin_setup',view:{n_goblins:1,n_elves:1,n_roadblocks:1,default_starts:[3],slow_tiles:[]}});
+  messages.push({type:'obs',obs},{type:'obs',obs:{...obs,tick:18,my:[{...own,node:null,transit:{frm:0,to:3,progress:1,weight:2},legal_targets:[]}]}},{type:'game_over',result:{}});
+  const r=spawnSync(process.execPath,[new URL('../bot.ts',import.meta.url).pathname],{input:messages.map(m=>JSON.stringify(m)).join('\n')+'\n',encoding:'utf8',timeout:5000});
+  assert.equal(r.status,0,r.stderr);assert.equal(r.stderr,'');
+  const replies=r.stdout.trim().split('\n').map(s=>JSON.parse(s));
+  assert.equal(replies.length,messages.length-1);assert.equal(replies[0].type,'ready');
+  assert.equal(replies.at(-2).tick,17);assert.equal(replies.at(-1).tick,18);assert.deepEqual(replies.at(-1).moves,[null]);
+  const move=replies.at(-2).moves[0];assert.ok(move===null||obs.my[0].legal_targets.includes(move));
+});

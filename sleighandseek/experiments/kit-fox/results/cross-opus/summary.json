@@ -1,0 +1,122 @@
+{
+  "wins": 12,
+  "draws": 0,
+  "losses": 0,
+  "candidate_delivered": 1066,
+  "opponent_delivered": 753,
+  "normalized_margin": 0.18809657154282272,
+  "games": [
+    {
+      "seed": 0,
+      "candidate": 21,
+      "gifts": 46,
+      "opponent": 9
+    },
+    {
+      "seed": 1,
+      "candidate": 45,
+      "gifts": 92,
+      "opponent": 20
+    },
+    {
+      "seed": 2,
+      "candidate": 40,
+      "gifts": 64,
+      "opponent": 27
+    },
+    {
+      "seed": 3,
+      "candidate": 56,
+      "gifts": 89,
+      "opponent": 11
+    },
+    {
+      "seed": 4,
+      "candidate": 70,
+      "gifts": 135,
+      "opponent": 61
+    },
+    {
+      "seed": 5,
+      "candidate": 52,
+      "gifts": 89,
+      "opponent": 48
+    },
+    {
+      "seed": 6,
+      "candidate": 80,
+      "gifts": 120,
+      "opponent": 60
+    },
+    {
+      "seed": 7,
+      "candidate": 147,
+      "gifts": 272,
+      "opponent": 53
+    },
+    {
+      "seed": 8,
+      "candidate": 116,
+      "gifts": 187,
+      "opponent": 115
+    },
+    {
+      "seed": 9,
+      "candidate": 160,
+      "gifts": 230,
+      "opponent": 139
+    },
+    {
+      "seed": 10,
+      "candidate": 145,
+      "gifts": 240,
+      "opponent": 119
+    },
+    {
+      "seed": 11,
+      "candidate": 134,
+      "gifts": 230,
+      "opponent": 91
+    }
+  ],
+  "protocol": {
+    "candidate": {
+      "counts": {
+        "observations": 18323,
+        "echoed_action_ticks": 18323
+      },
+      "max_response_ms": {
+        "ready": 289.2018329584971,
+        "loadout": 13.558458012994379,
+        "slow_tiles": 0.19641598919406533,
+        "elf_starts": 212.3931249952875,
+        "action": 20.366167009342462,
+        "goblin_setup": 266.823582991492
+      },
+      "faults": {},
+      "forfeits": 0,
+      "stderr_processes": 0
+    },
+    "opponent": {
+      "counts": {
+        "observations": 18323,
+        "echoed_action_ticks": 18323
+      },
+      "max_response_ms": {
+        "ready": 86.61566599039361,
+        "goblin_setup": 622.3767909687012,
+        "action": 17.093958042096347,
+        "loadout": 95.4626250313595,
+        "slow_tiles": 0.31712499912828207,
+        "elf_starts": 103.86637499323115
+      },
+      "faults": {},
+      "forfeits": 0,
+      "stderr_processes": 0
+    }
+  },
+  "margin": 313,
+  "points": 12.0,
+  "valid": true,
+  "elapsed_seconds": 33.552804542006925
+}
