@@ -1,0 +1,131 @@
+/* The takeover deliberately has its own palette, independent of desktop themes. */
+.sleigh-secret { position: fixed; right: 10px; bottom: 10px; z-index: 5000; width: 32px; height: 32px; padding: 0; color: #c7ecf0; opacity: .16; font-size: 17px; border-radius: 50%; transition: opacity .2s, box-shadow .2s; }
+.sleigh-secret:hover, .sleigh-secret:focus-visible { opacity: 1; box-shadow: 0 0 24px #6ae2cb66; }
+.sleigh-secret:focus-visible, .sleigh-game button:focus-visible, .sleigh-reveal button:focus-visible, .sleigh-message button:focus-visible { outline: 2px solid #a7ffe5; outline-offset: 5px; }
+.sleigh-game, .sleigh-reveal, .sleigh-loading, .sleigh-message { position: fixed; inset: 0; width: 100%; height: 100%; color: #f8f4e9; font-family: 'Nunito', system-ui, sans-serif; cursor: default; background: #0b202a; }
+.sleigh-game { isolation: isolate; outline: 0; touch-action: none; }
+.sleigh-game h1, .sleigh-game h2, .sleigh-game p, .sleigh-reveal p { margin: 0; }
+.sleigh-game button, .sleigh-reveal button, .sleigh-message button, .sleigh-loading button { font-family: inherit; color: inherit; }
+.sleigh-viewport { position: absolute; inset: 0; cursor: crosshair; }
+.sleigh-hud { position: absolute; inset: 0; pointer-events: none; padding: 28px 32px; background: linear-gradient(#09232c66, transparent 25%, transparent 65%, #071c2b99); display: flex; flex-direction: column; }
+.sleigh-top { display: flex; align-items: flex-start; gap: 28px; text-shadow: 0 2px 12px #112638; }
+.sleigh-brand > span { font-size: 10px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
+.sleigh-brand h1 { font-family: Impact, 'Arial Narrow', sans-serif; font-size: 48px; letter-spacing: -.035em; font-weight: 900; line-height: 1; transform: skew(-5deg); text-shadow: 3px 3px 0 #13343f; }
+.sleigh-brand h1 span { color: #a4f2d6; }
+.sleigh-brand p { font: 9px ui-monospace, monospace; letter-spacing: .15em; margin-top: 7px; }
+.sleigh-stats { margin-left: auto; display: flex; flex-direction: column; align-items: flex-end; }
+.sleigh-stars { display: flex; gap: 5px; font-size: 23px; line-height: 1; color: #193744; -webkit-text-stroke: 1px #c6dfe5; }
+.sleigh-stars .lit { color: #ffe5a0; -webkit-text-stroke-color: #ffe5a0; }
+.sleigh-stats > b { font: 800 32px ui-monospace, monospace; letter-spacing: -.03em; margin-top: 7px; }
+.sleigh-stats > span { font-size: 8px; font-weight: 800; letter-spacing: .18em; }
+.sleigh-actions { display: flex; gap: 7px; pointer-events: auto; }
+.sleigh-actions button, .sleigh-loading button, .sleigh-message button { min-height: 38px; border: 1px solid #b8d7e655; background: #102d3ae6; padding: 8px 13px; border-radius: 5px; font-size: 11px; font-weight: 800; }
+.sleigh-actions button:hover { background: #294957; }
+.sleigh-mission { display: flex; align-items: center; gap: 12px; align-self: center; margin-top: 14px; padding: 12px 18px; background: #092430d9; border-left: 3px solid #a4f2d6; box-shadow: 0 8px 32px #0d233b1a; }
+.sleigh-mission-icon { font-size: 28px; color: #a4f2d6; }
+.sleigh-mission b { font-size: 13px; }
+.sleigh-mission p { font-size: 11px; color: #c1d6df; margin-top: 2px; }
+.sleigh-deliveries { font: bold 24px ui-monospace, monospace; text-align: center; padding-left: 16px; border-left: 1px solid #ffffff25; margin-left: 8px; }
+.sleigh-deliveries small { display: block; font-size: 7px; letter-spacing: .08em; }
+.sleigh-bottom { display: flex; align-items: flex-end; justify-content: space-between; margin-top: auto; gap: 24px; }
+.sleigh-map { position: relative; width: 174px; height: 174px; border: 3px solid #dae8e488; outline: 6px solid #0a253077; overflow: hidden; border-radius: 50%; }
+.sleigh-map canvas { width: 100%; height: 100%; }
+.sleigh-map > span { position: absolute; top: 3px; left: 50%; transform: translateX(-50%); font: 900 10px ui-monospace, monospace; }
+.sleigh-map-block > p { font: 8px ui-monospace, monospace; letter-spacing: .06em; margin-top: 15px; display: flex; align-items: center; gap: 6px; }
+.sleigh-map-block > p > span { margin-left: auto; color: #c5e3df; }
+.sleigh-map-block i { width: 5px; height: 5px; border-radius: 50%; background: #a4f2d6; }
+.sleigh-controls { padding-bottom: 2px; font-size: 10px; color: #e5eeee; text-shadow: 0 1px 5px #071c2b; }
+.sleigh-controls p { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.sleigh-controls kbd { color: #fff9eb; border: 1px solid #c1d5da66; background: #0b2434a6; border-radius: 3px; font: 8px ui-monospace, monospace; padding: 4px 6px; }
+.sleigh-controls .nova-ready { color: #a4f2d6; font: 8px ui-monospace, monospace; }
+.sleigh-speed { width: 208px; }
+.sleigh-speed > div:first-child { display: flex; justify-content: flex-end; align-items: baseline; gap: 8px; }
+.sleigh-speed b { font: italic 800 76px ui-monospace, monospace; line-height: 1; letter-spacing: -.08em; text-shadow: 0 3px 18px #102c3b55; }
+.sleigh-speed span { font: 9px ui-monospace, monospace; }
+.sleigh-boost { height: 5px; width: 100%; background: #e1f4f329; margin-top: 12px; transform: skew(-12deg); }
+.sleigh-boost i { display: block; height: 100%; background: #a4f2d6; transition: width .1s linear; box-shadow: 0 0 10px #80f1bc55; }
+.sleigh-speed p { font: 8px ui-monospace, monospace; letter-spacing: .06em; display: flex; justify-content: space-between; margin-top: 9px; }
+.sleigh-pause, .sleigh-loading, .sleigh-message { z-index: 10; display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 24px; }
+.sleigh-pause { position: absolute; inset: 0; background: #071925c9; backdrop-filter: blur(12px); }
+.sleigh-pause > div { width: min(360px, 100%); }
+.sleigh-eyebrow { font: 10px ui-monospace, monospace; letter-spacing: .22em; color: #a4f2d6; }
+.sleigh-pause h2 { font-family: Impact, 'Arial Narrow', sans-serif; font-size: 92px; line-height: 1.2; letter-spacing: -.03em; }
+.sleigh-pause p { color: #b9cdd7; margin: 0 0 28px; }
+.sleigh-pause button { display: block; width: 100%; padding: 14px; margin-top: 10px; border: 1px solid #aecad433; border-radius: 5px; background: #1b3645; font-weight: 800; }
+.sleigh-pause button.sleigh-primary { background: #a4f2d6; color: #102c38; }
+.sleigh-loading h2, .sleigh-message h1 { font-size: 30px; margin: 12px 0; }
+.sleigh-loading > span, .sleigh-message > span { font-size: 70px; color: #a4f2d6; }
+.sleigh-loading p, .sleigh-message p { max-width: 420px; color: #b9cdd7; margin: 0 0 22px; }
+.sleigh-touch { position: absolute; left: 16px; right: 16px; bottom: 18px; display: none; justify-content: space-between; pointer-events: none; }
+.sleigh-touch > div { display: flex; gap: 6px; align-items: flex-end; }
+.sleigh-touch button { pointer-events: auto; touch-action: none; user-select: none; width: 48px; height: 48px; border: 1px solid #a4f2d666; background: #102d3ac9; border-radius: 10px; font-size: 12px; font-weight: 900; }
+.sleigh-touch button:active { background: #497b70; }
+/* A single bloom, not repeated flashing. */
+.sleigh-reveal { overflow: hidden; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 46%, #183c4d, #080e20 65%); }
+.sleigh-reveal-exit { position: absolute; top: 28px; left: 28px; z-index: 4; color: #c1d6df !important; font-size: 12px; }
+.sleigh-flash { position: absolute; inset: 0; background: #d7fff1; pointer-events: none; animation: sleigh-light 1.6s ease-out both; }
+.sleigh-shockwave { position: absolute; width: 36vmin; height: 36vmin; border: 3px solid #a4f2d6; border-radius: 50%; box-shadow: 0 0 80px #3fe0c599, inset 0 0 80px #3fe0c577; animation: sleigh-wave 1.5s cubic-bezier(.1,.7,.2,1) both; pointer-events: none; }
+.sleigh-shards { position: absolute; left: 50%; top: 50%; pointer-events: none; }
+.sleigh-shards i { position: absolute; width: 8px; height: 18px; background: var(--color); animation: sleigh-shard 1.9s cubic-bezier(.12,.8,.2,1) both; }
+.sleigh-reveal-content { z-index: 2; display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%; padding: 24px; }
+.sleigh-portal { display: flex; flex-direction: column; align-items: center; padding: 12px 28px 28px; border-radius: 28px; animation: sleigh-logo 1.2s cubic-bezier(.16,1,.3,1) both; transition: filter .25s; }
+.sleigh-portal:hover { filter: drop-shadow(0 0 30px #3fe0c566); }
+.sleigh-portal > strong { font-size: clamp(64px, 12vw, 106px); line-height: 1; font-weight: 900; letter-spacing: -.08em; margin-top: -12px; }
+.sleigh-portal > strong > span { font-weight: 300; color: #a4f2d6; }
+.sleigh-portal-cta { margin-top: 28px; font: 10px ui-monospace, monospace; letter-spacing: .18em; color: #fff2ca; border-bottom: 1px solid #a4f2d65c; padding-bottom: 8px; }
+.sleigh-reveal-content > p { font-size: 13px; color: #c1d6df; margin-top: 12px; }
+.sleigh-reveal-edition { font: 8px ui-monospace, monospace; letter-spacing: .2em; color: #7795a7; margin-top: 48px; }
+@keyframes sleigh-light { 0% { opacity: .92; } 100% { opacity: 0; } }
+@keyframes sleigh-wave { 0% { transform: scale(.1); opacity: 1; } 100% { transform: scale(6); opacity: 0; } }
+@keyframes sleigh-shard { 0% { transform: translate(0,0) scale(0); opacity: 1; } 60% { opacity: .8; } 100% { transform: translate(var(--dx),var(--dy)) rotate(var(--spin)); opacity: 0; } }
+@keyframes sleigh-logo { 0% { transform: scale(.08) rotate(-18deg); opacity: 0; } 55% { opacity: 1; } 100% { transform: scale(1) rotate(0); opacity: 1; } }
+@media (max-width: 850px) {
+  .sleigh-hud { padding: 18px; }
+  .sleigh-top { gap: 12px; }
+  .sleigh-brand h1 { font-size: 34px; }
+  .sleigh-stats > b { font-size: 25px; }
+  .sleigh-stars { font-size: 17px; }
+  .sleigh-actions { flex-direction: column-reverse; }
+  .sleigh-actions button { padding: 5px 8px; min-height: 32px; font-size: 9px; }
+  .sleigh-controls { display: none; }
+  .sleigh-speed { width: 155px; }
+  .sleigh-speed b { font-size: 58px; }
+  .sleigh-map { width: 130px; height: 130px; }
+  .sleigh-mission { margin-top: 12px; padding: 8px 12px; }
+  .sleigh-mission p { font-size: 9px; max-width: 220px; }
+}
+@media (pointer: coarse), (max-width: 650px) {
+  .sleigh-touch { display: flex; }
+  .sleigh-bottom { margin-bottom: 72px; }
+  .sleigh-controls { display: none; }
+  .sleigh-map { width: 105px; height: 105px; }
+  .sleigh-speed { width: 130px; }
+  .sleigh-speed b { font-size: 48px; }
+  .sleigh-mission { align-self: flex-start; max-width: 100%; }
+  .sleigh-mission-icon { display: none; }
+  .sleigh-map-block > p { font-size: 7px; }
+  .sleigh-map-block > p > span { display: none; }
+}
+@media (max-width: 440px) {
+  .sleigh-hud { padding: 14px; }
+  .sleigh-brand h1 { font-size: 30px; }
+  .sleigh-brand > span, .sleigh-brand p { font-size: 7px; }
+  .sleigh-stats > b { font-size: 20px; }
+  .sleigh-stars { font-size: 14px; gap: 2px; }
+  .sleigh-stats > span { font-size: 6px; }
+  .sleigh-touch { left: 10px; right: 10px; }
+  .sleigh-touch > div { gap: 3px; }
+  .sleigh-touch button { width: 42px; height: 46px; font-size: 10px; }
+  .sleigh-reveal-content > .sleigh-eyebrow { font-size: 8px; }
+}
+@media (max-height: 560px) {
+  .sleigh-mission { display: none; }
+  .sleigh-map { width: 90px; height: 90px; }
+  .sleigh-portal svg { width: 130px; height: 130px; }
+  .sleigh-reveal-edition { margin-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sleigh-flash, .sleigh-shockwave, .sleigh-shards { display: none; }
+  .sleigh-portal { animation: none; }
+  .sleigh-secret, .sleigh-portal, .sleigh-boost i { transition: none; }
+}

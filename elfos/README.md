@@ -25,6 +25,34 @@ npm run dev          # http://localhost:5199
 8. **Time Machine** (menubar): drag from July to Launch Night — the OS changes mood.
 9. Easter egg: Konami code (↑↑↓↓←→←→BA) or `grinch` in elfsh → Grinch intrusion mini-game.
 
+## Secret: Sleigh City
+
+Click the faint **snowflake in the bottom-right corner** of the desktop. The screen
+lights up and the original ElfOS logo bursts into view. Click that logo to replace
+the desktop with **Sleigh City**, a full-screen, third-person 3D arcade driving game.
+
+Drive Santa’s sleigh through a snowy city with traffic, solid buildings, holiday
+trees, and a live minimap. Shoot candy at glowing gift boxes for Christmas cheer.
+
+| Control | Action |
+| --- | --- |
+| WASD / arrows | Accelerate, reverse, steer |
+| Shift | Reindeer boost |
+| Mouse / Q, E | Aim around the sleigh |
+| Click / Space | Shoot candy |
+| C | 360° candy nova (3-second cooldown) |
+| R | Reset sleigh position |
+| Escape | Pause / resume |
+
+Touch screens have on-screen driving, boost, fire, and nova buttons. **Exit to ElfOS**
+restores the desktop’s stored windows and workshop data; component-local UI state
+(such as an unsent draft) resets. Game scores reset when you leave. The desktop and
+its simulation are unmounted during the takeover; the game is lazy-loaded only
+after clicking the reveal. Reduced-motion settings remove the reveal explosion.
+
+Uses the existing Three.js stack and local CC0 Holiday Kit assets; no new downloads
+or dependencies. See [feature notes and validation](docs/sleigh-city.md).
+
 ## Themes
 
 Open **Themes** in the menu bar to switch the whole desktop without resetting open
