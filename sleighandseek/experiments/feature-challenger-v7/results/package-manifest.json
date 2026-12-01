@@ -1,0 +1,42 @@
+{
+  "archive": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/candidate-upload.zip",
+  "bytes": 45124,
+  "sha256": "29bf8aad9beb1ebcd63d7e24423d7b8d9bcde0a0390fe17376f03053b4274b6e",
+  "archive_smoke": {
+    "elf": "pass",
+    "goblin": "pass"
+  },
+  "files": {
+    "README.md": "6f7056e31804e67ef2dd7493f2b9b829e9cd7533220a6932b8ca8da23b9f7b4e",
+    "bot.ts": "842dc5224419f7279c03e32d455cf4427347bfd54dcfa3f4d8e7eb32b9ef1032",
+    "features/elf.feature": "ead50f3d0d6c4aaa9ce8d242a3bae847f13ca7f1e039d171324034f87b5fa980",
+    "features/goblin.feature": "6accdad55549e1865a64c829b800200007d1d3f20a0cd7a5d52d6a4e885ecc7e",
+    "package.json": "332b4c5de270baabf7397be0d36fd885058433c9e022c356fe465e571a308c6e",
+    "src/arrival-envelope.ts": "e60bab9d5bea2bd4452f1e5759af4d3eb46b336689159d777f22d90c5b76f9be",
+    "src/assignment.ts": "64e8ee23030f8c10a81fa4191418a69b61443f3d24f57547220ab5e3adba6a78",
+    "src/danger-routing.ts": "8f05456deaaa3bede031388273bb6a767a224eb09bad005f69b517dc9883640a",
+    "src/danger.ts": "39746231e82f64804fc0bec8669bae11ca0d80309524b6cbe10ad1a66583b430",
+    "src/draft.ts": "dcc9889a9b7f6542ac6d121bbe86a604a8b3b5d7a0682ecf7cbbc8a8958d5f52",
+    "src/elf.ts": "0ddb1662a552cd593d36b8cefb1c2bd572e4c602a7d56eab366117889d116862",
+    "src/generated/feature-config.ts": "8bfcfdef46c7493dc9b11c383390b13f42de15fcdde5072c9069667bf5b22d6a",
+    "src/goblin.ts": "570f2395a39f5db032be37c4e6902f06d7da74166c3f205813cd284ec552dc7d",
+    "src/graph.ts": "edf48bf208d6e757f86c74e86499d680c7419ab83f579b5050657276eaf947ab",
+    "src/policy.ts": "fa2798b95987e508b68c07c5cbb0e18b5d11f9e621b3f62963587ae0ce630e26",
+    "src/strategy.ts": "4584c72684c01097a5d105bc82cf66260fe3aca1a05cf4009656c100ad928129",
+    "src/timed-routing.ts": "7e7968773579111a0b7de62e91f779dba2c7f22d1915e6e9602a8bcf97bd427f",
+    "src/types.ts": "659ce7e3e4e3708a268c5827ee582c38cbd89882eff17084f146c08f24407f6d",
+    "test/algorithms.test.ts": "3818b7e04b3e33c6b5ddf68c040e96be18d285ba0dafdcecb9915a4d1d2cacad",
+    "test/compiler.test.ts": "efd967a56f23f2e5cf8c611ffb9715146811cb068511526e18b3fbf68ddb67da",
+    "test/elf-equivalence.test.ts": "fcabc49a407883b5f9ea9f262894315618b7da53ac7b9880629ed27fd1b1c3a8",
+    "test/goblin-v5.test.ts": "a35c46c13a37f96b593e6d79e2a2836a98e768861f3b2c160decc92406a63d5c",
+    "test/protocol.test.ts": "c9a627aadeb5f00a074643cf347c3b22d269754c67c9de575e728e62442aa93e",
+    "test/timing.test.ts": "45b2ae90e5a3b12062f9a57a6c1885070dbd42976d1e254f58a4f313635c81a1",
+    "test/v4.test.ts": "4aca2b50c9a8df56c27e27a5d9237c031c243a51fd247a9c1fca6396796abf67",
+    "test/v6-boundaries.test.ts": "dc073ea8327d8303fa7da54a91288299a36e0bb12bd7a62ac0ce10514d098b4b",
+    "test/v6.test.ts": "276dad8f510543f8e02f5a6c9d042d3614c9fdc58c83a170436de6ee0b59e84e",
+    "test/v7.test.ts": "69b4f10a65755e285c54e57eb5da56f781f774d703ef1225681cf48503ec11b4",
+    "tools/compiler.ts": "b0e0bbb36142a4240ac1ad0aa7943ee1d8aeb53ef31173fd166112f07e1af1ec",
+    "tools/generate.ts": "96a9f4bbfd51268a6dbe7db36fb3afd99671a86895dd012feb7bb62f7079342d",
+    "tsconfig.json": "87bfb52293218f99a4a894157d11a4016baf927d539aff193cb26783e070fe28"
+  }
+}

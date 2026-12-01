@@ -1,0 +1,26 @@
+✔ elf JSONL smoke echoes every tick and exits cleanly (198.363916ms)
+✔ goblin JSONL smoke echoes every tick and exits cleanly (182.681ms)
+✔ move ordering follows obs.my, transit is inert, dwell limit is respected (5.822917ms)
+✔ Goblin never accesses private cargo destinations ownership or gift fields (0.990042ms)
+✔ Elf switches for cargo, threats, heavy cargo, slow roads, detours, clock, loops and learned pursuit (0.156417ms)
+✔ Goblin switches only on public clock trajectory repetition commitment and shortcuts (0.066792ms)
+✔ opposite-road crossing uses compiled finite loss and ignores busy Goblins (0.202375ms)
+✔ compiled numeric feature changes alter live mode decisions (0.056792ms)
+✔ Goblin construction ignores even injected destination getters (0.134542ms)
+✔ per-tick route expansions stay within configured deterministic limit (0.263792ms)
+✔ runtime imports are contained and never parse feature files or use fs (2.870792ms)
+✔ all-goal A* settles every goal at the independent nonnegative-cost optimum (1.04325ms)
+✔ danger all-goal A* keeps its base heuristic admissible and reproduces shortest paths without hunters (0.304917ms)
+✔ all-goal A* rejects negative danger and never claims an unsettled goal (0.167875ms)
+✔ public danger uses weighted transit ETA busy timers heading projection and opposite roads (0.202375ms)
+✔ roadblock detours add only finite nonnegative danger cost (0.430667ms)
+✔ adaptive empty-cargo count is generic bounded and preserves delivery capacity (0.229208ms)
+✔ decoy role responds to public pressure clock and remaining loaded capacity (0.056875ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 613.760792

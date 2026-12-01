@@ -1,0 +1,10 @@
+{
+  "name": "sleigh-seek-feature-challenger-v8",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node tools/generate.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}

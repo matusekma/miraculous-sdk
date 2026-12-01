@@ -1,0 +1,2258 @@
+{
+  "decision": "selected catch-budget; rejected regressing danger-all-goal variants",
+  "runtime_sha256": {
+    "bot.ts": "842dc5224419f7279c03e32d455cf4427347bfd54dcfa3f4d8e7eb32b9ef1032",
+    "src/arrival-envelope.ts": "e60bab9d5bea2bd4452f1e5759af4d3eb46b336689159d777f22d90c5b76f9be",
+    "src/assignment.ts": "64e8ee23030f8c10a81fa4191418a69b61443f3d24f57547220ab5e3adba6a78",
+    "src/danger-routing.ts": "8f05456deaaa3bede031388273bb6a767a224eb09bad005f69b517dc9883640a",
+    "src/danger.ts": "39746231e82f64804fc0bec8669bae11ca0d80309524b6cbe10ad1a66583b430",
+    "src/draft.ts": "dcc9889a9b7f6542ac6d121bbe86a604a8b3b5d7a0682ecf7cbbc8a8958d5f52",
+    "src/elf.ts": "0ddb1662a552cd593d36b8cefb1c2bd572e4c602a7d56eab366117889d116862",
+    "src/generated/feature-config.ts": "8bfcfdef46c7493dc9b11c383390b13f42de15fcdde5072c9069667bf5b22d6a",
+    "src/goblin.ts": "570f2395a39f5db032be37c4e6902f06d7da74166c3f205813cd284ec552dc7d",
+    "src/graph.ts": "edf48bf208d6e757f86c74e86499d680c7419ab83f579b5050657276eaf947ab",
+    "src/policy.ts": "fa2798b95987e508b68c07c5cbb0e18b5d11f9e621b3f62963587ae0ce630e26",
+    "src/strategy.ts": "4584c72684c01097a5d105bc82cf66260fe3aca1a05cf4009656c100ad928129",
+    "src/timed-routing.ts": "7e7968773579111a0b7de62e91f779dba2c7f22d1915e6e9602a8bcf97bd427f",
+    "src/types.ts": "659ce7e3e4e3708a268c5827ee582c38cbd89882eff17084f146c08f24407f6d"
+  },
+  "groups": {
+    "fixed": {
+      "final-fixed-astra": {
+        "wins": 11,
+        "draws": 0,
+        "losses": 1,
+        "candidate_delivered": 1164,
+        "opponent_delivered": 858,
+        "margin": 306,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 31,
+            "opponent_delivered": 17,
+            "gifts": 46,
+            "winner": "candidate"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 36,
+            "opponent_delivered": 39,
+            "gifts": 92,
+            "winner": "opponent"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 45,
+            "opponent_delivered": 29,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 62,
+            "opponent_delivered": 40,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 87,
+            "opponent_delivered": 54,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 61,
+            "opponent_delivered": 51,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 84,
+            "opponent_delivered": 68,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 151,
+            "opponent_delivered": 101,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 160,
+            "opponent_delivered": 90,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 180,
+            "opponent_delivered": 128,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 145,
+            "opponent_delivered": 135,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 122,
+            "opponent_delivered": 106,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 14855,
+            "echoed_action_ticks": 14855
+          },
+          "max_response_ms": {
+            "ready": 577.4369170030695,
+            "loadout": 12.753125003655441,
+            "slow_tiles": 0.37345899909269065,
+            "elf_starts": 441.76133399741957,
+            "action": 26.25991599779809,
+            "goblin_setup": 819.9465840007178
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-fixed-feature-challenger": {
+        "wins": 11,
+        "draws": 1,
+        "losses": 0,
+        "candidate_delivered": 1154,
+        "opponent_delivered": 819,
+        "margin": 335,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 31,
+            "opponent_delivered": 18,
+            "gifts": 46,
+            "winner": "candidate"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 39,
+            "opponent_delivered": 39,
+            "gifts": 92,
+            "winner": "draw"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 50,
+            "opponent_delivered": 29,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 64,
+            "opponent_delivered": 40,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 76,
+            "opponent_delivered": 55,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 60,
+            "opponent_delivered": 41,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 90,
+            "opponent_delivered": 70,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 141,
+            "opponent_delivered": 81,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 139,
+            "opponent_delivered": 80,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 174,
+            "opponent_delivered": 131,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 160,
+            "opponent_delivered": 119,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 130,
+            "opponent_delivered": 116,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 15055,
+            "echoed_action_ticks": 15055
+          },
+          "max_response_ms": {
+            "ready": 646.774083004857,
+            "loadout": 13.76541599893244,
+            "slow_tiles": 0.48387500282842666,
+            "elf_starts": 418.2044999979553,
+            "action": 21.84599999600323,
+            "goblin_setup": 456.46691599540645
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-fixed-feature-challenger-v2": {
+        "wins": 11,
+        "draws": 0,
+        "losses": 1,
+        "candidate_delivered": 1160,
+        "opponent_delivered": 854,
+        "margin": 306,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 37,
+            "opponent_delivered": 15,
+            "gifts": 46,
+            "winner": "candidate"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 35,
+            "opponent_delivered": 29,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 42,
+            "opponent_delivered": 27,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 63,
+            "opponent_delivered": 43,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 67,
+            "opponent_delivered": 70,
+            "gifts": 135,
+            "winner": "opponent"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 66,
+            "opponent_delivered": 46,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 88,
+            "opponent_delivered": 65,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 156,
+            "opponent_delivered": 89,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 149,
+            "opponent_delivered": 87,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 174,
+            "opponent_delivered": 135,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 154,
+            "opponent_delivered": 134,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 129,
+            "opponent_delivered": 114,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 15612,
+            "echoed_action_ticks": 15612
+          },
+          "max_response_ms": {
+            "ready": 601.4716669960762,
+            "loadout": 14.174458003253676,
+            "slow_tiles": 1.9260830013081431,
+            "elf_starts": 460.1936660037609,
+            "action": 34.16733299673069,
+            "goblin_setup": 439.28866700298386
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-fixed-feature-challenger-v3": {
+        "wins": 11,
+        "draws": 0,
+        "losses": 1,
+        "candidate_delivered": 1056,
+        "opponent_delivered": 793,
+        "margin": 263,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 31,
+            "opponent_delivered": 25,
+            "gifts": 46,
+            "winner": "candidate"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 51,
+            "opponent_delivered": 35,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 31,
+            "opponent_delivered": 24,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 57,
+            "opponent_delivered": 43,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 86,
+            "opponent_delivered": 39,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 44,
+            "opponent_delivered": 51,
+            "gifts": 89,
+            "winner": "opponent"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 80,
+            "opponent_delivered": 72,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 114,
+            "opponent_delivered": 60,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 122,
+            "opponent_delivered": 99,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 166,
+            "opponent_delivered": 126,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 139,
+            "opponent_delivered": 104,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 135,
+            "opponent_delivered": 115,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 14168,
+            "echoed_action_ticks": 14168
+          },
+          "max_response_ms": {
+            "ready": 673.7239159992896,
+            "loadout": 12.457915996492375,
+            "slow_tiles": 1.0221249976893887,
+            "elf_starts": 424.2154169987771,
+            "action": 53.84333300025901,
+            "goblin_setup": 496.0076659990591
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-fixed-feature-challenger-v4": {
+        "wins": 12,
+        "draws": 0,
+        "losses": 0,
+        "candidate_delivered": 1056,
+        "opponent_delivered": 855,
+        "margin": 201,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 31,
+            "opponent_delivered": 25,
+            "gifts": 46,
+            "winner": "candidate"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 51,
+            "opponent_delivered": 40,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 31,
+            "opponent_delivered": 24,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 57,
+            "opponent_delivered": 47,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 86,
+            "opponent_delivered": 57,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 44,
+            "opponent_delivered": 41,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 80,
+            "opponent_delivered": 74,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 114,
+            "opponent_delivered": 75,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 122,
+            "opponent_delivered": 99,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 166,
+            "opponent_delivered": 138,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 139,
+            "opponent_delivered": 112,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 135,
+            "opponent_delivered": 123,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 13698,
+            "echoed_action_ticks": 13698
+          },
+          "max_response_ms": {
+            "ready": 562.3222499998519,
+            "loadout": 18.850417000066955,
+            "slow_tiles": 0.7145409981603734,
+            "elf_starts": 399.9921659997199,
+            "action": 24.112375002005138,
+            "goblin_setup": 460.496959000011
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-fixed-feature-challenger-v5-goblin": {
+        "wins": 12,
+        "draws": 0,
+        "losses": 0,
+        "candidate_delivered": 1044,
+        "opponent_delivered": 855,
+        "margin": 189,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 31,
+            "opponent_delivered": 25,
+            "gifts": 46,
+            "winner": "candidate"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 51,
+            "opponent_delivered": 40,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 31,
+            "opponent_delivered": 24,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 57,
+            "opponent_delivered": 47,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 74,
+            "opponent_delivered": 57,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 44,
+            "opponent_delivered": 41,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 80,
+            "opponent_delivered": 74,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 114,
+            "opponent_delivered": 75,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 122,
+            "opponent_delivered": 99,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 166,
+            "opponent_delivered": 138,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 139,
+            "opponent_delivered": 112,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 135,
+            "opponent_delivered": 123,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 13602,
+            "echoed_action_ticks": 13602
+          },
+          "max_response_ms": {
+            "ready": 628.038667004148,
+            "loadout": 18.031499996141065,
+            "slow_tiles": 0.6741670003975742,
+            "elf_starts": 398.59408299525967,
+            "action": 49.33454100682866,
+            "goblin_setup": 438.8802500034217
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "05-final-opus-v2": {
+        "wins": 11,
+        "draws": 1,
+        "losses": 0,
+        "candidate_delivered": 1108,
+        "opponent_delivered": 971,
+        "margin": 137,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 29,
+            "opponent_delivered": 29,
+            "gifts": 46,
+            "winner": "draw"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 46,
+            "opponent_delivered": 39,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 35,
+            "opponent_delivered": 28,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 57,
+            "opponent_delivered": 51,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 81,
+            "opponent_delivered": 69,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 57,
+            "opponent_delivered": 45,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 86,
+            "opponent_delivered": 79,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 165,
+            "opponent_delivered": 140,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 120,
+            "opponent_delivered": 98,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 156,
+            "opponent_delivered": 144,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 156,
+            "opponent_delivered": 138,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 120,
+            "opponent_delivered": 111,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 14014,
+            "echoed_action_ticks": 14014
+          },
+          "max_response_ms": {
+            "ready": 633.7741250026738,
+            "loadout": 13.171833001251798,
+            "slow_tiles": 1.026082994940225,
+            "elf_starts": 559.9299170062295,
+            "action": 24.757042003329843,
+            "goblin_setup": 580.9828330020537
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-fixed-sol56": {
+        "wins": 12,
+        "draws": 0,
+        "losses": 0,
+        "candidate_delivered": 1601,
+        "opponent_delivered": 792,
+        "margin": 809,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 41,
+            "opponent_delivered": 18,
+            "gifts": 46,
+            "winner": "candidate"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 74,
+            "opponent_delivered": 27,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 61,
+            "opponent_delivered": 36,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 87,
+            "opponent_delivered": 30,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 94,
+            "opponent_delivered": 57,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 87,
+            "opponent_delivered": 44,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 110,
+            "opponent_delivered": 54,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 258,
+            "opponent_delivered": 104,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 177,
+            "opponent_delivered": 87,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 221,
+            "opponent_delivered": 121,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 184,
+            "opponent_delivered": 118,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 207,
+            "opponent_delivered": 96,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 17957,
+            "echoed_action_ticks": 17957
+          },
+          "max_response_ms": {
+            "ready": 631.4019999990705,
+            "loadout": 25.08908299932955,
+            "slow_tiles": 0.48799999785842374,
+            "elf_starts": 34.603749998495914,
+            "action": 25.53766599885421,
+            "goblin_setup": 492.1461249978165
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-fixed-sol61": {
+        "wins": 12,
+        "draws": 0,
+        "losses": 0,
+        "candidate_delivered": 1403,
+        "opponent_delivered": 820,
+        "margin": 583,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 35,
+            "opponent_delivered": 13,
+            "gifts": 46,
+            "winner": "candidate"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 68,
+            "opponent_delivered": 25,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 60,
+            "opponent_delivered": 29,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 70,
+            "opponent_delivered": 37,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 89,
+            "opponent_delivered": 67,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 80,
+            "opponent_delivered": 45,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 95,
+            "opponent_delivered": 65,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 193,
+            "opponent_delivered": 95,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 168,
+            "opponent_delivered": 92,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 205,
+            "opponent_delivered": 122,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 176,
+            "opponent_delivered": 114,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 164,
+            "opponent_delivered": 116,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 15934,
+            "echoed_action_ticks": 15934
+          },
+          "max_response_ms": {
+            "ready": 593.0881249951199,
+            "loadout": 17.956125004275236,
+            "slow_tiles": 0.36354100302560255,
+            "elf_starts": 65.98083299468271,
+            "action": 21.587667004496325,
+            "goblin_setup": 473.09312500146916
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      }
+    },
+    "heldout": {
+      "final-heldout-feature-challenger-v4": {
+        "wins": 11,
+        "draws": 0,
+        "losses": 1,
+        "candidate_delivered": 1200,
+        "opponent_delivered": 1029,
+        "margin": 171,
+        "valid": true,
+        "games": [
+          {
+            "seed": 12,
+            "candidate_delivered": 52,
+            "opponent_delivered": 41,
+            "gifts": 75,
+            "winner": "candidate"
+          },
+          {
+            "seed": 13,
+            "candidate_delivered": 18,
+            "opponent_delivered": 17,
+            "gifts": 73,
+            "winner": "candidate"
+          },
+          {
+            "seed": 14,
+            "candidate_delivered": 21,
+            "opponent_delivered": 18,
+            "gifts": 39,
+            "winner": "candidate"
+          },
+          {
+            "seed": 15,
+            "candidate_delivered": 97,
+            "opponent_delivered": 71,
+            "gifts": 134,
+            "winner": "candidate"
+          },
+          {
+            "seed": 16,
+            "candidate_delivered": 75,
+            "opponent_delivered": 79,
+            "gifts": 137,
+            "winner": "opponent"
+          },
+          {
+            "seed": 17,
+            "candidate_delivered": 100,
+            "opponent_delivered": 87,
+            "gifts": 149,
+            "winner": "candidate"
+          },
+          {
+            "seed": 18,
+            "candidate_delivered": 124,
+            "opponent_delivered": 94,
+            "gifts": 173,
+            "winner": "candidate"
+          },
+          {
+            "seed": 19,
+            "candidate_delivered": 84,
+            "opponent_delivered": 75,
+            "gifts": 151,
+            "winner": "candidate"
+          },
+          {
+            "seed": 20,
+            "candidate_delivered": 99,
+            "opponent_delivered": 82,
+            "gifts": 167,
+            "winner": "candidate"
+          },
+          {
+            "seed": 21,
+            "candidate_delivered": 165,
+            "opponent_delivered": 127,
+            "gifts": 231,
+            "winner": "candidate"
+          },
+          {
+            "seed": 22,
+            "candidate_delivered": 153,
+            "opponent_delivered": 151,
+            "gifts": 304,
+            "winner": "candidate"
+          },
+          {
+            "seed": 23,
+            "candidate_delivered": 212,
+            "opponent_delivered": 187,
+            "gifts": 292,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 11705,
+            "echoed_action_ticks": 11705
+          },
+          "max_response_ms": {
+            "ready": 618.3774160017492,
+            "loadout": 17.955875002371613,
+            "slow_tiles": 2.6756250008475035,
+            "elf_starts": 429.8772080001072,
+            "action": 24.08474999538157,
+            "goblin_setup": 478.64070799550973
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-heldout-feature-challenger-v5-goblin": {
+        "wins": 11,
+        "draws": 0,
+        "losses": 1,
+        "candidate_delivered": 1198,
+        "opponent_delivered": 1029,
+        "margin": 169,
+        "valid": true,
+        "games": [
+          {
+            "seed": 12,
+            "candidate_delivered": 52,
+            "opponent_delivered": 41,
+            "gifts": 75,
+            "winner": "candidate"
+          },
+          {
+            "seed": 13,
+            "candidate_delivered": 18,
+            "opponent_delivered": 17,
+            "gifts": 73,
+            "winner": "candidate"
+          },
+          {
+            "seed": 14,
+            "candidate_delivered": 21,
+            "opponent_delivered": 18,
+            "gifts": 39,
+            "winner": "candidate"
+          },
+          {
+            "seed": 15,
+            "candidate_delivered": 97,
+            "opponent_delivered": 71,
+            "gifts": 134,
+            "winner": "candidate"
+          },
+          {
+            "seed": 16,
+            "candidate_delivered": 72,
+            "opponent_delivered": 79,
+            "gifts": 137,
+            "winner": "opponent"
+          },
+          {
+            "seed": 17,
+            "candidate_delivered": 101,
+            "opponent_delivered": 87,
+            "gifts": 149,
+            "winner": "candidate"
+          },
+          {
+            "seed": 18,
+            "candidate_delivered": 124,
+            "opponent_delivered": 94,
+            "gifts": 173,
+            "winner": "candidate"
+          },
+          {
+            "seed": 19,
+            "candidate_delivered": 84,
+            "opponent_delivered": 75,
+            "gifts": 151,
+            "winner": "candidate"
+          },
+          {
+            "seed": 20,
+            "candidate_delivered": 99,
+            "opponent_delivered": 82,
+            "gifts": 167,
+            "winner": "candidate"
+          },
+          {
+            "seed": 21,
+            "candidate_delivered": 165,
+            "opponent_delivered": 127,
+            "gifts": 231,
+            "winner": "candidate"
+          },
+          {
+            "seed": 22,
+            "candidate_delivered": 153,
+            "opponent_delivered": 151,
+            "gifts": 304,
+            "winner": "candidate"
+          },
+          {
+            "seed": 23,
+            "candidate_delivered": 212,
+            "opponent_delivered": 187,
+            "gifts": 292,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 11770,
+            "echoed_action_ticks": 11770
+          },
+          "max_response_ms": {
+            "ready": 681.3206660008291,
+            "loadout": 22.569875000044703,
+            "slow_tiles": 1.2692090022028424,
+            "elf_starts": 386.0621249987162,
+            "action": 22.72695799911162,
+            "goblin_setup": 449.12945899704937
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-heldout-opus5.5-v2": {
+        "wins": 9,
+        "draws": 0,
+        "losses": 3,
+        "candidate_delivered": 1218,
+        "opponent_delivered": 1107,
+        "margin": 111,
+        "valid": true,
+        "games": [
+          {
+            "seed": 12,
+            "candidate_delivered": 47,
+            "opponent_delivered": 48,
+            "gifts": 75,
+            "winner": "opponent"
+          },
+          {
+            "seed": 13,
+            "candidate_delivered": 22,
+            "opponent_delivered": 19,
+            "gifts": 73,
+            "winner": "candidate"
+          },
+          {
+            "seed": 14,
+            "candidate_delivered": 17,
+            "opponent_delivered": 20,
+            "gifts": 39,
+            "winner": "opponent"
+          },
+          {
+            "seed": 15,
+            "candidate_delivered": 88,
+            "opponent_delivered": 89,
+            "gifts": 134,
+            "winner": "opponent"
+          },
+          {
+            "seed": 16,
+            "candidate_delivered": 73,
+            "opponent_delivered": 64,
+            "gifts": 137,
+            "winner": "candidate"
+          },
+          {
+            "seed": 17,
+            "candidate_delivered": 100,
+            "opponent_delivered": 90,
+            "gifts": 149,
+            "winner": "candidate"
+          },
+          {
+            "seed": 18,
+            "candidate_delivered": 124,
+            "opponent_delivered": 110,
+            "gifts": 173,
+            "winner": "candidate"
+          },
+          {
+            "seed": 19,
+            "candidate_delivered": 89,
+            "opponent_delivered": 83,
+            "gifts": 151,
+            "winner": "candidate"
+          },
+          {
+            "seed": 20,
+            "candidate_delivered": 110,
+            "opponent_delivered": 90,
+            "gifts": 167,
+            "winner": "candidate"
+          },
+          {
+            "seed": 21,
+            "candidate_delivered": 150,
+            "opponent_delivered": 127,
+            "gifts": 231,
+            "winner": "candidate"
+          },
+          {
+            "seed": 22,
+            "candidate_delivered": 184,
+            "opponent_delivered": 164,
+            "gifts": 304,
+            "winner": "candidate"
+          },
+          {
+            "seed": 23,
+            "candidate_delivered": 214,
+            "opponent_delivered": 203,
+            "gifts": 292,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 12092,
+            "echoed_action_ticks": 12092
+          },
+          "max_response_ms": {
+            "ready": 618.4023750029155,
+            "loadout": 16.951042001892347,
+            "slow_tiles": 0.766874996770639,
+            "elf_starts": 408.9337500045076,
+            "action": 25.588750002498273,
+            "goblin_setup": 501.69645799905993
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      }
+    },
+    "random": {
+      "final-random-feature-challenger-v4": {
+        "wins": 10,
+        "draws": 1,
+        "losses": 1,
+        "candidate_delivered": 936,
+        "opponent_delivered": 769,
+        "margin": 167,
+        "valid": true,
+        "games": [
+          {
+            "seed": 70537826,
+            "candidate_delivered": 12,
+            "opponent_delivered": 16,
+            "gifts": 36,
+            "winner": "opponent"
+          },
+          {
+            "seed": 120568472,
+            "candidate_delivered": 107,
+            "opponent_delivered": 80,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 161472040,
+            "candidate_delivered": 62,
+            "opponent_delivered": 52,
+            "gifts": 107,
+            "winner": "candidate"
+          },
+          {
+            "seed": 290997369,
+            "candidate_delivered": 124,
+            "opponent_delivered": 96,
+            "gifts": 168,
+            "winner": "candidate"
+          },
+          {
+            "seed": 305108122,
+            "candidate_delivered": 87,
+            "opponent_delivered": 75,
+            "gifts": 161,
+            "winner": "candidate"
+          },
+          {
+            "seed": 608708405,
+            "candidate_delivered": 79,
+            "opponent_delivered": 70,
+            "gifts": 125,
+            "winner": "candidate"
+          },
+          {
+            "seed": 662224117,
+            "candidate_delivered": 50,
+            "opponent_delivered": 35,
+            "gifts": 72,
+            "winner": "candidate"
+          },
+          {
+            "seed": 776384835,
+            "candidate_delivered": 63,
+            "opponent_delivered": 59,
+            "gifts": 117,
+            "winner": "candidate"
+          },
+          {
+            "seed": 788766179,
+            "candidate_delivered": 118,
+            "opponent_delivered": 92,
+            "gifts": 173,
+            "winner": "candidate"
+          },
+          {
+            "seed": 887319240,
+            "candidate_delivered": 15,
+            "opponent_delivered": 15,
+            "gifts": 37,
+            "winner": "draw"
+          },
+          {
+            "seed": 911028510,
+            "candidate_delivered": 122,
+            "opponent_delivered": 89,
+            "gifts": 205,
+            "winner": "candidate"
+          },
+          {
+            "seed": 914823943,
+            "candidate_delivered": 97,
+            "opponent_delivered": 90,
+            "gifts": 149,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 8595,
+            "echoed_action_ticks": 8595
+          },
+          "max_response_ms": {
+            "ready": 368.60945799708134,
+            "loadout": 9.504042005573865,
+            "slow_tiles": 1.0140830054297112,
+            "elf_starts": 215.72495799773606,
+            "action": 24.807665999105666,
+            "goblin_setup": 227.46445800294168
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-random-feature-challenger-v5-goblin": {
+        "wins": 10,
+        "draws": 1,
+        "losses": 1,
+        "candidate_delivered": 936,
+        "opponent_delivered": 769,
+        "margin": 167,
+        "valid": true,
+        "games": [
+          {
+            "seed": 70537826,
+            "candidate_delivered": 12,
+            "opponent_delivered": 16,
+            "gifts": 36,
+            "winner": "opponent"
+          },
+          {
+            "seed": 120568472,
+            "candidate_delivered": 107,
+            "opponent_delivered": 80,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 161472040,
+            "candidate_delivered": 62,
+            "opponent_delivered": 52,
+            "gifts": 107,
+            "winner": "candidate"
+          },
+          {
+            "seed": 290997369,
+            "candidate_delivered": 124,
+            "opponent_delivered": 96,
+            "gifts": 168,
+            "winner": "candidate"
+          },
+          {
+            "seed": 305108122,
+            "candidate_delivered": 87,
+            "opponent_delivered": 75,
+            "gifts": 161,
+            "winner": "candidate"
+          },
+          {
+            "seed": 608708405,
+            "candidate_delivered": 79,
+            "opponent_delivered": 70,
+            "gifts": 125,
+            "winner": "candidate"
+          },
+          {
+            "seed": 662224117,
+            "candidate_delivered": 50,
+            "opponent_delivered": 35,
+            "gifts": 72,
+            "winner": "candidate"
+          },
+          {
+            "seed": 776384835,
+            "candidate_delivered": 63,
+            "opponent_delivered": 59,
+            "gifts": 117,
+            "winner": "candidate"
+          },
+          {
+            "seed": 788766179,
+            "candidate_delivered": 118,
+            "opponent_delivered": 92,
+            "gifts": 173,
+            "winner": "candidate"
+          },
+          {
+            "seed": 887319240,
+            "candidate_delivered": 15,
+            "opponent_delivered": 15,
+            "gifts": 37,
+            "winner": "draw"
+          },
+          {
+            "seed": 911028510,
+            "candidate_delivered": 122,
+            "opponent_delivered": 89,
+            "gifts": 205,
+            "winner": "candidate"
+          },
+          {
+            "seed": 914823943,
+            "candidate_delivered": 97,
+            "opponent_delivered": 90,
+            "gifts": 149,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 8595,
+            "echoed_action_ticks": 8595
+          },
+          "max_response_ms": {
+            "ready": 397.4243749980815,
+            "loadout": 16.15124999807449,
+            "slow_tiles": 1.6952920050243847,
+            "elf_starts": 267.86033299867995,
+            "action": 25.809500002651475,
+            "goblin_setup": 275.9690410020994
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "final-random-opus5.5-v2": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 2,
+        "candidate_delivered": 958,
+        "opponent_delivered": 858,
+        "margin": 100,
+        "valid": true,
+        "games": [
+          {
+            "seed": 70537826,
+            "candidate_delivered": 19,
+            "opponent_delivered": 12,
+            "gifts": 36,
+            "winner": "candidate"
+          },
+          {
+            "seed": 120568472,
+            "candidate_delivered": 126,
+            "opponent_delivered": 101,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 161472040,
+            "candidate_delivered": 60,
+            "opponent_delivered": 65,
+            "gifts": 107,
+            "winner": "opponent"
+          },
+          {
+            "seed": 290997369,
+            "candidate_delivered": 115,
+            "opponent_delivered": 106,
+            "gifts": 168,
+            "winner": "candidate"
+          },
+          {
+            "seed": 305108122,
+            "candidate_delivered": 91,
+            "opponent_delivered": 88,
+            "gifts": 161,
+            "winner": "candidate"
+          },
+          {
+            "seed": 608708405,
+            "candidate_delivered": 77,
+            "opponent_delivered": 68,
+            "gifts": 125,
+            "winner": "candidate"
+          },
+          {
+            "seed": 662224117,
+            "candidate_delivered": 39,
+            "opponent_delivered": 44,
+            "gifts": 72,
+            "winner": "opponent"
+          },
+          {
+            "seed": 776384835,
+            "candidate_delivered": 69,
+            "opponent_delivered": 53,
+            "gifts": 117,
+            "winner": "candidate"
+          },
+          {
+            "seed": 788766179,
+            "candidate_delivered": 115,
+            "opponent_delivered": 96,
+            "gifts": 173,
+            "winner": "candidate"
+          },
+          {
+            "seed": 887319240,
+            "candidate_delivered": 19,
+            "opponent_delivered": 17,
+            "gifts": 37,
+            "winner": "candidate"
+          },
+          {
+            "seed": 911028510,
+            "candidate_delivered": 129,
+            "opponent_delivered": 120,
+            "gifts": 205,
+            "winner": "candidate"
+          },
+          {
+            "seed": 914823943,
+            "candidate_delivered": 99,
+            "opponent_delivered": 88,
+            "gifts": 149,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 8655,
+            "echoed_action_ticks": 8655
+          },
+          "max_response_ms": {
+            "ready": 424.19041600078344,
+            "loadout": 15.007457994215656,
+            "slow_tiles": 2.4569590023020282,
+            "elf_starts": 189.1011250045267,
+            "action": 22.819374993559904,
+            "goblin_setup": 229.23987499962095
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      }
+    },
+    "rejected": {
+      "01-opus-v2": {
+        "wins": 8,
+        "draws": 0,
+        "losses": 4,
+        "candidate_delivered": 1030,
+        "opponent_delivered": 971,
+        "margin": 59,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 24,
+            "opponent_delivered": 29,
+            "gifts": 46,
+            "winner": "opponent"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 44,
+            "opponent_delivered": 39,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 31,
+            "opponent_delivered": 28,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 49,
+            "opponent_delivered": 51,
+            "gifts": 89,
+            "winner": "opponent"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 66,
+            "opponent_delivered": 69,
+            "gifts": 135,
+            "winner": "opponent"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 54,
+            "opponent_delivered": 45,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 76,
+            "opponent_delivered": 79,
+            "gifts": 120,
+            "winner": "opponent"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 141,
+            "opponent_delivered": 140,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 114,
+            "opponent_delivered": 98,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 162,
+            "opponent_delivered": 144,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 150,
+            "opponent_delivered": 138,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 119,
+            "opponent_delivered": 111,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 13088,
+            "echoed_action_ticks": 13088
+          },
+          "max_response_ms": {
+            "ready": 638.3545409989893,
+            "loadout": 12.72820799931651,
+            "slow_tiles": 1.1048329979530536,
+            "elf_starts": 401.5848749986617,
+            "action": 18.736999998509418,
+            "goblin_setup": 442.9683330017724
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "02-astar-opus-v2": {
+        "wins": 11,
+        "draws": 0,
+        "losses": 1,
+        "candidate_delivered": 1111,
+        "opponent_delivered": 971,
+        "margin": 140,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 27,
+            "opponent_delivered": 29,
+            "gifts": 46,
+            "winner": "opponent"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 46,
+            "opponent_delivered": 39,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 41,
+            "opponent_delivered": 28,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 58,
+            "opponent_delivered": 51,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 74,
+            "opponent_delivered": 69,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 54,
+            "opponent_delivered": 45,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 82,
+            "opponent_delivered": 79,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 165,
+            "opponent_delivered": 140,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 120,
+            "opponent_delivered": 98,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 165,
+            "opponent_delivered": 144,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 161,
+            "opponent_delivered": 138,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 118,
+            "opponent_delivered": 111,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 13361,
+            "echoed_action_ticks": 13361
+          },
+          "max_response_ms": {
+            "ready": 591.3357080062269,
+            "loadout": 12.43520800198894,
+            "slow_tiles": 1.6270419946522452,
+            "elf_starts": 420.5705830027,
+            "action": 34.15395799675025,
+            "goblin_setup": 489.4678330019815
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "03-projection-cost-opus-v2": {
+        "wins": 11,
+        "draws": 0,
+        "losses": 1,
+        "candidate_delivered": 1111,
+        "opponent_delivered": 971,
+        "margin": 140,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 27,
+            "opponent_delivered": 29,
+            "gifts": 46,
+            "winner": "opponent"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 46,
+            "opponent_delivered": 39,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 34,
+            "opponent_delivered": 28,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 58,
+            "opponent_delivered": 51,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 80,
+            "opponent_delivered": 69,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 53,
+            "opponent_delivered": 45,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 82,
+            "opponent_delivered": 79,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 169,
+            "opponent_delivered": 140,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 122,
+            "opponent_delivered": 98,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 164,
+            "opponent_delivered": 144,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 154,
+            "opponent_delivered": 138,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 122,
+            "opponent_delivered": 111,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 14206,
+            "echoed_action_ticks": 14206
+          },
+          "max_response_ms": {
+            "ready": 606.9202090002364,
+            "loadout": 19.331292001879774,
+            "slow_tiles": 3.619084003730677,
+            "elf_starts": 403.14416700130096,
+            "action": 34.72733299713582,
+            "goblin_setup": 426.629250003316
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      },
+      "04-catch-budget-opus-v2": {
+        "wins": 11,
+        "draws": 1,
+        "losses": 0,
+        "candidate_delivered": 1122,
+        "opponent_delivered": 971,
+        "margin": 151,
+        "valid": true,
+        "games": [
+          {
+            "seed": 0,
+            "candidate_delivered": 29,
+            "opponent_delivered": 29,
+            "gifts": 46,
+            "winner": "draw"
+          },
+          {
+            "seed": 1,
+            "candidate_delivered": 46,
+            "opponent_delivered": 39,
+            "gifts": 92,
+            "winner": "candidate"
+          },
+          {
+            "seed": 2,
+            "candidate_delivered": 35,
+            "opponent_delivered": 28,
+            "gifts": 64,
+            "winner": "candidate"
+          },
+          {
+            "seed": 3,
+            "candidate_delivered": 57,
+            "opponent_delivered": 51,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 4,
+            "candidate_delivered": 88,
+            "opponent_delivered": 69,
+            "gifts": 135,
+            "winner": "candidate"
+          },
+          {
+            "seed": 5,
+            "candidate_delivered": 53,
+            "opponent_delivered": 45,
+            "gifts": 89,
+            "winner": "candidate"
+          },
+          {
+            "seed": 6,
+            "candidate_delivered": 86,
+            "opponent_delivered": 79,
+            "gifts": 120,
+            "winner": "candidate"
+          },
+          {
+            "seed": 7,
+            "candidate_delivered": 166,
+            "opponent_delivered": 140,
+            "gifts": 272,
+            "winner": "candidate"
+          },
+          {
+            "seed": 8,
+            "candidate_delivered": 118,
+            "opponent_delivered": 98,
+            "gifts": 187,
+            "winner": "candidate"
+          },
+          {
+            "seed": 9,
+            "candidate_delivered": 163,
+            "opponent_delivered": 144,
+            "gifts": 230,
+            "winner": "candidate"
+          },
+          {
+            "seed": 10,
+            "candidate_delivered": 161,
+            "opponent_delivered": 138,
+            "gifts": 240,
+            "winner": "candidate"
+          },
+          {
+            "seed": 11,
+            "candidate_delivered": 120,
+            "opponent_delivered": 111,
+            "gifts": 230,
+            "winner": "candidate"
+          }
+        ],
+        "protocol": {
+          "bot": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/bot.ts",
+          "processes": 24,
+          "counts": {
+            "observations": 14014,
+            "echoed_action_ticks": 14014
+          },
+          "max_response_ms": {
+            "ready": 598.2037909998326,
+            "loadout": 14.776374999200925,
+            "slow_tiles": 1.2872500010416843,
+            "elf_starts": 401.80025000154274,
+            "action": 20.031249994644895,
+            "goblin_setup": 436.9823329980136
+          },
+          "forfeits": 0,
+          "stderr_processes": 0,
+          "faults": {}
+        }
+      }
+    }
+  },
+  "random_seeds": {
+    "selection": "OS entropy after final runtime freeze; one seed per residue class",
+    "seeds": [
+      887319240,
+      662224117,
+      70537826,
+      776384835,
+      161472040,
+      608708405,
+      911028510,
+      914823943,
+      120568472,
+      290997369,
+      305108122,
+      788766179
+    ]
+  },
+  "unavailable": [
+    "Opus V4",
+    "Opus V5"
+  ],
+  "package": {
+    "archive": "/Users/I525746/development/work/miraculous-sdk/sleighandseek/experiments/feature-challenger-v7/candidate-upload.zip",
+    "bytes": 45124,
+    "sha256": "29bf8aad9beb1ebcd63d7e24423d7b8d9bcde0a0390fe17376f03053b4274b6e",
+    "archive_smoke": {
+      "elf": "pass",
+      "goblin": "pass"
+    },
+    "files": {
+      "README.md": "6f7056e31804e67ef2dd7493f2b9b829e9cd7533220a6932b8ca8da23b9f7b4e",
+      "bot.ts": "842dc5224419f7279c03e32d455cf4427347bfd54dcfa3f4d8e7eb32b9ef1032",
+      "features/elf.feature": "ead50f3d0d6c4aaa9ce8d242a3bae847f13ca7f1e039d171324034f87b5fa980",
+      "features/goblin.feature": "6accdad55549e1865a64c829b800200007d1d3f20a0cd7a5d52d6a4e885ecc7e",
+      "package.json": "332b4c5de270baabf7397be0d36fd885058433c9e022c356fe465e571a308c6e",
+      "src/arrival-envelope.ts": "e60bab9d5bea2bd4452f1e5759af4d3eb46b336689159d777f22d90c5b76f9be",
+      "src/assignment.ts": "64e8ee23030f8c10a81fa4191418a69b61443f3d24f57547220ab5e3adba6a78",
+      "src/danger-routing.ts": "8f05456deaaa3bede031388273bb6a767a224eb09bad005f69b517dc9883640a",
+      "src/danger.ts": "39746231e82f64804fc0bec8669bae11ca0d80309524b6cbe10ad1a66583b430",
+      "src/draft.ts": "dcc9889a9b7f6542ac6d121bbe86a604a8b3b5d7a0682ecf7cbbc8a8958d5f52",
+      "src/elf.ts": "0ddb1662a552cd593d36b8cefb1c2bd572e4c602a7d56eab366117889d116862",
+      "src/generated/feature-config.ts": "8bfcfdef46c7493dc9b11c383390b13f42de15fcdde5072c9069667bf5b22d6a",
+      "src/goblin.ts": "570f2395a39f5db032be37c4e6902f06d7da74166c3f205813cd284ec552dc7d",
+      "src/graph.ts": "edf48bf208d6e757f86c74e86499d680c7419ab83f579b5050657276eaf947ab",
+      "src/policy.ts": "fa2798b95987e508b68c07c5cbb0e18b5d11f9e621b3f62963587ae0ce630e26",
+      "src/strategy.ts": "4584c72684c01097a5d105bc82cf66260fe3aca1a05cf4009656c100ad928129",
+      "src/timed-routing.ts": "7e7968773579111a0b7de62e91f779dba2c7f22d1915e6e9602a8bcf97bd427f",
+      "src/types.ts": "659ce7e3e4e3708a268c5827ee582c38cbd89882eff17084f146c08f24407f6d",
+      "test/algorithms.test.ts": "3818b7e04b3e33c6b5ddf68c040e96be18d285ba0dafdcecb9915a4d1d2cacad",
+      "test/compiler.test.ts": "efd967a56f23f2e5cf8c611ffb9715146811cb068511526e18b3fbf68ddb67da",
+      "test/elf-equivalence.test.ts": "fcabc49a407883b5f9ea9f262894315618b7da53ac7b9880629ed27fd1b1c3a8",
+      "test/goblin-v5.test.ts": "a35c46c13a37f96b593e6d79e2a2836a98e768861f3b2c160decc92406a63d5c",
+      "test/protocol.test.ts": "c9a627aadeb5f00a074643cf347c3b22d269754c67c9de575e728e62442aa93e",
+      "test/timing.test.ts": "45b2ae90e5a3b12062f9a57a6c1885070dbd42976d1e254f58a4f313635c81a1",
+      "test/v4.test.ts": "4aca2b50c9a8df56c27e27a5d9237c031c243a51fd247a9c1fca6396796abf67",
+      "test/v6-boundaries.test.ts": "dc073ea8327d8303fa7da54a91288299a36e0bb12bd7a62ac0ce10514d098b4b",
+      "test/v6.test.ts": "276dad8f510543f8e02f5a6c9d042d3614c9fdc58c83a170436de6ee0b59e84e",
+      "test/v7.test.ts": "69b4f10a65755e285c54e57eb5da56f781f774d703ef1225681cf48503ec11b4",
+      "tools/compiler.ts": "b0e0bbb36142a4240ac1ad0aa7943ee1d8aeb53ef31173fd166112f07e1af1ec",
+      "tools/generate.ts": "96a9f4bbfd51268a6dbe7db36fb3afd99671a86895dd012feb7bb62f7079342d",
+      "tsconfig.json": "87bfb52293218f99a4a894157d11a4016baf927d539aff193cb26783e070fe28"
+    }
+  }
+}
