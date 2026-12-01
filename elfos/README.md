@@ -53,6 +53,43 @@ after clicking the reveal. Reduced-motion settings remove the reveal explosion.
 Uses the existing Three.js stack and local CC0 Holiday Kit assets; no new downloads
 or dependencies. See [feature notes and validation](docs/sleigh-city.md).
 
+## Santa Point — HTML presentations
+
+Open **Santa Point** (📽️) from the ElfOS dock. It is a separate app with normal
+close, minimize and maximize controls, plus a PowerPoint-style file sidebar.
+
+1. **Open HTML** to choose a local `.html` / `.htm` presentation. **One file can
+   contain the entire dynamic slide deck**; files are not counted as slides.
+2. Click **Start presentation**, then **Trust & start presentation** for a file
+   you trust. This enables the JavaScript that drives the slides and opens full screen.
+3. **Previous slide / Next slide** and arrow keys navigate inside the HTML.
+   Santa Point follows the internal slide index/count for supported decks.
+   The presentation’s own buttons and keyboard controls also remain usable.
+4. Use **Exit presentation** or **Esc** to return. **Full screen** expands the
+   whole workspace instead. **Add files** and the sidebar let you switch between
+   separate presentations.
+
+Slide detection supports globally exposed Reveal.js decks, common `.slide`,
+`[data-slide]` and `.slides section` markup, and conventional slide counters.
+Custom formats show **HTML-controlled** rather than a misleading “1 slide.”
+An optional adapter for custom decks is documented in [Santa Point notes](docs/santa-point.md).
+
+Imported HTML stays in isolated iframes. Safe preview blocks scripts and external
+resources; **Safe preview · trust…** lets you explicitly enable JavaScript and
+HTTPS resources for an individual trusted file. Even trusted pages cannot access
+ElfOS’s DOM or storage. Only trust files you know: they can contact external sites.
+
+Use self-contained UTF-8 HTML with embedded local assets, or absolute HTTPS asset
+URLs in trust mode. Browsers cannot automatically read adjacent CSS, JS or image
+files from your disk. This is a viewer, not a PPTX importer or HTML editor. Files
+are held in memory (30 files, 10 MiB each, 50 MiB total), not uploaded by Santa Point;
+closing the app or reloading discards the deck. Fullscreen-denied browsers get a
+full-window fallback.
+
+Examples: `tests/fixtures/santa-point/01-welcome.html`, `02-interactive.html`,
+and **`03-dynamic-deck.html`** (one HTML file with three slides, internal navigation,
+and a runtime-added slide).
+
 ## Themes
 
 Open **Themes** in the menu bar to switch the whole desktop without resetting open

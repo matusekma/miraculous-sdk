@@ -1,5 +1,5 @@
 import { motion, useDragControls } from 'framer-motion'
-import type { ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { useOS, type AppId } from '../store/os'
 import { sfx } from '../lib/sfx'
 import { ThemeIcon } from './ThemeIcon'
@@ -17,9 +17,15 @@ export function Window({ id, meta, children }: { id: AppId; meta: AppMeta; child
   const isTop = useOS((s) => s.windows[id]?.z === s.zTop)
   const { raise, close, minimize, toggleMax } = useOS.getState()
   const controls = useDragControls()
+  const [viewport, setViewport] = useState(() => ({ width: window.innerWidth, height: window.innerHeight }))
+  useEffect(() => {
+    const resize = () => setViewport({ width: window.innerWidth, height: window.innerHeight })
+    window.addEventListener('resize', resize)
+    return () => window.removeEventListener('resize', resize)
+  }, [])
   if (!win) return null
-  const vw = window.innerWidth
-  const vh = window.innerHeight
+  const vw = viewport.width
+  const vh = viewport.height
   const [w, h] = [Math.min(meta.size[0], vw - 40), Math.min(meta.size[1], vh - 150)]
   const left = Math.max(16, Math.min(meta.pos[0] < 0 ? vw + meta.pos[0] - w : meta.pos[0], vw - w - 16))
   const top = Math.max(46, Math.min(meta.pos[1], vh - h - 100))

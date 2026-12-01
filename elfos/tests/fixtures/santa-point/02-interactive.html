@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Interactive workshop</title><style>
+* { box-sizing: border-box; } body { margin: 0; min-height: 100vh; font-family: system-ui, sans-serif; background: #143e37; color: #f8f2df; padding: 80px; } small { letter-spacing: .2em; color: #b4d7b4; } h1 { font: bold 70px Georgia, serif; margin: 32px 0; } .metrics { display: flex; gap: 24px; margin-top: 40px; } article { flex: 1; padding: 30px; background: #ffffff0a; border: 1px solid #ffffff30; } article b { display: block; font-size: 65px; color: #efcf8f; } p { font-size: 22px; } button { padding: 14px 22px; border: 0; background: #efcf8f; color: #173b33; font: bold 17px system-ui, sans-serif; cursor: pointer; } #sandbox { font-size: 16px; color: #b4d7b4; }
+</style></head><body><small>THE WORKSHOP, AT A GLANCE</small><h1>Ready for a little magic?</h1><p id="mode">Static preview. Trust this file in Santa Point to activate the demo.</p><div class="metrics"><article><b>24</b>delivery routes</article><article><b>100%</b>Christmas spirit</article><article><b id="count">0</b>extra presents</article></div><p><button id="wrap">Wrap a present</button></p><p id="sandbox">Scripts have not run.</p>
+<script>
+document.getElementById('mode').textContent = 'Interactive HTML enabled. Try the button below.';
+let count = 0;
+document.getElementById('wrap').addEventListener('click', () => { document.getElementById('count').textContent = String(++count); });
+try { void parent.document.title; document.getElementById('sandbox').textContent = 'WARNING: parent was accessible'; }
+catch { document.getElementById('sandbox').textContent = 'Sandbox verified: ElfOS is isolated from this document.'; }
+</script></body></html>

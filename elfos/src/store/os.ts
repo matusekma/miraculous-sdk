@@ -3,7 +3,7 @@ import { create } from 'zustand'
 import type { ChallengeId } from '../minigames/contracts'
 import type { LineId, Stage } from './factory'
 
-export type AppId = 'factory' | 'terminal' | 'reindeer' | 'about' | 'wishes' | 'games'
+export type AppId = 'factory' | 'terminal' | 'reindeer' | 'about' | 'wishes' | 'games' | 'santa-point'
 
 export interface Win {
   id: AppId

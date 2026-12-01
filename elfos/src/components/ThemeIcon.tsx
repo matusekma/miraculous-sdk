@@ -1,11 +1,12 @@
 import { useTheme } from '../store/theme'
 
-export type ThemeIconName = 'home' | 'factory' | 'wishes' | 'reindeer' | 'jingle' | 'terminal' | 'games' | 'shake' | 'about' | 'delivery' | 'brand'
+export type ThemeIconName = 'home' | 'factory' | 'wishes' | 'reindeer' | 'jingle' | 'terminal' | 'games' | 'shake' | 'about' | 'delivery' | 'brand' | 'santa-point'
 
 // Glyph names/code points from SAP's official SAP-icons.json (see asset NOTICE).
 const SAP_ICONS: Record<ThemeIconName, string> = {
   home: '\ue070', factory: '\ue078', wishes: '\ue037', reindeer: '\ue0b3',
   jingle: '\ue175', terminal: '\ue1cc', games: '\ue0c6', shake: '\ue091',
+  'santa-point': '\ue1cc',
   about: '\ue05c', delivery: '\ue011', brand: '\ue011',
 }
 const PIXELS: Record<ThemeIconName, string> = {
@@ -15,6 +16,7 @@ const PIXELS: Record<ThemeIconName, string> = {
   reindeer: 'M6 2H10V6H14V10H18V6H22V2H26V10H22V14H24V26H8V14H10V10H6ZM10 16V20H14V16ZM18 16V20H22V16Z',
   jingle: 'M14 2H18V10H22V14H30V18H22V22H18V30H14V22H10V18H2V14H10V10H14Z',
   terminal: 'M2 5H30V25H20V27H24V29H8V27H12V25H2ZM6 9V21H26V9ZM8 11H12V13H14V17H12V19H8V17H10V13H8Z',
+  'santa-point': 'M2 3H30V7H28V23H18V25H24V29H8V25H14V23H4V7H2ZM8 7V19H24V7ZM12 9H16V11H20V15H16V17H12Z',
   games: 'M6 7H26V11H30V27H22V23H10V27H2V11H6ZM8 11V15H4V19H8V23H12V19H16V15H12V11ZM22 11V15H26V11ZM18 17V21H22V17Z',
   shake: 'M10 2H22V6H26V10H30V22H26V26H22V30H10V26H6V22H2V10H6V6H10ZM14 8V14H8V18H14V24H18V18H24V14H18V8Z',
   about: 'M4 2H28V30H4ZM14 6V10H18V6ZM10 14V18H14V24H10V28H22V24H18V14Z',
@@ -28,6 +30,7 @@ const LINE_ART: Record<ThemeIconName, string> = {
   reindeer: 'M10 15 7 9V4m0 5L3 6m19 9 3-6V4m0 5 4-3M10 15h12l-2 12h-8ZM13 19h0m6 0h0',
   jingle: 'm16 4 3 9 9 3-9 3-3 9-3-9-9-3 9-3Z',
   terminal: 'M4 5h24v20H4ZM9 11l4 4-4 4m8 0h6M12 29h8m-4-4v4',
+  'santa-point': 'M3 5h26M5 5v18h22V5M16 23v6m-5 0h10M12 10l8 4-8 4Z',
   games: 'M9 10h14l5 4v12h-6l-3-5h-6l-3 5H4V14ZM10 12v8m-4-4h8m7-2h0m4 4h0',
   shake: 'M24 8a12 12 0 1 0 3 13M24 3v8h-8M16 9v8l5 3',
   about: 'M16 7h0m-3 7h3v11m-3 0h6',
