@@ -1,0 +1,19 @@
+{
+  "name": "feature-challenger-v6-abap",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "abap_transpile",
+    "test": "node --test test/*.test.mjs",
+    "verify": "node tools/verify.mjs"
+  },
+  "dependencies": {
+    "@abaplint/runtime": "2.14.37"
+  },
+  "devDependencies": {
+    "@abaplint/transpiler-cli": "2.14.37"
+  }
+}
