@@ -1,0 +1,56 @@
+KILLED: inverted ABAP ArrivalEnvelope minimum comparison.
+✔ exhaustive rectangular assignment ties and negative costs (270.802666ms)
+✖ two-minimum envelope matches reference through ties and updates (1.403916ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 1
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 425.770041
+
+✖ failing tests:
+
+test at test/assignment.test.mjs:13:1
+✖ two-minimum envelope matches reference through ties and updates (1.403916ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   Infinity,
+  +   Infinity,
+  +   Infinity,
+  +   Infinity,
+  +   Infinity,
+  +   Infinity,
+  +   Infinity
+  -   0,
+  -   1,
+  -   2,
+  -   3,
+  -   4,
+  -   5,
+  -   6
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/I564133/work/programming-competition-2026/miraculous-sdk/sleighandseek/experiments/feature-challenger-v6-abap/test/assignment.test.mjs:18:11)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [
+      Infinity, Infinity,
+      Infinity, Infinity,
+      Infinity, Infinity,
+      Infinity
+    ],
+    expected: [
+      0, 1, 2, 3,
+      4, 5, 6
+    ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+RESTORED: original source bytes and clean generated build.

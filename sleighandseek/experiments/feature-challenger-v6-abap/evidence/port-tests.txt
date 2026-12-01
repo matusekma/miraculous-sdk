@@ -1,0 +1,36 @@
+
+> test
+> node --test test/*.test.mjs
+
+✔ exhaustive rectangular assignment ties and negative costs (428.801834ms)
+✔ two-minimum envelope matches reference through ties and updates (46.592292ms)
+✔ runtime import closure is self-contained and kernel escapes are forbidden (44.80375ms)
+✔ every ABAP configuration constant equals the frozen production feature value (0.522167ms)
+✔ draft insertion, coverage and detour choices preserve exact order (1497.34325ms)
+✔ Elf decisions and persistent state match through cargo changes, pursuit and fallback (1315.399333ms)
+✔ public crossing evidence matches exhaustive progress and endpoints on a 4-tick road (107.603834ms)
+✔ Goblin forecast, decisions and full persistent state match across public histories (2235.657917ms)
+✔ weighted penalties, legal first hops and bounded A* preserve exact results (59.647292ms)
+✔ heap preserves priority, reverse-cost and node ties (0.3865ms)
+✔ graph metrics and all Dijkstra paths match for all 3-node graphs with weights 0(absent),1,2 (222.766042ms)
+✔ all Elf mode boundaries match, including learned aggression and heavy/slow cargo (6.339ms)
+✔ Goblin mode ordering and team-scaled heading boundaries match (2.940875ms)
+✔ full draft phases match for both sides, snow and roadblocks (3193.283292ms)
+✔ elf JSONL bytes and lifecycle match original subprocess (252.351417ms)
+✔ goblin JSONL bytes and lifecycle match original subprocess (176.445542ms)
+✔ Goblin adapter never reads private fields (10.331334ms)
+✔ signed 32-bit masks match including bit 31 and wrapping hunter indices (4.331125ms)
+✔ timed fields, masks and first roads match with transit, timers, limits and reversals (193.32975ms)
+✔ retained real-game regression detects empty-key duplicate-comparison mistakes (685.537166ms)
+✔ verifier positively compares every response and state transition (2.717625ms)
+✔ verifier rejects an intentionally wrong move (2.777958ms)
+✔ verifier rejects state-only corruption even when all replies match (2.2155ms)
+✔ retained expected replies are checked, not silently replaced by a fresh oracle (4.588959ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3886.495792
